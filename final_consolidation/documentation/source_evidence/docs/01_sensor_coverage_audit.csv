@@ -1,0 +1,18 @@
+check,status
+All development files analyzed,PASS
+All development wells represented,PASS
+No test wells analyzed,PASS
+All temporal segments analyzed,PASS
+All original temporal labels represented,PASS
+No processing errors,PASS
+Potential window count preserved,PASS
+Per-class window accounting,PASS
+Nonnegative window counts,PASS
+Condition A within potential windows,PASS
+Condition B within condition A,PASS
+Condition C within condition B,PASS
+Valid global retention percentages,PASS
+Well-level accounting,PASS
+Instance-level accounting,PASS
+Nested well coverage,PASS
+No additional candidate classes introduced,PASS

@@ -1,0 +1,39 @@
+check,status
+All required artifacts verified,PASS
+Notebook 01 audit approved,PASS
+Notebook 01 audit complete,PASS
+Dataset version preserved,PASS
+V5 partition preserved,PASS
+Original well count,PASS
+Original instance count,PASS
+Development wells,PASS
+Reserved test wells,PASS
+Development instances,PASS
+Reserved test instances,PASS
+No well overlap,PASS
+No filename overlap,PASS
+All development files mapped,PASS
+No unresolved development files,PASS
+Unique mapped paths,PASS
+Development-only raw paths,PASS
+Original temporal segments preserved,PASS
+Window size preserved,PASS
+Stride preserved,PASS
+Minimum sensor requirement preserved,PASS
+Five distinct selected sensors,PASS
+Grouped CV configuration,PASS
+Primary metric preserved,PASS
+Candidate class count,PASS
+Restricted class count,PASS
+Disjoint class groups,PASS
+All original labels accounted for,PASS
+Candidate window count,PASS
+Candidate well count,PASS
+Candidate instance count,PASS
+Candidate wells within development,PASS
+Candidate files within development,PASS
+No test wells in candidate segments,PASS
+No test files in candidate segments,PASS
+Excluded well documented,PASS
+Configuration matches candidate inventory,PASS
+Development inventory matches manifest,PASS

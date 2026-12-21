@@ -1,0 +1,20 @@
+check,status
+Expected number of windows,PASS
+Expected number of wells,PASS
+Expected number of classes,PASS
+Expected number of instances,PASS
+All candidate classes represented,PASS
+No restricted classes included,PASS
+No reserved test wells,PASS
+No reserved test instances,PASS
+Complete matrix accounting,PASS
+Class count agreement,PASS
+All classes have minimum well coverage,PASS
+Every well has valid windows,PASS
+Every class has valid windows,PASS
+Valid class percentages,PASS
+Valid well percentages,PASS
+Valid dominant well percentages,PASS
+No negative matrix counts,PASS
+No missing matrix values,PASS
+Complete class share accounting,PASS

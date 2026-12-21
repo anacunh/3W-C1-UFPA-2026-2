@@ -1,0 +1,1 @@
+Use [Petrobras 3W](https://github.com/petrobras/3W), release 2.0.0. Follow Notebook 01 for ingestion and preserve the V5 assignment files. Do not mix dataset versions. Raw records and generated tensors are excluded.

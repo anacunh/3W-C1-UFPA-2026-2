@@ -1,0 +1,13 @@
+limitation,description
+Development subsampling,Complementary experiments use approximately 5% of the original development windows.
+Limited independent wells,Window counts exceed the number of independent production wells.
+Rare classes,Some classes have limited sample support and well coverage.
+Temporal dependence,Adjacent windows may share measurements.
+Random validation,Random validation permits shared wells and files across partitions.
+InceptionTime adaptation,Compact single-network architecture instead of the original ensemble.
+Class weighting,ML and DL configurations use different class-weighting strategies.
+Model comparison,Matched observations do not isolate architecture effects from representation.
+Exploratory clustering,Class-capped sampling changes original class prevalence.
+Causal interpretation,Observed associations cannot establish causal mechanisms.
+Linear convergence,Unresolved fits are flagged and excluded from approved comparative summaries.
+Post-evaluation experiments,Complementary experiments were conducted after the primary reserved evaluation.

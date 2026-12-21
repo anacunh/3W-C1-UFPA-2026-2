@@ -1,0 +1,20 @@
+{
+  "scientific_tables": 42,
+  "main_report_table_candidates": 25,
+  "supplementary_tables": 17,
+  "figure_files_catalogued": 87,
+  "unique_consolidated_figure_files": 87,
+  "notebook05_unique_figure_stems": 30,
+  "notebook05_expected_figure_ids": 30,
+  "missing_expected_figure_ids": [],
+  "methodological_evidence_files": 130,
+  "proposed_report_sections": 18,
+  "all_original_results_preserved": true,
+  "captions_require_visual_review": true,
+  "bibliographic_verification_completed": false,
+  "academic_manuscript_completed": false,
+  "training_performed": false,
+  "new_experiments_performed": false,
+  "audit_passed": true,
+  "elapsed_seconds": 14.040842245000022
+}

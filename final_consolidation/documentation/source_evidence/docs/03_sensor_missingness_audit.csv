@@ -1,0 +1,21 @@
+check,status
+All development windows represented,PASS
+All development wells represented,PASS
+Five selected sensors,PASS
+Valid missing fractions,PASS
+Minimum continuous sensor coverage,PASS
+Sensor status accounting,PASS
+Coverage window accounting,PASS
+Coverage error accounting,PASS
+All original classes represented,PASS
+Complete class-sensor matrix,PASS
+Complete training-validation diagnostics,PASS
+Valid availability differences,PASS
+Complete class-fold summary,PASS
+All eligible wells analyzed,PASS
+Well-level window accounting,PASS
+Well-level error accounting,PASS
+Class 107 well coverage,PASS
+Class 107 window accounting,PASS
+No reserved test wells,PASS
+Publication figures available,PASS

@@ -1,0 +1,20 @@
+check,status
+All candidate configurations represented,PASS
+Unique candidate identifiers,PASS
+All three classifiers represented,PASS
+Both weighting strategies represented,PASS
+Three folds per candidate,PASS
+Complete candidate ranking,PASS
+Descending primary metric,PASS
+Valid mean Macro F1,PASS
+Valid pooled Macro F1,PASS
+Valid fold standard deviations,PASS
+Complete pooled class results,PASS
+All original classes represented,PASS
+Class-level matrix complete,PASS
+Weighting comparisons complete,PASS
+One reference configuration per classifier,PASS
+Selected candidate available,PASS
+Selected OOF probabilities valid,PASS
+All publication figure formats available,PASS
+No reserved test wells,PASS

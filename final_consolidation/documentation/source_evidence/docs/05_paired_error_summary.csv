@@ -1,0 +1,5 @@
+outcome,windows,percentage
+Both correct,56661,38.416841819784395
+ML only correct,20919,14.183334463353448
+DL only correct,9025,6.119058919248762
+Both incorrect,60885,41.2807647976134

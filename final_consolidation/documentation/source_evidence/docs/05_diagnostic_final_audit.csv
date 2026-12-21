@@ -1,0 +1,29 @@
+check,status
+Previous case studies completed,PASS
+Complete reserved partition,PASS
+Original window identity,PASS
+Original true labels,PASS
+Eight eligible classes,PASS
+Complete class support,PASS
+Sensor availability dimensions,PASS
+Valid sensor availability fractions,PASS
+Availability group accounting,PASS
+Class availability accounting,PASS
+Five sensor reference diagnostics,PASS
+Complete confidence diagnostics,PASS
+Confidence bin accounting,PASS
+Complete off-diagonal confusion records,PASS
+Eight reserved wells,PASS
+Well-level window accounting,PASS
+File-level window accounting,PASS
+Existing generalization evidence recovered,PASS
+Development artifact inventory exported,PASS
+Integrated XAI and robustness evidence,PASS
+Four temporal case studies recovered,PASS
+Frozen ML models preserved,PASS
+Frozen CNN1D preserved,PASS
+Frozen predictions preserved,PASS
+Frozen protocol preserved,PASS
+Frozen preprocessing preserved,PASS
+Frozen reserved artifacts preserved,PASS
+Complete figure exports,PASS

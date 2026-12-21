@@ -1,0 +1,43 @@
+fold,check,status
+1,No training-validation well overlap,PASS
+1,No test wells used,PASS
+1,No training-validation index overlap,PASS
+1,Complete window accounting,PASS
+1,Five channel parameters,PASS
+1,All sensors observed in training,PASS
+1,Finite training medians,PASS
+1,Finite training means,PASS
+1,Positive finite normalization scales,PASS
+1,No invalid transformed training values,PASS
+1,No invalid transformed validation values,PASS
+1,Training means approximately zero,PASS
+1,Training standard deviations verified,PASS
+1,Missing value accounting,PASS
+2,No training-validation well overlap,PASS
+2,No test wells used,PASS
+2,No training-validation index overlap,PASS
+2,Complete window accounting,PASS
+2,Five channel parameters,PASS
+2,All sensors observed in training,PASS
+2,Finite training medians,PASS
+2,Finite training means,PASS
+2,Positive finite normalization scales,PASS
+2,No invalid transformed training values,PASS
+2,No invalid transformed validation values,PASS
+2,Training means approximately zero,PASS
+2,Training standard deviations verified,PASS
+2,Missing value accounting,PASS
+3,No training-validation well overlap,PASS
+3,No test wells used,PASS
+3,No training-validation index overlap,PASS
+3,Complete window accounting,PASS
+3,Five channel parameters,PASS
+3,All sensors observed in training,PASS
+3,Finite training medians,PASS
+3,Finite training means,PASS
+3,Positive finite normalization scales,PASS
+3,No invalid transformed training values,PASS
+3,No invalid transformed validation values,PASS
+3,Training means approximately zero,PASS
+3,Training standard deviations verified,PASS
+3,Missing value accounting,PASS

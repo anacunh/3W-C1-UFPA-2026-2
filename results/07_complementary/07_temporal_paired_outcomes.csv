@@ -1,0 +1,5 @@
+outcome,windows,percentage
+Both correct,3164,16.37342165183192
+LSTM only correct,3913,20.249430759677086
+InceptionTime only correct,736,3.8087352515007247
+Both incorrect,11511,59.56841233699027

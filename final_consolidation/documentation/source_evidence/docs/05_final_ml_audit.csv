@@ -1,0 +1,16 @@
+check,status
+Three final models,PASS
+Unique model identifiers,PASS
+Selected model agreement,PASS
+Expected training window count,PASS
+Expected statistical dimensions,PASS
+Expected class count,PASS
+Inverse square-root weighting,PASS
+Equal ensemble weights,PASS
+Normalized ensemble weights,PASS
+Positive fitting times,PASS
+Positive model sizes,PASS
+Probability verification,PASS
+Serialization verification,PASS
+Model checksums,PASS
+Development-test separation,PASS

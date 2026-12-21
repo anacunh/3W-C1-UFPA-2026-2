@@ -1,0 +1,397 @@
+architecture,check,status,source_file,verified_status,candidate,fold
+CNN1D,Expected output dimensions,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Finite training logits,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Finite evaluation logits,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Finite loss,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Positive trainable parameter count,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,All gradients available,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Finite gradients,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Positive gradient norm,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Valid probability normalization,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Valid probability range,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Consistent evaluation predictions,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,No optimizer parameter update,PASS,04_architecture_audit.csv,PASS,,
+GRU,Expected output dimensions,PASS,04_architecture_audit.csv,PASS,,
+GRU,Finite training logits,PASS,04_architecture_audit.csv,PASS,,
+GRU,Finite evaluation logits,PASS,04_architecture_audit.csv,PASS,,
+GRU,Finite loss,PASS,04_architecture_audit.csv,PASS,,
+GRU,Positive trainable parameter count,PASS,04_architecture_audit.csv,PASS,,
+GRU,All gradients available,PASS,04_architecture_audit.csv,PASS,,
+GRU,Finite gradients,PASS,04_architecture_audit.csv,PASS,,
+GRU,Positive gradient norm,PASS,04_architecture_audit.csv,PASS,,
+GRU,Valid probability normalization,PASS,04_architecture_audit.csv,PASS,,
+GRU,Valid probability range,PASS,04_architecture_audit.csv,PASS,,
+GRU,Consistent evaluation predictions,PASS,04_architecture_audit.csv,PASS,,
+GRU,No optimizer parameter update,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Expected output dimensions,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Finite training logits,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Finite evaluation logits,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Finite loss,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Positive trainable parameter count,PASS,04_architecture_audit.csv,PASS,,
+Transformer,All gradients available,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Finite gradients,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Positive gradient norm,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Valid probability normalization,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Valid probability range,PASS,04_architecture_audit.csv,PASS,,
+Transformer,Consistent evaluation predictions,PASS,04_architecture_audit.csv,PASS,,
+Transformer,No optimizer parameter update,PASS,04_architecture_audit.csv,PASS,,
+CNN1D,Finite benchmark losses,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Finite gradient norms,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Positive training throughput,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Positive inference throughput,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Valid GPU memory measurement,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Finite model parameters,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Finite inference probabilities,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Valid probability normalization,PASS,04_benchmark_audit.csv,PASS,,
+CNN1D,Training partition only,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Finite benchmark losses,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Finite gradient norms,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Positive training throughput,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Positive inference throughput,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Valid GPU memory measurement,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Finite model parameters,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Finite inference probabilities,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Valid probability normalization,PASS,04_benchmark_audit.csv,PASS,,
+GRU,Training partition only,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Finite benchmark losses,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Finite gradient norms,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Positive training throughput,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Positive inference throughput,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Valid GPU memory measurement,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Finite model parameters,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Finite inference probabilities,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Valid probability normalization,PASS,04_benchmark_audit.csv,PASS,,
+Transformer,Training partition only,PASS,04_benchmark_audit.csv,PASS,,
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,1
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,1
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,1
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,1
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,1
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,1
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,2
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,2
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,2
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,2
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,2
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,2
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,CNN1D_uniform,3
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,GRU_uniform,3
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,Transformer_uniform,3
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,CNN1D_sqrt_inverse,3
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,GRU_sqrt_inverse,3
+,Complete training epochs,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Finite training losses,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Finite recorded gradients,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Complete training window coverage,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Disjoint well groups,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Valid validation probabilities,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Valid metric ranges,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Complete class metrics,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,Model checkpoint available,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,OOF predictions available,PASS,04_dl_training_audit.csv,PASS,Transformer_sqrt_inverse,3
+,All expected fits completed,PASS,04_dl_training_audit.csv,PASS,global,global
+,Three neural architectures,PASS,04_dl_training_audit.csv,PASS,global,global
+,Two weighting strategies,PASS,04_dl_training_audit.csv,PASS,global,global
+,Six candidate configurations,PASS,04_dl_training_audit.csv,PASS,global,global
+,Three folds per candidate,PASS,04_dl_training_audit.csv,PASS,global,global
+,Unique candidate-fold combinations,PASS,04_dl_training_audit.csv,PASS,global,global
+,Complete training histories,PASS,04_dl_training_audit.csv,PASS,global,global
+,All windows predicted once per configuration,PASS,04_dl_training_audit.csv,PASS,global,global
+,All OOF probabilities valid,PASS,04_dl_training_audit.csv,PASS,global,global
+,Complete class-level results,PASS,04_dl_training_audit.csv,PASS,global,global
+,All checkpoint records,PASS,04_dl_training_audit.csv,PASS,global,global
+,No reserved test wells,PASS,04_dl_training_audit.csv,PASS,global,global
+,All development windows,PASS,04_error_analysis_audit.csv,PASS,,
+,All eligible wells,PASS,04_error_analysis_audit.csv,PASS,,
+,All original classes,PASS,04_error_analysis_audit.csv,PASS,,
+,No reserved test wells,PASS,04_error_analysis_audit.csv,PASS,,
+,One validation fold per well,PASS,04_error_analysis_audit.csv,PASS,,
+,Confusion matrix dimensions,PASS,04_error_analysis_audit.csv,PASS,,
+,Confusion matrix accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Normalized confusion matrix,PASS,04_error_analysis_audit.csv,PASS,,
+,Class support accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Prediction accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Correct prediction accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,False negative accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,False positive accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Misclassification pair accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Well-level window accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Well-level error accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Well-class window accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Pooled Macro F1 agreement,PASS,04_error_analysis_audit.csv,PASS,,
+,Pooled accuracy agreement,PASS,04_error_analysis_audit.csv,PASS,,
+,Recall and confusion matrix agreement,PASS,04_error_analysis_audit.csv,PASS,,
+,Valid class-level metrics,PASS,04_error_analysis_audit.csv,PASS,,
+,Valid error concentration,PASS,04_error_analysis_audit.csv,PASS,,
+,Binary observation accounting,PASS,04_error_analysis_audit.csv,PASS,,
+,Publication figures available,PASS,04_error_analysis_audit.csv,PASS,,
+,Eight DL configurations,PASS,04_generalization_audit.csv,PASS,,
+,All configuration-class pairs,PASS,04_generalization_audit.csv,PASS,,
+,All configuration-fold-class pairs,PASS,04_generalization_audit.csv,PASS,,
+,Valid Top-1 recall,PASS,04_generalization_audit.csv,PASS,,
+,Top-2 includes Top-1,PASS,04_generalization_audit.csv,PASS,,
+,Top-3 includes Top-2,PASS,04_generalization_audit.csv,PASS,,
+,Valid probability rankings,PASS,04_generalization_audit.csv,PASS,,
+,Selected recall agreement,PASS,04_generalization_audit.csv,PASS,,
+,Complete sensor coverage accounting,PASS,04_generalization_audit.csv,PASS,,
+,Sensor coverage error accounting,PASS,04_generalization_audit.csv,PASS,,
+,ML prediction checksum verified,PASS,04_generalization_audit.csv,PASS,,
+,Identical development windows,PASS,04_generalization_audit.csv,PASS,,
+,Unique paired identifiers,PASS,04_generalization_audit.csv,PASS,,
+,Complete paired prediction accounting,PASS,04_generalization_audit.csv,PASS,,
+,Mutually exclusive prediction outcomes,PASS,04_generalization_audit.csv,PASS,,
+,All paired classes represented,PASS,04_generalization_audit.csv,PASS,,
+,All paired wells represented,PASS,04_generalization_audit.csv,PASS,,
+,Well-level comparison accounting,PASS,04_generalization_audit.csv,PASS,,
+,Class 107 well coverage,PASS,04_generalization_audit.csv,PASS,,
+,Class 107 window accounting,PASS,04_generalization_audit.csv,PASS,,
+,ML pooled Macro F1 agreement,PASS,04_generalization_audit.csv,PASS,,
+,DL pooled Macro F1 agreement,PASS,04_generalization_audit.csv,PASS,,
+,No reserved test wells,PASS,04_generalization_audit.csv,PASS,,
+,Comparison figures available,PASS,04_generalization_audit.csv,PASS,,
+,Required artifacts available,PASS,04_initialization_audit.csv,PASS,,
+,No checksum mismatches,PASS,04_initialization_audit.csv,PASS,,
+,Critical reference hashes verified,PASS,04_initialization_audit.csv,PASS,,
+,Notebook 02 audit approved,PASS,04_initialization_audit.csv,PASS,,
+,Notebook 03 audit approved,PASS,04_initialization_audit.csv,PASS,,
+,Dataset version preserved,PASS,04_initialization_audit.csv,PASS,,
+,V5 partition preserved,PASS,04_initialization_audit.csv,PASS,,
+,Original well count,PASS,04_initialization_audit.csv,PASS,,
+,Original instance count,PASS,04_initialization_audit.csv,PASS,,
+,Development well count,PASS,04_initialization_audit.csv,PASS,,
+,Reserved test well count,PASS,04_initialization_audit.csv,PASS,,
+,Eligible development wells,PASS,04_initialization_audit.csv,PASS,,
+,Eligible development instances,PASS,04_initialization_audit.csv,PASS,,
+,No development-test overlap,PASS,04_initialization_audit.csv,PASS,,
+,Eligible wells within development,PASS,04_initialization_audit.csv,PASS,,
+,No reserved test wells,PASS,04_initialization_audit.csv,PASS,,
+,Expected temporal dimensions,PASS,04_initialization_audit.csv,PASS,,
+,Original float32 representation,PASS,04_initialization_audit.csv,PASS,,
+,Expected encoded targets,PASS,04_initialization_audit.csv,PASS,,
+,Expected original targets,PASS,04_initialization_audit.csv,PASS,,
+,Eight original classes,PASS,04_initialization_audit.csv,PASS,,
+,Continuous encoded classes,PASS,04_initialization_audit.csv,PASS,,
+,Original and encoded target agreement,PASS,04_initialization_audit.csv,PASS,,
+,Missingness dimensions,PASS,04_initialization_audit.csv,PASS,,
+,Expected temporal metadata,PASS,04_initialization_audit.csv,PASS,,
+,Unique window identifiers,PASS,04_initialization_audit.csv,PASS,,
+,Original window order,PASS,04_initialization_audit.csv,PASS,,
+,Three grouped folds,PASS,04_initialization_audit.csv,PASS,,
+,Common ML and DL primary metric,PASS,04_initialization_audit.csv,PASS,,
+,Reserved test evaluation pending,PASS,04_initialization_audit.csv,PASS,,
+,ML selection protocol agreement,PASS,04_initialization_audit.csv,PASS,,
+,Six individual configurations,PASS,04_model_comparison_audit.csv,PASS,,
+,Two soft-voting ensembles,PASS,04_model_comparison_audit.csv,PASS,,
+,Eight candidate configurations,PASS,04_model_comparison_audit.csv,PASS,,
+,Three folds per candidate,PASS,04_model_comparison_audit.csv,PASS,,
+,Complete candidate-fold evaluation,PASS,04_model_comparison_audit.csv,PASS,,
+,Complete class-level evaluation,PASS,04_model_comparison_audit.csv,PASS,,
+,Valid OOF probabilities,PASS,04_model_comparison_audit.csv,PASS,,
+,Valid candidate ranking,PASS,04_model_comparison_audit.csv,PASS,,
+,Unique candidate identifiers,PASS,04_model_comparison_audit.csv,PASS,,
+,Selected candidate available,PASS,04_model_comparison_audit.csv,PASS,,
+,Selected primary metric agreement,PASS,04_model_comparison_audit.csv,PASS,,
+,Selected pooled Macro F1 agreement,PASS,04_model_comparison_audit.csv,PASS,,
+,Selected component weights,PASS,04_model_comparison_audit.csv,PASS,,
+,Complete selected predictions,PASS,04_model_comparison_audit.csv,PASS,,
+,Unique window identifiers,PASS,04_model_comparison_audit.csv,PASS,,
+,Original target agreement,PASS,04_model_comparison_audit.csv,PASS,,
+,Complete weighting comparison,PASS,04_model_comparison_audit.csv,PASS,,
+,Complete class F1 matrix,PASS,04_model_comparison_audit.csv,PASS,,
+,No reserved test wells,PASS,04_model_comparison_audit.csv,PASS,,
+,Publication figures available,PASS,04_model_comparison_audit.csv,PASS,,
+,Local cache available,PASS,04_temporal_input_audit.csv,PASS,,
+,Original temporal dimensions,PASS,04_temporal_input_audit.csv,PASS,,
+,Original float32 representation,PASS,04_temporal_input_audit.csv,PASS,,
+,Read-only temporal representation,PASS,04_temporal_input_audit.csv,PASS,,
+,Three preprocessing parameter sets,PASS,04_temporal_input_audit.csv,PASS,,
+,Five sensor parameters per fold,PASS,04_temporal_input_audit.csv,PASS,,
+,Positive normalization scales,PASS,04_temporal_input_audit.csv,PASS,,
+,Three grouped validation folds,PASS,04_temporal_input_audit.csv,PASS,,
+,Every window validated once,PASS,04_temporal_input_audit.csv,PASS,,
+,Every window trained twice,PASS,04_temporal_input_audit.csv,PASS,,
+,Expected validation window counts,PASS,04_temporal_input_audit.csv,PASS,,
+,Expected training window counts,PASS,04_temporal_input_audit.csv,PASS,,
+,All training classes represented,PASS,04_temporal_input_audit.csv,PASS,,
+,All validation classes represented,PASS,04_temporal_input_audit.csv,PASS,,
+,Complete class weighting records,PASS,04_temporal_input_audit.csv,PASS,,
+,Positive class weights,PASS,04_temporal_input_audit.csv,PASS,,
+,Common ML and DL class weights,PASS,04_temporal_input_audit.csv,PASS,,
+,All sampled batches verified,PASS,04_temporal_input_audit.csv,PASS,,
+,Finite transformed batches,PASS,04_temporal_input_audit.csv,PASS,,
+,Expected temporal length,PASS,04_temporal_input_audit.csv,PASS,,
+,Expected sensor channels,PASS,04_temporal_input_audit.csv,PASS,,
+,Float32 neural network inputs,PASS,04_temporal_input_audit.csv,PASS,,
+,Integer classification targets,PASS,04_temporal_input_audit.csv,PASS,,
+,No reserved test wells,PASS,04_temporal_input_audit.csv,PASS,,

@@ -1,0 +1,24 @@
+check,status
+Expected SHAP sample size,PASS
+Unique sampled windows,PASS
+Balanced class sampling,PASS
+Eight eligible classes,PASS
+Original feature dimensions,PASS
+Original feature ordering,PASS
+Frozen probabilities reproduced,PASS
+Three ensemble components,PASS
+Global feature accounting,PASS
+Class-level feature accounting,PASS
+Finite SHAP values,PASS
+SHAP additivity,PASS
+Normalized component importance,PASS
+Normalized aggregate importance,PASS
+Complete sensor mapping,PASS
+Normalized sensor importance,PASS
+Finite class-sensor importance,PASS
+Frozen ML model integrity,PASS
+Frozen CNN1D integrity,PASS
+Frozen prediction integrity,PASS
+Frozen protocol integrity,PASS
+Frozen preprocessing integrity,PASS
+Complete figure exports,PASS

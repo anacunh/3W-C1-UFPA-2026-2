@@ -1,0 +1,102 @@
+section,check,status
+06.01,Project directory available,PASS
+06.01,Required artifacts available,PASS
+06.01,Frozen protocol verified,PASS
+06.01,Inference protocol preserved,PASS
+06.01,Reserved predictions preserved,PASS
+06.01,Inference costs preserved,PASS
+06.01,Notebook 05 manifest complete,PASS
+06.01,Notebook 05 artifact checksums verified,PASS
+06.01,Development evidence recovered,PASS
+06.01,Notebook 05 final audit approved,PASS
+06.01,Previous evaluation stages approved,PASS
+06.01,Uncertainty audit approved,PASS
+06.01,All scientific analyses completed,PASS
+06.01,Original reserved window count,PASS
+06.01,Original reserved well count,PASS
+06.01,Original represented file count,PASS
+06.01,Original eligible classes,PASS
+06.01,Unique window identities,PASS
+06.01,Valid original labels,PASS
+06.01,Valid ML predictions,PASS
+06.01,Valid DL predictions,PASS
+06.01,Original Macro F1 preserved,PASS
+06.01,Methodological limitations documented,PASS
+06.01,No reserved-test model selection,PASS
+06.01,Frozen evaluation preserved,PASS
+06.02,Previous setup completed,PASS
+06.02,Eight development artifacts recovered,PASS
+06.02,Two final approaches,PASS
+06.02,Four principal metrics,PASS
+06.02,No predictive metric mismatch,PASS
+06.02,Original ML Macro F1 reproduced,PASS
+06.02,Original DL Macro F1 reproduced,PASS
+06.02,Complete ML prediction accounting,PASS
+06.02,Complete DL prediction accounting,PASS
+06.02,Complete class metrics,PASS
+06.02,Complete confusion matrices,PASS
+06.02,Complete confusion accounting,PASS
+06.02,Complete paired outcomes,PASS
+06.02,Generalization evidence recovered,PASS
+06.02,Well-level evidence recovered,PASS
+06.02,Inference costs recovered,PASS
+06.02,Five comparative sensor attributions,PASS
+06.02,Ten global robustness scenarios,PASS
+06.02,Eighty class-specific robustness records,PASS
+06.02,Four temporal case studies,PASS
+06.02,Two calibration summaries,PASS
+06.02,Complete uncertainty intervals,PASS
+06.02,Eight leave-one-well-out scenarios,PASS
+06.02,Scientific evidence matrix completed,PASS
+06.02,Expected consolidated tables,PASS
+06.02,Unique consolidated table paths,PASS
+06.02,All consolidated tables exported,PASS
+06.02,Frozen protocol preserved,PASS
+06.02,Frozen predictions preserved,PASS
+06.03,Previous scientific consolidation completed,PASS
+06.03,Original figures recovered,PASS
+06.03,All recovered figure copies verified,PASS
+06.03,Expected Notebook 05 figure identifiers recovered,PASS
+06.03,Notebook 05 PNG and PDF formats available,PASS
+06.03,Figure captions documented for review,PASS
+06.03,Figure interpretation notes documented,PASS
+06.03,Complete scientific table catalogue,PASS
+06.03,All scientific tables verified,PASS
+06.03,Unique scientific table identifiers,PASS
+06.03,Methodological evidence recovered,PASS
+06.03,Methodological evidence copies verified,PASS
+06.03,Course report structure documented,PASS
+06.03,Report outline exported,PASS
+06.03,Methodological limitations preserved,PASS
+06.03,Frozen protocol preserved,PASS
+06.03,Frozen predictions preserved,PASS
+06.04,Previous consolidation completed,PASS
+06.04,Original protocol preserved,PASS
+06.04,Original predictions preserved,PASS
+06.04,Original inference costs preserved,PASS
+06.04,All original Notebook 05 artifacts verified,PASS
+06.04,All consolidated artifacts verified,PASS
+06.04,Complete scientific table collection,PASS
+06.04,Complete figure catalogue,PASS
+06.04,Complete Notebook 05 figure coverage,PASS
+06.04,Complete Notebook 05 figure formats,PASS
+06.04,Complete methodological evidence collection,PASS
+06.04,All eight scientific analyses documented,PASS
+06.04,Complete experimental methodology,PASS
+06.04,Experimental configuration bundle exported,PASS
+06.04,Integrated scientific discussion completed,PASS
+06.04,Discussion evidence and qualifications documented,PASS
+06.04,Research questions answered,PASS
+06.04,Original limitations preserved,PASS
+06.04,Additional reporting limitations documented,PASS
+06.04,Technical report exported,PASS
+06.04,Bibliographic requirements documented,PASS
+06.04,Project README exported,PASS
+06.04,Original ML Macro F1 reproduced,PASS
+06.04,Original DL Macro F1 reproduced,PASS
+06.04,Original reserved partition preserved,PASS
+06.04,Original eligible classes preserved,PASS
+06.04,No reserved-test model selection,PASS
+06.04,No causal explanation falsely established,PASS
+06.04,Academic manuscript status reported transparently,PASS
+06.04,Previous Notebook 06 checks approved,PASS

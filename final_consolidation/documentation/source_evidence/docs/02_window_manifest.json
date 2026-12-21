@@ -1,0 +1,73 @@
+{
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "partition": "development",
+    "seed": 42,
+    "window_count": 386302,
+    "shape": [
+        386302,
+        100,
+        5
+    ],
+    "sensor_dtype": "float32",
+    "target_dtype": "int16",
+    "sensors": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "window_size_samples": 100,
+    "stride_samples": 50,
+    "overlap_fraction": 0.5,
+    "minimum_continuous_sensors": 2,
+    "candidate_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "restricted_classes": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9,
+        101,
+        105,
+        106
+    ],
+    "wells": 31,
+    "instances": 593,
+    "homogeneous_labels": true,
+    "segment_aligned_windows": true,
+    "missing_values_preserved": true,
+    "imputation_applied": false,
+    "normalization_applied": false,
+    "balancing_applied": false,
+    "test_data_accessed": false,
+    "class_eligibility": "Pending grouped cross-validation verification",
+    "artifacts": {
+        "02_X_development.npy": {
+            "relative_path": "data/02_X_development.npy",
+            "size_bytes": 772604128,
+            "sha256": "bf41cec941487397f3298c72a6df4cb49757112a3680bd797890bcc5ad82a2d4"
+        },
+        "02_y_development.npy": {
+            "relative_path": "data/02_y_development.npy",
+            "size_bytes": 772732,
+            "sha256": "80dec9a11c5c8fc5476abf2b9929eba6cba921e95e131166724b9c2ace10ca3b"
+        },
+        "02_window_index.parquet": {
+            "relative_path": "data/02_window_index.parquet",
+            "size_bytes": 7797999,
+            "sha256": "20778084d3feb82bacf4af68db7b57ef9922ee2029f8e78e8cc6c29dfc14f8ac"
+        }
+    }
+}

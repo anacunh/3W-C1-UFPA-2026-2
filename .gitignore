@@ -1,0 +1,11 @@
+.env*
+.ipynb_checkpoints/
+__pycache__/
+data/raw/
+*.npy
+*.npz
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.pem

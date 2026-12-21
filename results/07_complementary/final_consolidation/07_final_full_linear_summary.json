@@ -1,0 +1,11 @@
+{
+    "model": "LogisticRegression",
+    "windows": 386302,
+    "converged": true,
+    "macro_f1_mean": 0.1279763044321781,
+    "macro_f1_std": 0.0520881978708001,
+    "macro_f1_pooled": 0.14731423495428925,
+    "balanced_accuracy_pooled": 0.26092742398416846,
+    "accuracy_pooled": 0.2312206512003562,
+    "weighted_f1_pooled": 0.2402427011726987
+}

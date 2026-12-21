@@ -1,0 +1,33 @@
+check,status
+Expected window count,PASS
+Expected array dimensions,PASS
+Expected target dimensions,PASS
+Float32 sensor representation,PASS
+Integer target representation,PASS
+Complete window metadata,PASS
+Unique window identifiers,PASS
+Continuous window identifiers,PASS
+Unique source window positions,PASS
+All candidate segments verified,PASS
+All candidate files processed,PASS
+All candidate wells processed,PASS
+Expected development well count,PASS
+Expected development instance count,PASS
+No reserved test wells,PASS
+No reserved test files,PASS
+All preliminary candidate classes,PASS
+No restricted classes,PASS
+Target and metadata agreement,PASS
+Correct window lengths,PASS
+Window starts within segments,PASS
+Window ends within segments,PASS
+Correct stride alignment,PASS
+Valid temporal duration,PASS
+Minimum continuous sensor coverage,PASS
+Sensor availability masks verified,PASS
+No infinite values,PASS
+Class-level count agreement,PASS
+File-level count agreement,PASS
+Well-level count agreement,PASS
+Class percentages sum to 100,PASS
+Minimum preliminary well representation,PASS

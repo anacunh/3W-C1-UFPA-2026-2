@@ -1,0 +1,16 @@
+parameter,value
+Dataset,3W 2.0.0
+Partition,V5
+Random seed,42
+Reserved windows,147490
+Reserved wells,8
+Expected reserved files,438
+Represented reserved files,437
+Eligible classes,"0, 2, 4, 8, 102, 107, 108, 109"
+Window size,100
+Window stride,50
+ML representation,60 statistical features
+DL representation,100 x 5 temporal input
+Primary evaluation metric,Macro F1
+Selected ML model,SoftVoting_sqrt_inverse
+Selected DL model,CNN1D_uniform

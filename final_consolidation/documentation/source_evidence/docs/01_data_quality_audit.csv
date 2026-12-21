@@ -1,0 +1,11 @@
+check,status
+All development files analyzed,PASS
+All development wells represented,PASS
+No test wells analyzed,PASS
+Unique file diagnostics,PASS
+Complete sensor diagnostics,PASS
+Sensor value accounting,PASS
+Label accounting,PASS
+Label distribution consistency,PASS
+Simultaneous availability accounting,PASS
+No file reading errors,PASS

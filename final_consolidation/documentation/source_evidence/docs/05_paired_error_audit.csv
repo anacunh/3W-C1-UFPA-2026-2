@@ -1,0 +1,7 @@
+check,passed
+Complete paired accounting,True
+ML correct accounting,True
+DL correct accounting,True
+Class support accounting,True
+Eight observed classes,True
+Eight reserved wells,True

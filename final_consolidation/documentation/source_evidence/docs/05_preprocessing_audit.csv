@@ -1,0 +1,21 @@
+check,status
+Development window count,PASS
+Development well count,PASS
+Development file count,PASS
+Reserved wells excluded,PASS
+Temporal dimensions,PASS
+Statistical dimensions,PASS
+Statistical data type,PASS
+Finite statistical features,PASS
+Feature ordering,PASS
+Sensor ordering,PASS
+Positive scales,PASS
+Standardized temporal means,PASS
+Standardized temporal deviations,PASS
+Class support,PASS
+Eligible classes,PASS
+Positive ML sample weights,PASS
+Normalized ML sample weights,PASS
+Uniform DL class weights,PASS
+Window order preserved,PASS
+Original target alignment,PASS

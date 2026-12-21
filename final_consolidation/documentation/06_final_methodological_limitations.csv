@@ -1,0 +1,17 @@
+limitation,evidence,status
+Limited independent test clusters,Eight reserved wells,Documented
+Temporal dependence,Overlapping windows,Documented
+Class and instance imbalance,Unequal class and file coverage,Documented
+Architecture and representation confounding,Tree ensemble versus temporal CNN1D,Documented
+Exploratory statistical inference,Paired bootstrap with eight well clusters,Documented
+Overfitting not established,Validation loss unavailable in training history,Documented
+Reserved file coverage,437 of 438 reserved files represented,Pending source verification
+Causal explanation not established,Observational diagnostic and perturbation analyses,Documented
+Incomplete distribution shift assessment,Descriptive class and sensor distribution evidence,Documented
+Different validation and test aggregation,Mean fold-level Macro F1 versus pooled reserved-test Macro F1.,Documented
+Different XAI output scales,Normalized TreeSHAP component attributions versus Integrated Gradients logit attributions.,Documented
+Artificial sensor perturbations,Median replacement does not reproduce every possible physical sensor failure.,Documented
+Illustrative temporal cases,Four deterministically selected cases are not statistically representative.,Documented
+Hardware-specific computational cost,Recorded CPU preprocessing and inference times.,Documented
+Weighted F1 reference availability,"Weighted F1 was recomputed from frozen predictions, but no corresponding reference was available in the previous JSON summaries.",Documented
+Operational deployment not established,Substantial classification errors and zero F1 for multiple minority classes.,Documented

@@ -1,0 +1,15 @@
+{
+    "signature": "b1bcb45cd625842de33712592825d1db5529375069f0988c70a7f4354357f4fd",
+    "protocol_sha256": "497240d1830ddb39f5feea667049c4cc021edd550db649ffd85ee61435028725",
+    "predictions_sha256": "e2eba74a16245a2bdda4c8a2a4506f6a87f6067e976473194a6ee368968e7321",
+    "cost_sha256": "5c0daa791acbd1854006689fa8c7cdbc3cb4dd7e96c9b27bc93223a66cdd9826",
+    "windows": 147490,
+    "ml_device": "cpu",
+    "dl_device": "cpu",
+    "gpu": null,
+    "python": "3.13.18",
+    "pytorch": "2.14.1+cpu",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "reserved_test_evaluated": true
+}

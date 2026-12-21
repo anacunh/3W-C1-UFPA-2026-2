@@ -1,0 +1,15 @@
+limitation,evidence,implication
+Class imbalance,553.39:1 largest-to-smallest class ratio.,Unequal class representation may affect recognition.
+Limited well diversity,31 eligible development wells.,Window counts exceed independent experimental units.
+Class concentration,85.48% of class 2 windows originate from WELL-00011.,Rare-class performance may depend on fold assignment.
+Sensor availability,Missing and constant channels vary across wells.,Sensor availability may influence generalization.
+Extreme measurements,Extreme original P-TPT values in WELL-00015.,Normalization may be sensitive to extreme measurements.
+Limited class recognition,Selected CNN1D obtained zero recall for classes 2 and 4.,Recognition remains incomplete for eligible classes.
+Class 107 generalization,"All 36,056 correct predictions originate from one well.",Aggregate performance masks well-level variability.
+Window dependence,Adjacent windows overlap by 50%.,Windows cannot be treated as independent observations.
+Temporal segmentation,Windows are extracted from homogeneous labeled segments.,Continuous online detection requires separate evaluation.
+Restricted classification scope,Eight of seventeen original temporal labels retained.,Results apply to the eligible classification scope.
+Probability confidence,Mean maximum probability exceeds pooled accuracy.,Additional calibration assessment is warranted.
+Validation-based selection,Candidate selection uses grouped development folds.,Reserved evaluation remains necessary.
+Computational reproducibility,CUDA non-deterministic operation warnings were observed.,Exact numerical replication may vary.
+Historical dataset exposure,Historical access verification remains pending.,Strict blindness cannot yet be established.

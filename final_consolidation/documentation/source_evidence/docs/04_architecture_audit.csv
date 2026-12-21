@@ -1,0 +1,37 @@
+architecture,check,status
+CNN1D,Expected output dimensions,PASS
+CNN1D,Finite training logits,PASS
+CNN1D,Finite evaluation logits,PASS
+CNN1D,Finite loss,PASS
+CNN1D,Positive trainable parameter count,PASS
+CNN1D,All gradients available,PASS
+CNN1D,Finite gradients,PASS
+CNN1D,Positive gradient norm,PASS
+CNN1D,Valid probability normalization,PASS
+CNN1D,Valid probability range,PASS
+CNN1D,Consistent evaluation predictions,PASS
+CNN1D,No optimizer parameter update,PASS
+GRU,Expected output dimensions,PASS
+GRU,Finite training logits,PASS
+GRU,Finite evaluation logits,PASS
+GRU,Finite loss,PASS
+GRU,Positive trainable parameter count,PASS
+GRU,All gradients available,PASS
+GRU,Finite gradients,PASS
+GRU,Positive gradient norm,PASS
+GRU,Valid probability normalization,PASS
+GRU,Valid probability range,PASS
+GRU,Consistent evaluation predictions,PASS
+GRU,No optimizer parameter update,PASS
+Transformer,Expected output dimensions,PASS
+Transformer,Finite training logits,PASS
+Transformer,Finite evaluation logits,PASS
+Transformer,Finite loss,PASS
+Transformer,Positive trainable parameter count,PASS
+Transformer,All gradients available,PASS
+Transformer,Finite gradients,PASS
+Transformer,Positive gradient norm,PASS
+Transformer,Valid probability normalization,PASS
+Transformer,Valid probability range,PASS
+Transformer,Consistent evaluation predictions,PASS
+Transformer,No optimizer parameter update,PASS

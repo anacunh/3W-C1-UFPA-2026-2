@@ -1,0 +1,25 @@
+check,status
+Original development windows,PASS
+Original development wells,PASS
+Original eligible classes,PASS
+Complementary sample size,PASS
+Complementary well coverage,PASS
+Original exploratory audit,PASS
+Linear baseline audit,PASS
+Validation comparison audit,PASS
+LSTM audit,PASS
+InceptionTime audit,PASS
+Full development convergence,PASS
+Complementary linear convergence,PASS
+Complete validation configurations,PASS
+Complete fold evaluations,PASS
+Complete random-grouped comparisons,PASS
+Complete complementary model comparison,PASS
+Matched sample dimensions,PASS
+Matched grouped folds,PASS
+Complete statistical sensitivity analysis,PASS
+Complete sensitivity cluster accounting,PASS
+Finite complementary metrics,PASS
+Complete methodological limitations,PASS
+Complete final figure exports,PASS
+Complete corrected prediction accounting,PASS

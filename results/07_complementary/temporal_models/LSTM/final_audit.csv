@@ -1,0 +1,21 @@
+check,status
+Original complementary sample,PASS
+Original grouped assignments,PASS
+Three validation folds,PASS
+No shared training-validation wells,PASS
+All epochs completed,PASS
+Finite training losses,PASS
+Complete preprocessing records,PASS
+One prediction per window,PASS
+Valid class predictions,PASS
+Finite probabilities,PASS
+Probability normalization,PASS
+Probability bounds,PASS
+Prediction decision rule,PASS
+Eight evaluated classes,PASS
+Complete class support,PASS
+Complete confusion matrix,PASS
+Macro F1 accounting,PASS
+Finite global metrics,PASS
+Three saved checkpoints,PASS
+Complete figure exports,PASS

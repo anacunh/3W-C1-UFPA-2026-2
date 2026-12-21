@@ -1,0 +1,174 @@
+candidate,fold,check,status
+RandomForest_uniform,1,Disjoint training and validation wells,PASS
+RandomForest_uniform,1,No reserved test wells,PASS
+RandomForest_uniform,1,All training classes represented,PASS
+RandomForest_uniform,1,All validation classes represented,PASS
+RandomForest_uniform,1,Valid training weights,PASS
+RandomForest_uniform,1,Valid probability matrix,PASS
+RandomForest_uniform,1,Valid metric values,PASS
+RandomForest_uniform,1,Complete class-level evaluation,PASS
+RandomForest_uniform,1,Checkpoint available,PASS
+ExtraTrees_uniform,1,Disjoint training and validation wells,PASS
+ExtraTrees_uniform,1,No reserved test wells,PASS
+ExtraTrees_uniform,1,All training classes represented,PASS
+ExtraTrees_uniform,1,All validation classes represented,PASS
+ExtraTrees_uniform,1,Valid training weights,PASS
+ExtraTrees_uniform,1,Valid probability matrix,PASS
+ExtraTrees_uniform,1,Valid metric values,PASS
+ExtraTrees_uniform,1,Complete class-level evaluation,PASS
+ExtraTrees_uniform,1,Checkpoint available,PASS
+XGBoost_uniform,1,Disjoint training and validation wells,PASS
+XGBoost_uniform,1,No reserved test wells,PASS
+XGBoost_uniform,1,All training classes represented,PASS
+XGBoost_uniform,1,All validation classes represented,PASS
+XGBoost_uniform,1,Valid training weights,PASS
+XGBoost_uniform,1,Valid probability matrix,PASS
+XGBoost_uniform,1,Valid metric values,PASS
+XGBoost_uniform,1,Complete class-level evaluation,PASS
+XGBoost_uniform,1,Checkpoint available,PASS
+RandomForest_sqrt_inverse,1,Disjoint training and validation wells,PASS
+RandomForest_sqrt_inverse,1,No reserved test wells,PASS
+RandomForest_sqrt_inverse,1,All training classes represented,PASS
+RandomForest_sqrt_inverse,1,All validation classes represented,PASS
+RandomForest_sqrt_inverse,1,Valid training weights,PASS
+RandomForest_sqrt_inverse,1,Valid probability matrix,PASS
+RandomForest_sqrt_inverse,1,Valid metric values,PASS
+RandomForest_sqrt_inverse,1,Complete class-level evaluation,PASS
+RandomForest_sqrt_inverse,1,Checkpoint available,PASS
+ExtraTrees_sqrt_inverse,1,Disjoint training and validation wells,PASS
+ExtraTrees_sqrt_inverse,1,No reserved test wells,PASS
+ExtraTrees_sqrt_inverse,1,All training classes represented,PASS
+ExtraTrees_sqrt_inverse,1,All validation classes represented,PASS
+ExtraTrees_sqrt_inverse,1,Valid training weights,PASS
+ExtraTrees_sqrt_inverse,1,Valid probability matrix,PASS
+ExtraTrees_sqrt_inverse,1,Valid metric values,PASS
+ExtraTrees_sqrt_inverse,1,Complete class-level evaluation,PASS
+ExtraTrees_sqrt_inverse,1,Checkpoint available,PASS
+XGBoost_sqrt_inverse,1,Disjoint training and validation wells,PASS
+XGBoost_sqrt_inverse,1,No reserved test wells,PASS
+XGBoost_sqrt_inverse,1,All training classes represented,PASS
+XGBoost_sqrt_inverse,1,All validation classes represented,PASS
+XGBoost_sqrt_inverse,1,Valid training weights,PASS
+XGBoost_sqrt_inverse,1,Valid probability matrix,PASS
+XGBoost_sqrt_inverse,1,Valid metric values,PASS
+XGBoost_sqrt_inverse,1,Complete class-level evaluation,PASS
+XGBoost_sqrt_inverse,1,Checkpoint available,PASS
+RandomForest_uniform,2,Disjoint training and validation wells,PASS
+RandomForest_uniform,2,No reserved test wells,PASS
+RandomForest_uniform,2,All training classes represented,PASS
+RandomForest_uniform,2,All validation classes represented,PASS
+RandomForest_uniform,2,Valid training weights,PASS
+RandomForest_uniform,2,Valid probability matrix,PASS
+RandomForest_uniform,2,Valid metric values,PASS
+RandomForest_uniform,2,Complete class-level evaluation,PASS
+RandomForest_uniform,2,Checkpoint available,PASS
+ExtraTrees_uniform,2,Disjoint training and validation wells,PASS
+ExtraTrees_uniform,2,No reserved test wells,PASS
+ExtraTrees_uniform,2,All training classes represented,PASS
+ExtraTrees_uniform,2,All validation classes represented,PASS
+ExtraTrees_uniform,2,Valid training weights,PASS
+ExtraTrees_uniform,2,Valid probability matrix,PASS
+ExtraTrees_uniform,2,Valid metric values,PASS
+ExtraTrees_uniform,2,Complete class-level evaluation,PASS
+ExtraTrees_uniform,2,Checkpoint available,PASS
+XGBoost_uniform,2,Disjoint training and validation wells,PASS
+XGBoost_uniform,2,No reserved test wells,PASS
+XGBoost_uniform,2,All training classes represented,PASS
+XGBoost_uniform,2,All validation classes represented,PASS
+XGBoost_uniform,2,Valid training weights,PASS
+XGBoost_uniform,2,Valid probability matrix,PASS
+XGBoost_uniform,2,Valid metric values,PASS
+XGBoost_uniform,2,Complete class-level evaluation,PASS
+XGBoost_uniform,2,Checkpoint available,PASS
+RandomForest_sqrt_inverse,2,Disjoint training and validation wells,PASS
+RandomForest_sqrt_inverse,2,No reserved test wells,PASS
+RandomForest_sqrt_inverse,2,All training classes represented,PASS
+RandomForest_sqrt_inverse,2,All validation classes represented,PASS
+RandomForest_sqrt_inverse,2,Valid training weights,PASS
+RandomForest_sqrt_inverse,2,Valid probability matrix,PASS
+RandomForest_sqrt_inverse,2,Valid metric values,PASS
+RandomForest_sqrt_inverse,2,Complete class-level evaluation,PASS
+RandomForest_sqrt_inverse,2,Checkpoint available,PASS
+ExtraTrees_sqrt_inverse,2,Disjoint training and validation wells,PASS
+ExtraTrees_sqrt_inverse,2,No reserved test wells,PASS
+ExtraTrees_sqrt_inverse,2,All training classes represented,PASS
+ExtraTrees_sqrt_inverse,2,All validation classes represented,PASS
+ExtraTrees_sqrt_inverse,2,Valid training weights,PASS
+ExtraTrees_sqrt_inverse,2,Valid probability matrix,PASS
+ExtraTrees_sqrt_inverse,2,Valid metric values,PASS
+ExtraTrees_sqrt_inverse,2,Complete class-level evaluation,PASS
+ExtraTrees_sqrt_inverse,2,Checkpoint available,PASS
+XGBoost_sqrt_inverse,2,Disjoint training and validation wells,PASS
+XGBoost_sqrt_inverse,2,No reserved test wells,PASS
+XGBoost_sqrt_inverse,2,All training classes represented,PASS
+XGBoost_sqrt_inverse,2,All validation classes represented,PASS
+XGBoost_sqrt_inverse,2,Valid training weights,PASS
+XGBoost_sqrt_inverse,2,Valid probability matrix,PASS
+XGBoost_sqrt_inverse,2,Valid metric values,PASS
+XGBoost_sqrt_inverse,2,Complete class-level evaluation,PASS
+XGBoost_sqrt_inverse,2,Checkpoint available,PASS
+RandomForest_uniform,3,Disjoint training and validation wells,PASS
+RandomForest_uniform,3,No reserved test wells,PASS
+RandomForest_uniform,3,All training classes represented,PASS
+RandomForest_uniform,3,All validation classes represented,PASS
+RandomForest_uniform,3,Valid training weights,PASS
+RandomForest_uniform,3,Valid probability matrix,PASS
+RandomForest_uniform,3,Valid metric values,PASS
+RandomForest_uniform,3,Complete class-level evaluation,PASS
+RandomForest_uniform,3,Checkpoint available,PASS
+ExtraTrees_uniform,3,Disjoint training and validation wells,PASS
+ExtraTrees_uniform,3,No reserved test wells,PASS
+ExtraTrees_uniform,3,All training classes represented,PASS
+ExtraTrees_uniform,3,All validation classes represented,PASS
+ExtraTrees_uniform,3,Valid training weights,PASS
+ExtraTrees_uniform,3,Valid probability matrix,PASS
+ExtraTrees_uniform,3,Valid metric values,PASS
+ExtraTrees_uniform,3,Complete class-level evaluation,PASS
+ExtraTrees_uniform,3,Checkpoint available,PASS
+XGBoost_uniform,3,Disjoint training and validation wells,PASS
+XGBoost_uniform,3,No reserved test wells,PASS
+XGBoost_uniform,3,All training classes represented,PASS
+XGBoost_uniform,3,All validation classes represented,PASS
+XGBoost_uniform,3,Valid training weights,PASS
+XGBoost_uniform,3,Valid probability matrix,PASS
+XGBoost_uniform,3,Valid metric values,PASS
+XGBoost_uniform,3,Complete class-level evaluation,PASS
+XGBoost_uniform,3,Checkpoint available,PASS
+RandomForest_sqrt_inverse,3,Disjoint training and validation wells,PASS
+RandomForest_sqrt_inverse,3,No reserved test wells,PASS
+RandomForest_sqrt_inverse,3,All training classes represented,PASS
+RandomForest_sqrt_inverse,3,All validation classes represented,PASS
+RandomForest_sqrt_inverse,3,Valid training weights,PASS
+RandomForest_sqrt_inverse,3,Valid probability matrix,PASS
+RandomForest_sqrt_inverse,3,Valid metric values,PASS
+RandomForest_sqrt_inverse,3,Complete class-level evaluation,PASS
+RandomForest_sqrt_inverse,3,Checkpoint available,PASS
+ExtraTrees_sqrt_inverse,3,Disjoint training and validation wells,PASS
+ExtraTrees_sqrt_inverse,3,No reserved test wells,PASS
+ExtraTrees_sqrt_inverse,3,All training classes represented,PASS
+ExtraTrees_sqrt_inverse,3,All validation classes represented,PASS
+ExtraTrees_sqrt_inverse,3,Valid training weights,PASS
+ExtraTrees_sqrt_inverse,3,Valid probability matrix,PASS
+ExtraTrees_sqrt_inverse,3,Valid metric values,PASS
+ExtraTrees_sqrt_inverse,3,Complete class-level evaluation,PASS
+ExtraTrees_sqrt_inverse,3,Checkpoint available,PASS
+XGBoost_sqrt_inverse,3,Disjoint training and validation wells,PASS
+XGBoost_sqrt_inverse,3,No reserved test wells,PASS
+XGBoost_sqrt_inverse,3,All training classes represented,PASS
+XGBoost_sqrt_inverse,3,All validation classes represented,PASS
+XGBoost_sqrt_inverse,3,Valid training weights,PASS
+XGBoost_sqrt_inverse,3,Valid probability matrix,PASS
+XGBoost_sqrt_inverse,3,Valid metric values,PASS
+XGBoost_sqrt_inverse,3,Complete class-level evaluation,PASS
+XGBoost_sqrt_inverse,3,Checkpoint available,PASS
+global,global,Expected training fits,PASS
+global,global,All candidate configurations,PASS
+global,global,Three folds per candidate,PASS
+global,global,Unique candidate-fold combinations,PASS
+global,global,All OOF predictions complete,PASS
+global,global,Every window predicted exactly once,PASS
+global,global,All OOF probabilities valid,PASS
+global,global,Complete class-level records,PASS
+global,global,All metrics finite,PASS
+global,global,No reserved test wells,PASS
+global,global,Training execution accounting,PASS

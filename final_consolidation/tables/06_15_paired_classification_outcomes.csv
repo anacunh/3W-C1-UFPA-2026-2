@@ -1,0 +1,5 @@
+paired_outcome,windows,fraction
+Both correct,56661,0.3841684181978439
+ML only correct,20919,0.14183334463353447
+DL only correct,9025,0.06119058919248763
+Both incorrect,60885,0.41280764797613395

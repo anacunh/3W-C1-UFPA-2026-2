@@ -1,0 +1,30 @@
+{
+  "dataset": "3W 2.0.0",
+  "partition": "V5",
+  "reserved_windows": 147490,
+  "reserved_wells": 8,
+  "represented_reserved_files": 437,
+  "selected_models": {
+    "ML": "SoftVoting_sqrt_inverse",
+    "DL": "CNN1D_uniform"
+  },
+  "primary_metric": "macro_f1",
+  "ML_macro_f1": 0.2522020453331476,
+  "DL_macro_f1": 0.1468008684260198,
+  "ML_advantage_macro_f1_pp": 10.54011769071278,
+  "ML_ece": 0.18280849573256422,
+  "DL_ece": 0.48988979056298726,
+  "bootstrap_fraction_ml_superior": 0.9829,
+  "paired_macro_f1_difference_ci95_pp": [
+    -21.261840081195448,
+    -0.3239478704107651
+  ],
+  "scientific_tables_exported": 42,
+  "scientific_evidence_topics": 10,
+  "methodological_limitations_preserved": true,
+  "causal_explanation_established": false,
+  "training_performed": false,
+  "new_experiments_performed": false,
+  "audit_passed": true,
+  "elapsed_seconds": 6.311282398000003
+}

@@ -1,0 +1,15 @@
+check,status
+All selected sensors analyzed,PASS
+All eligible wells assessed,PASS
+All windows accounted for,PASS
+No test wells analyzed,PASS
+No test instances analyzed,PASS
+Valid sensor ranges,PASS
+Finite target measurements available,PASS
+Maximum measurement verified,PASS
+Well-level finite measurement accounting,PASS
+Sensitivity scenarios complete,PASS
+Sensitivity window accounting,PASS
+Original window count preserved,PASS
+Original candidate classes preserved,PASS
+Original array remains read-only,PASS

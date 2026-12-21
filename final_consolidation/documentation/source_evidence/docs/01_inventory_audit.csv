@@ -1,0 +1,11 @@
+check,status
+Official archive checksum verified,PASS
+Complete archive coverage,PASS
+"All 1,119 instances mapped",PASS
+Unique file paths,PASS
+All files nonempty,PASS
+Development instances,PASS
+Test instances,PASS
+Development wells,PASS
+Test wells,PASS
+No well overlap,PASS

@@ -1,0 +1,25 @@
+check,status
+Comparative XAI completed,PASS
+Valid reserved manifest,PASS
+Complete reserved partition,PASS
+Original window identity,PASS
+Original true labels,PASS
+Frozen baseline reproduced,PASS
+Development median references,PASS
+Five independent sensor scenarios,PASS
+Complete global metrics,PASS
+Complete class metrics,PASS
+Complete ML predictions,PASS
+Complete DL predictions,PASS
+Finite global metrics,PASS
+Finite class metrics,PASS
+Paired correctness accounting,PASS
+Complete attribution comparison,PASS
+Complete class-sensor matrices,PASS
+Frozen ML models preserved,PASS
+Frozen CNN1D preserved,PASS
+Frozen predictions preserved,PASS
+Frozen protocol preserved,PASS
+Frozen preprocessing preserved,PASS
+Frozen reserved artifacts preserved,PASS
+Complete figure exports,PASS

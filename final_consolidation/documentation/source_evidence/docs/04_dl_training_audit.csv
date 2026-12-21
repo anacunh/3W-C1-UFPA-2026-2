@@ -1,0 +1,211 @@
+candidate,fold,check,status
+CNN1D_uniform,1,Complete training epochs,PASS
+CNN1D_uniform,1,Finite training losses,PASS
+CNN1D_uniform,1,Finite recorded gradients,PASS
+CNN1D_uniform,1,Complete training window coverage,PASS
+CNN1D_uniform,1,Disjoint well groups,PASS
+CNN1D_uniform,1,No reserved test wells,PASS
+CNN1D_uniform,1,Valid validation probabilities,PASS
+CNN1D_uniform,1,Valid metric ranges,PASS
+CNN1D_uniform,1,Complete class metrics,PASS
+CNN1D_uniform,1,Model checkpoint available,PASS
+CNN1D_uniform,1,OOF predictions available,PASS
+GRU_uniform,1,Complete training epochs,PASS
+GRU_uniform,1,Finite training losses,PASS
+GRU_uniform,1,Finite recorded gradients,PASS
+GRU_uniform,1,Complete training window coverage,PASS
+GRU_uniform,1,Disjoint well groups,PASS
+GRU_uniform,1,No reserved test wells,PASS
+GRU_uniform,1,Valid validation probabilities,PASS
+GRU_uniform,1,Valid metric ranges,PASS
+GRU_uniform,1,Complete class metrics,PASS
+GRU_uniform,1,Model checkpoint available,PASS
+GRU_uniform,1,OOF predictions available,PASS
+Transformer_uniform,1,Complete training epochs,PASS
+Transformer_uniform,1,Finite training losses,PASS
+Transformer_uniform,1,Finite recorded gradients,PASS
+Transformer_uniform,1,Complete training window coverage,PASS
+Transformer_uniform,1,Disjoint well groups,PASS
+Transformer_uniform,1,No reserved test wells,PASS
+Transformer_uniform,1,Valid validation probabilities,PASS
+Transformer_uniform,1,Valid metric ranges,PASS
+Transformer_uniform,1,Complete class metrics,PASS
+Transformer_uniform,1,Model checkpoint available,PASS
+Transformer_uniform,1,OOF predictions available,PASS
+CNN1D_sqrt_inverse,1,Complete training epochs,PASS
+CNN1D_sqrt_inverse,1,Finite training losses,PASS
+CNN1D_sqrt_inverse,1,Finite recorded gradients,PASS
+CNN1D_sqrt_inverse,1,Complete training window coverage,PASS
+CNN1D_sqrt_inverse,1,Disjoint well groups,PASS
+CNN1D_sqrt_inverse,1,No reserved test wells,PASS
+CNN1D_sqrt_inverse,1,Valid validation probabilities,PASS
+CNN1D_sqrt_inverse,1,Valid metric ranges,PASS
+CNN1D_sqrt_inverse,1,Complete class metrics,PASS
+CNN1D_sqrt_inverse,1,Model checkpoint available,PASS
+CNN1D_sqrt_inverse,1,OOF predictions available,PASS
+GRU_sqrt_inverse,1,Complete training epochs,PASS
+GRU_sqrt_inverse,1,Finite training losses,PASS
+GRU_sqrt_inverse,1,Finite recorded gradients,PASS
+GRU_sqrt_inverse,1,Complete training window coverage,PASS
+GRU_sqrt_inverse,1,Disjoint well groups,PASS
+GRU_sqrt_inverse,1,No reserved test wells,PASS
+GRU_sqrt_inverse,1,Valid validation probabilities,PASS
+GRU_sqrt_inverse,1,Valid metric ranges,PASS
+GRU_sqrt_inverse,1,Complete class metrics,PASS
+GRU_sqrt_inverse,1,Model checkpoint available,PASS
+GRU_sqrt_inverse,1,OOF predictions available,PASS
+Transformer_sqrt_inverse,1,Complete training epochs,PASS
+Transformer_sqrt_inverse,1,Finite training losses,PASS
+Transformer_sqrt_inverse,1,Finite recorded gradients,PASS
+Transformer_sqrt_inverse,1,Complete training window coverage,PASS
+Transformer_sqrt_inverse,1,Disjoint well groups,PASS
+Transformer_sqrt_inverse,1,No reserved test wells,PASS
+Transformer_sqrt_inverse,1,Valid validation probabilities,PASS
+Transformer_sqrt_inverse,1,Valid metric ranges,PASS
+Transformer_sqrt_inverse,1,Complete class metrics,PASS
+Transformer_sqrt_inverse,1,Model checkpoint available,PASS
+Transformer_sqrt_inverse,1,OOF predictions available,PASS
+CNN1D_uniform,2,Complete training epochs,PASS
+CNN1D_uniform,2,Finite training losses,PASS
+CNN1D_uniform,2,Finite recorded gradients,PASS
+CNN1D_uniform,2,Complete training window coverage,PASS
+CNN1D_uniform,2,Disjoint well groups,PASS
+CNN1D_uniform,2,No reserved test wells,PASS
+CNN1D_uniform,2,Valid validation probabilities,PASS
+CNN1D_uniform,2,Valid metric ranges,PASS
+CNN1D_uniform,2,Complete class metrics,PASS
+CNN1D_uniform,2,Model checkpoint available,PASS
+CNN1D_uniform,2,OOF predictions available,PASS
+GRU_uniform,2,Complete training epochs,PASS
+GRU_uniform,2,Finite training losses,PASS
+GRU_uniform,2,Finite recorded gradients,PASS
+GRU_uniform,2,Complete training window coverage,PASS
+GRU_uniform,2,Disjoint well groups,PASS
+GRU_uniform,2,No reserved test wells,PASS
+GRU_uniform,2,Valid validation probabilities,PASS
+GRU_uniform,2,Valid metric ranges,PASS
+GRU_uniform,2,Complete class metrics,PASS
+GRU_uniform,2,Model checkpoint available,PASS
+GRU_uniform,2,OOF predictions available,PASS
+Transformer_uniform,2,Complete training epochs,PASS
+Transformer_uniform,2,Finite training losses,PASS
+Transformer_uniform,2,Finite recorded gradients,PASS
+Transformer_uniform,2,Complete training window coverage,PASS
+Transformer_uniform,2,Disjoint well groups,PASS
+Transformer_uniform,2,No reserved test wells,PASS
+Transformer_uniform,2,Valid validation probabilities,PASS
+Transformer_uniform,2,Valid metric ranges,PASS
+Transformer_uniform,2,Complete class metrics,PASS
+Transformer_uniform,2,Model checkpoint available,PASS
+Transformer_uniform,2,OOF predictions available,PASS
+CNN1D_sqrt_inverse,2,Complete training epochs,PASS
+CNN1D_sqrt_inverse,2,Finite training losses,PASS
+CNN1D_sqrt_inverse,2,Finite recorded gradients,PASS
+CNN1D_sqrt_inverse,2,Complete training window coverage,PASS
+CNN1D_sqrt_inverse,2,Disjoint well groups,PASS
+CNN1D_sqrt_inverse,2,No reserved test wells,PASS
+CNN1D_sqrt_inverse,2,Valid validation probabilities,PASS
+CNN1D_sqrt_inverse,2,Valid metric ranges,PASS
+CNN1D_sqrt_inverse,2,Complete class metrics,PASS
+CNN1D_sqrt_inverse,2,Model checkpoint available,PASS
+CNN1D_sqrt_inverse,2,OOF predictions available,PASS
+GRU_sqrt_inverse,2,Complete training epochs,PASS
+GRU_sqrt_inverse,2,Finite training losses,PASS
+GRU_sqrt_inverse,2,Finite recorded gradients,PASS
+GRU_sqrt_inverse,2,Complete training window coverage,PASS
+GRU_sqrt_inverse,2,Disjoint well groups,PASS
+GRU_sqrt_inverse,2,No reserved test wells,PASS
+GRU_sqrt_inverse,2,Valid validation probabilities,PASS
+GRU_sqrt_inverse,2,Valid metric ranges,PASS
+GRU_sqrt_inverse,2,Complete class metrics,PASS
+GRU_sqrt_inverse,2,Model checkpoint available,PASS
+GRU_sqrt_inverse,2,OOF predictions available,PASS
+Transformer_sqrt_inverse,2,Complete training epochs,PASS
+Transformer_sqrt_inverse,2,Finite training losses,PASS
+Transformer_sqrt_inverse,2,Finite recorded gradients,PASS
+Transformer_sqrt_inverse,2,Complete training window coverage,PASS
+Transformer_sqrt_inverse,2,Disjoint well groups,PASS
+Transformer_sqrt_inverse,2,No reserved test wells,PASS
+Transformer_sqrt_inverse,2,Valid validation probabilities,PASS
+Transformer_sqrt_inverse,2,Valid metric ranges,PASS
+Transformer_sqrt_inverse,2,Complete class metrics,PASS
+Transformer_sqrt_inverse,2,Model checkpoint available,PASS
+Transformer_sqrt_inverse,2,OOF predictions available,PASS
+CNN1D_uniform,3,Complete training epochs,PASS
+CNN1D_uniform,3,Finite training losses,PASS
+CNN1D_uniform,3,Finite recorded gradients,PASS
+CNN1D_uniform,3,Complete training window coverage,PASS
+CNN1D_uniform,3,Disjoint well groups,PASS
+CNN1D_uniform,3,No reserved test wells,PASS
+CNN1D_uniform,3,Valid validation probabilities,PASS
+CNN1D_uniform,3,Valid metric ranges,PASS
+CNN1D_uniform,3,Complete class metrics,PASS
+CNN1D_uniform,3,Model checkpoint available,PASS
+CNN1D_uniform,3,OOF predictions available,PASS
+GRU_uniform,3,Complete training epochs,PASS
+GRU_uniform,3,Finite training losses,PASS
+GRU_uniform,3,Finite recorded gradients,PASS
+GRU_uniform,3,Complete training window coverage,PASS
+GRU_uniform,3,Disjoint well groups,PASS
+GRU_uniform,3,No reserved test wells,PASS
+GRU_uniform,3,Valid validation probabilities,PASS
+GRU_uniform,3,Valid metric ranges,PASS
+GRU_uniform,3,Complete class metrics,PASS
+GRU_uniform,3,Model checkpoint available,PASS
+GRU_uniform,3,OOF predictions available,PASS
+Transformer_uniform,3,Complete training epochs,PASS
+Transformer_uniform,3,Finite training losses,PASS
+Transformer_uniform,3,Finite recorded gradients,PASS
+Transformer_uniform,3,Complete training window coverage,PASS
+Transformer_uniform,3,Disjoint well groups,PASS
+Transformer_uniform,3,No reserved test wells,PASS
+Transformer_uniform,3,Valid validation probabilities,PASS
+Transformer_uniform,3,Valid metric ranges,PASS
+Transformer_uniform,3,Complete class metrics,PASS
+Transformer_uniform,3,Model checkpoint available,PASS
+Transformer_uniform,3,OOF predictions available,PASS
+CNN1D_sqrt_inverse,3,Complete training epochs,PASS
+CNN1D_sqrt_inverse,3,Finite training losses,PASS
+CNN1D_sqrt_inverse,3,Finite recorded gradients,PASS
+CNN1D_sqrt_inverse,3,Complete training window coverage,PASS
+CNN1D_sqrt_inverse,3,Disjoint well groups,PASS
+CNN1D_sqrt_inverse,3,No reserved test wells,PASS
+CNN1D_sqrt_inverse,3,Valid validation probabilities,PASS
+CNN1D_sqrt_inverse,3,Valid metric ranges,PASS
+CNN1D_sqrt_inverse,3,Complete class metrics,PASS
+CNN1D_sqrt_inverse,3,Model checkpoint available,PASS
+CNN1D_sqrt_inverse,3,OOF predictions available,PASS
+GRU_sqrt_inverse,3,Complete training epochs,PASS
+GRU_sqrt_inverse,3,Finite training losses,PASS
+GRU_sqrt_inverse,3,Finite recorded gradients,PASS
+GRU_sqrt_inverse,3,Complete training window coverage,PASS
+GRU_sqrt_inverse,3,Disjoint well groups,PASS
+GRU_sqrt_inverse,3,No reserved test wells,PASS
+GRU_sqrt_inverse,3,Valid validation probabilities,PASS
+GRU_sqrt_inverse,3,Valid metric ranges,PASS
+GRU_sqrt_inverse,3,Complete class metrics,PASS
+GRU_sqrt_inverse,3,Model checkpoint available,PASS
+GRU_sqrt_inverse,3,OOF predictions available,PASS
+Transformer_sqrt_inverse,3,Complete training epochs,PASS
+Transformer_sqrt_inverse,3,Finite training losses,PASS
+Transformer_sqrt_inverse,3,Finite recorded gradients,PASS
+Transformer_sqrt_inverse,3,Complete training window coverage,PASS
+Transformer_sqrt_inverse,3,Disjoint well groups,PASS
+Transformer_sqrt_inverse,3,No reserved test wells,PASS
+Transformer_sqrt_inverse,3,Valid validation probabilities,PASS
+Transformer_sqrt_inverse,3,Valid metric ranges,PASS
+Transformer_sqrt_inverse,3,Complete class metrics,PASS
+Transformer_sqrt_inverse,3,Model checkpoint available,PASS
+Transformer_sqrt_inverse,3,OOF predictions available,PASS
+global,global,All expected fits completed,PASS
+global,global,Three neural architectures,PASS
+global,global,Two weighting strategies,PASS
+global,global,Six candidate configurations,PASS
+global,global,Three folds per candidate,PASS
+global,global,Unique candidate-fold combinations,PASS
+global,global,Complete training histories,PASS
+global,global,All windows predicted once per configuration,PASS
+global,global,All OOF probabilities valid,PASS
+global,global,Complete class-level results,PASS
+global,global,All checkpoint records,PASS
+global,global,No reserved test wells,PASS

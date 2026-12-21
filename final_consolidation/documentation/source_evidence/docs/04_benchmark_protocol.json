@@ -1,0 +1,32 @@
+{
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.56317138671875,
+    "architectures": [
+        "CNN1D",
+        "GRU",
+        "Transformer"
+    ],
+    "batch_size": 512,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "loss": "CrossEntropyLoss",
+    "precision": "float32",
+    "benchmark_fold": 1,
+    "benchmark_windows": 28160,
+    "warmup_batches": 5,
+    "timed_training_batches": 30,
+    "inference_batches": 20,
+    "epoch_scenarios": [
+        5,
+        10,
+        15
+    ],
+    "planned_fits": 18,
+    "planning_overhead_fraction": 0.3,
+    "benchmark_models_retained": false,
+    "validation_performance_used": false,
+    "reserved_test_accessed": false
+}

@@ -1,0 +1,12 @@
+topic,required_literature,status
+3W dataset,Original dataset publication and version 2.0 documentation,Requires bibliographic verification
+Industrial event classification,Previous oil-well anomaly classification studies,Requires bibliographic verification
+Machine learning,"Random Forest, Extra Trees and XGBoost",Requires bibliographic verification
+Deep learning,"CNN1D, GRU, Transformer and time-series classification",Requires bibliographic verification
+Comparative performance,Tree-based learning versus neural networks under limited and structured data conditions,Requires bibliographic verification
+Class imbalance,Multiclass imbalance and independent event diversity,Requires bibliographic verification
+Explainable AI,"SHAP, TreeSHAP and Integrated Gradients",Requires bibliographic verification
+Predictive calibration,"Expected calibration error, confidence and multiclass probability calibration",Requires bibliographic verification
+Generalization,"Grouped validation, distribution shift and industrial time-series generalization",Requires bibliographic verification
+Statistical uncertainty,Cluster bootstrap and dependent observations,Requires bibliographic verification
+Sensor robustness,Missing sensor information and perturbation-based evaluation,Requires bibliographic verification

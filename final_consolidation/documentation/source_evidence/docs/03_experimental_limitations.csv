@@ -1,0 +1,12 @@
+topic,evidence,implication
+Class imbalance,The largest class contains 167677 windows and the smallest contains 303 windows.,Minority-class performance requires specific interpretation.
+Limited well diversity,Several eligible classes are represented by only four or five development wells.,Window counts overstate the number of independent experimental units.
+Well-level heterogeneity,Classification performance varies across wells.,Pooled metrics may conceal local generalization difficulties.
+Sensor availability,"Missing measurement fractions differ across sensors, wells and classes.",Measurement availability may influence predictive behavior.
+Limited class recognition,"The selected configuration obtained zero OOF recall for classes 2, 4 and 107.",The selected classifier has substantial limitations for these classes.
+Class 107,98374 fully observed class 107 windows were incorrectly classified.,Missing measurements alone cannot explain the observed classification failure.
+Window dependence,Consecutive windows use 50 percent overlap.,Windows cannot be treated as independent experimental replicates.
+Temporal segmentation,Windows were constructed within homogeneous reference-label segments.,Continuous-stream deployment requires a separate evaluation.
+Restricted classification scope,Eight of seventeen original temporal labels were retained for grouped modeling.,Results apply to the eligible class subset.
+Validation-based model selection,Candidate ranking used grouped development cross-validation.,Selected OOF performance may be optimistic and requires reserved test evaluation.
+Historical dataset exposure,Historical access to reserved wells requires separate verification.,Blind-test status must remain unconfirmed until historical exposure is reviewed.

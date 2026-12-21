@@ -1,0 +1,11 @@
+topic,finding,interpretation,limitation,source_table
+Global predictive performance,ML Macro F1: 25.22%; DL Macro F1: 14.68%.,ML achieved higher reserved-test Macro F1.,Specific evaluated configurations only.,06_11_final_model_comparison.csv
+Class imbalance,Largest-to-smallest class ratio: 965.66:1.,Unequal class support complicates minority-class recognition.,Association does not establish causality.,06_30_class_support_diagnostic.csv
+Predictive calibration,ML ECE: 0.1828; DL ECE: 0.4899.,DL exhibited greater calibration error.,Calibration is specific to the reserved distribution.,06_35_predictive_calibration.csv
+Sensor robustness,Mean ML Macro F1 drop: 3.54 pp; mean DL drop: 0.70 pp.,DL exhibited a smaller mean signed degradation.,Different baselines and controlled median replacement.,06_25_sensor_robustness.csv
+Comparative explainability,TreeSHAP and Integrated Gradients reveal different sensor attribution profiles.,The approaches rely differently on available sensor information.,Different attribution methods and output scales.,06_23_comparative_sensor_attribution.csv
+Complementary predictions,ML-only correct: 20919; DL-only correct: 9025.,Both approaches exhibit complementary classification behavior.,No new ensemble is selected using reserved predictions.,06_15_paired_classification_outcomes.csv
+Statistical uncertainty,ML superior in 98.29% of paired well-bootstrap replicates.,The observed Macro F1 advantage was consistent across most resamples.,Exploratory inference based on eight reserved wells.,06_39_bootstrap_uncertainty.csv
+Well sensitivity,ML superior after excluding 8 of 8 individual wells.,The observed advantage does not depend exclusively on one well.,Sensitivity is restricted to the evaluated wells.,06_40_leave_one_well_out.csv
+Training behavior,Training history recovered without validation-loss trajectories.,Overfitting cannot be established directly.,Incomplete epoch-level validation evidence.,06_09_dl_training_history.csv
+Reserved file coverage,437 of 438 files represented.,One reserved file has no represented evaluation windows.,Exact exclusion reason remains unverified.,06_41_reserved_file_coverage.csv

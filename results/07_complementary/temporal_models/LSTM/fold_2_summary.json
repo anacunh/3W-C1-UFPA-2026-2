@@ -1,0 +1,62 @@
+{
+    "configuration_sha256": "c6921b10b11e368f8e1e038ac465e9eccddb4499fcde001d2f706ea49264b3bc",
+    "checkpoint_sha256": "e017b6fb162b40ba33afb59f963c475cff52abb8dc5748bbf6a093d9432c1e25",
+    "metrics": {
+        "model": "LSTM",
+        "fold": 2,
+        "training_windows": 12003,
+        "validation_windows": 7321,
+        "training_wells": 21,
+        "validation_wells": 10,
+        "shared_wells": 0,
+        "parameters": 52104,
+        "training_seconds": 322.37451189600006,
+        "inference_seconds": 5.726358260999859,
+        "macro_f1": 0.32356774837611724,
+        "balanced_accuracy": 0.4006560522045883,
+        "accuracy": 0.5631744297227155,
+        "weighted_f1": 0.4976296210112989
+    },
+    "preprocessing": [
+        {
+            "model": "LSTM",
+            "fold": 2,
+            "sensor": "P-TPT",
+            "median": 11390640.0,
+            "mean": 14658372.784454172,
+            "std": 12091379.9157314
+        },
+        {
+            "model": "LSTM",
+            "fold": 2,
+            "sensor": "T-TPT",
+            "median": 70.03845977783203,
+            "mean": 72.3930341254581,
+            "std": 31.69551648157074
+        },
+        {
+            "model": "LSTM",
+            "fold": 2,
+            "sensor": "P-ANULAR",
+            "median": 19772610.0,
+            "mean": 16753035.102544708,
+            "std": 7134680.997197827
+        },
+        {
+            "model": "LSTM",
+            "fold": 2,
+            "sensor": "P-JUS-CKGL",
+            "median": 15379930.0,
+            "mean": 14480804.295580788,
+            "std": 5414174.654525376
+        },
+        {
+            "model": "LSTM",
+            "fold": 2,
+            "sensor": "P-MON-CKP",
+            "median": 3171875.0,
+            "mean": 3918280.1296193334,
+            "std": 3276632.0281621395
+        }
+    ]
+}

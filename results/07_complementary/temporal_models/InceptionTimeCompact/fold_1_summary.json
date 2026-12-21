@@ -1,0 +1,62 @@
+{
+    "configuration_sha256": "7d6f670e1a0a79ef9047bb450f010b4eef4a1bd927c8d5a8b722deba04996887",
+    "checkpoint_sha256": "dfd521fc25787dcbf9736f1b89f40f5d4eebee3163f7fe4e6ca310b0eb64e982",
+    "metrics": {
+        "model": "InceptionTimeCompact",
+        "fold": 1,
+        "training_windows": 13289,
+        "validation_windows": 6035,
+        "training_wells": 20,
+        "validation_wells": 11,
+        "shared_wells": 0,
+        "parameters": 119272,
+        "training_seconds": 1292.599358302,
+        "inference_seconds": 10.77657641299993,
+        "macro_f1": 0.15422651293766657,
+        "balanced_accuracy": 0.22611388958768563,
+        "accuracy": 0.32659486329743165,
+        "weighted_f1": 0.24206815199181533
+    },
+    "preprocessing": [
+        {
+            "model": "InceptionTimeCompact",
+            "fold": 1,
+            "sensor": "P-TPT",
+            "median": 10961345.0,
+            "mean": 16783128.123871624,
+            "std": 92109375.667162
+        },
+        {
+            "model": "InceptionTimeCompact",
+            "fold": 1,
+            "sensor": "T-TPT",
+            "median": 69.94525146484375,
+            "mean": 69.18511754390408,
+            "std": 45.21568516878066
+        },
+        {
+            "model": "InceptionTimeCompact",
+            "fold": 1,
+            "sensor": "P-ANULAR",
+            "median": 12249040.0,
+            "mean": 14773889.162737815,
+            "std": 6683448.407874119
+        },
+        {
+            "model": "InceptionTimeCompact",
+            "fold": 1,
+            "sensor": "P-JUS-CKGL",
+            "median": 13756890.0,
+            "mean": 13426673.236808192,
+            "std": 4524060.785517727
+        },
+        {
+            "model": "InceptionTimeCompact",
+            "fold": 1,
+            "sensor": "P-MON-CKP",
+            "median": 2344158.0,
+            "mean": 2368911.8086749557,
+            "std": 1145004.4479801964
+        }
+    ]
+}

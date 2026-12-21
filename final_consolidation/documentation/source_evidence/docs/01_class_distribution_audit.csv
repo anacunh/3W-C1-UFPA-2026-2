@@ -1,0 +1,16 @@
+check,status
+All development files represented in quality inventory,PASS
+Expected development wells,PASS
+Development labels only,PASS
+No test well observations,PASS
+Observation accounting,PASS
+Original label count preserved,PASS
+Labeled observation accounting,PASS
+Well-level observation accounting,PASS
+Group observation accounting,PASS
+Class percentages sum to 100,PASS
+Valid well-level concentration,PASS
+Well shares sum to 100 per class,PASS
+No class removed,PASS
+Coverage groups are disjoint,PASS
+All classes assessed,PASS

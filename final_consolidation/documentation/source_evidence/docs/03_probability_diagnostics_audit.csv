@@ -1,0 +1,16 @@
+check,status
+All configurations analyzed,PASS
+All configuration-class pairs,PASS
+All configuration-fold-class pairs,PASS
+All original classes preserved,PASS
+Complete window accounting,PASS
+Valid top-1 recall,PASS
+Valid top-3 recall,PASS
+Top-2 recall includes top-1,PASS
+Top-3 recall includes top-2,PASS
+Valid mean true-class probability,PASS
+Valid mean class ranking,PASS
+Selected recall agreement,PASS
+Selected prediction agreement,PASS
+Complete class 107 diagnostics,PASS
+No reserved test wells,PASS

@@ -1,0 +1,100 @@
+{
+    "experiment_id": "fadacd4095a93152b111f56337f59f4700135e34662c26f9cfbf7ccb182d44f9",
+    "dataset_version": "2.0.0",
+    "partition": "V5",
+    "selection_metric": "Mean fold Macro F1",
+    "selection_scope": "Development well-grouped cross-validation",
+    "candidate": "SoftVoting_sqrt_inverse",
+    "configuration_type": "Ensemble",
+    "members": [
+        {
+            "candidate": "RandomForest_sqrt_inverse",
+            "model": "RandomForest",
+            "weighting": "sqrt_inverse",
+            "ensemble_weight": 0.3333333333333333,
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 18,
+                "min_samples_split": 2,
+                "min_samples_leaf": 3,
+                "max_features": "sqrt",
+                "bootstrap": true,
+                "random_state": 42,
+                "n_jobs": 2
+            }
+        },
+        {
+            "candidate": "ExtraTrees_sqrt_inverse",
+            "model": "ExtraTrees",
+            "weighting": "sqrt_inverse",
+            "ensemble_weight": 0.3333333333333333,
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 18,
+                "min_samples_split": 2,
+                "min_samples_leaf": 3,
+                "max_features": "sqrt",
+                "bootstrap": false,
+                "random_state": 42,
+                "n_jobs": 2
+            }
+        },
+        {
+            "candidate": "XGBoost_sqrt_inverse",
+            "model": "XGBoost",
+            "weighting": "sqrt_inverse",
+            "ensemble_weight": 0.3333333333333333,
+            "parameters": {
+                "n_estimators": 100,
+                "max_depth": 6,
+                "learning_rate": 0.1,
+                "subsample": 0.8,
+                "colsample_bytree": 0.8,
+                "min_child_weight": 1,
+                "reg_lambda": 1.0,
+                "reg_alpha": 0.0,
+                "objective": "multi:softprob",
+                "num_class": 8,
+                "eval_metric": "mlogloss",
+                "tree_method": "hist",
+                "device": "cpu",
+                "random_state": 42,
+                "n_jobs": 2,
+                "verbosity": 0
+            }
+        }
+    ],
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "encoded_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "development_windows": 386302,
+    "statistical_features": 60,
+    "grouped_folds": 3,
+    "macro_f1_mean": 0.27335109058720714,
+    "macro_f1_std": 0.012929345918696768,
+    "macro_f1_pooled": 0.2654979993784828,
+    "balanced_accuracy_mean": 0.3336361866387463,
+    "baseline_macro_f1": 0.057053572322996016,
+    "gain_over_baseline_pp": 21.629751826421113,
+    "exceeds_baseline": true,
+    "random_seed": 42,
+    "reserved_test_accessed_in_selection": false,
+    "final_refit_completed": false
+}

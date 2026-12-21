@@ -1,0 +1,106 @@
+{
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "seed": 42,
+    "n_folds": 3,
+    "primary_metric": "macro_f1",
+    "selection_criterion": "Highest arithmetic mean of validation macro F1",
+    "secondary_metrics": [
+        "balanced_accuracy",
+        "macro_precision",
+        "macro_recall",
+        "accuracy",
+        "weighted_f1"
+    ],
+    "candidate_models": {
+        "RandomForest": {
+            "n_estimators": 100,
+            "max_depth": 18,
+            "min_samples_split": 2,
+            "min_samples_leaf": 3,
+            "max_features": "sqrt",
+            "bootstrap": true,
+            "random_state": 42,
+            "n_jobs": 2
+        },
+        "ExtraTrees": {
+            "n_estimators": 100,
+            "max_depth": 18,
+            "min_samples_split": 2,
+            "min_samples_leaf": 3,
+            "max_features": "sqrt",
+            "bootstrap": false,
+            "random_state": 42,
+            "n_jobs": 2
+        },
+        "XGBoost": {
+            "n_estimators": 100,
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "min_child_weight": 1,
+            "reg_lambda": 1.0,
+            "reg_alpha": 0.0,
+            "objective": "multi:softprob",
+            "num_class": 8,
+            "eval_metric": "mlogloss",
+            "tree_method": "hist",
+            "device": "cpu",
+            "random_state": 42,
+            "n_jobs": 2,
+            "verbosity": 0
+        }
+    },
+    "weighting_strategies": [
+        "uniform",
+        "sqrt_inverse"
+    ],
+    "reference_model": "DummyClassifier",
+    "reference_strategy": "most_frequent",
+    "classification_rule": "Probability argmax",
+    "ensemble_strategy": "Equal-weight probability averaging",
+    "training_fits": 18,
+    "baseline_fits": 3,
+    "feature_count": 60,
+    "eligible_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "class_weights_fitted_on_training_only": true,
+    "test_data_used": false,
+    "software_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "xgboost": "3.4.1",
+        "pyarrow": "23.0.1",
+        "matplotlib": "3.10.0",
+        "joblib": "1.6.0",
+        "tqdm": "4.67.3"
+    },
+    "input_hashes": {
+        "docs/02_modeling_protocol.json": "909b5f03ff9be8d2bbbf8fe492445cc3ab7cf82c330e37122a6e06d7c7a98b19",
+        "docs/02_final_audit.csv": "d68c61f5f2e8c316ae0d3f9db1501b7db8ac26b977d3ca5a107d958a58c112a5",
+        "docs/02_cv_protocol.json": "75de60d8b2911c9e728bcd7e971450bc46ad879f08d72d512c3542866830af9f",
+        "data/02_cv_windows.parquet": "aac953e487087fda83e7cc0c66cd1e568871acb3a30c08e4c0587257f1a0645c",
+        "data/02_cv_wells.csv": "b5a047562d3b658168aeb337a5557c5e0b45e441898d9c43391e89e6a8e3eaa1",
+        "data/02_class_mapping.csv": "a47fdce1b63e9b25cb8cddb177f204f092998133b2b68b259ac5330144a38773",
+        "data/02_y_encoded.npy": "c83df6d5fd87d7326c8433b2cc48e1eb3794a542ca93c9a461937509050848d8",
+        "data/02_y_development.npy": "80dec9a11c5c8fc5476abf2b9929eba6cba921e95e131166724b9c2ace10ca3b",
+        "docs/02_feature_dictionary.csv": "acca8f27984277283633ac79f5791af0c3719ad26a8ddf0f3c390cd01a965d90",
+        "docs/02_representation_manifest.json": "a44aff3345c33f9e2420be704007edf367ef4bdb8f66cf42ec8f5edf2b068771",
+        "docs/02_fold_preprocessing.json": "bc460b5a624ffa1e10e5c45d5fe28605790576f201938a7e0e517ee255887acd",
+        "data/02_X_statistical_fold_1.npy": "70f6dfa1308d6eb4caf83287740ef0096030ae850caecd2b81e15ede28daaeb8",
+        "data/02_X_statistical_fold_2.npy": "c540b927272f49e527b3ce812dcf531c633cb2c471c1a6822ffa07ad3398246f",
+        "data/02_X_statistical_fold_3.npy": "eaa285b4791f65d9f07d0ece28430c5cb1a566267323966a64aa6b4af851eba6"
+    },
+    "experiment_id": "fadacd4095a93152b111f56337f59f4700135e34662c26f9cfbf7ccb182d44f9"
+}

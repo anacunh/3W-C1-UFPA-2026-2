@@ -1,0 +1,31 @@
+component,description
+Research problem,Multiclass classification of normal and undesirable operational conditions in oil wells using the 3W 2.0 dataset.
+Research objective,"Compare machine learning and deep learning in predictive performance, generalization, computational efficiency, explainability and sensor robustness."
+Research hypothesis,Temporal deep learning representations may provide advantages over statistical feature-based machine learning.
+Dataset,3W 2.0.0.
+Experimental partition,Frozen partition V5 with well-based separation and seed 42.
+Validation,Development-set cross-validation with well-based grouping. The exact fold composition is preserved in T03 and the original experimental documentation.
+Reserved test,"147,490 windows from 8 wells and 437 represented files."
+Eligible classes,"0, 2, 4, 8, 102, 107, 108, 109"
+Windowing,100 observations per window with a stride of 50 observations.
+Input eligibility,Minimum of two complete sensor channels according to the frozen preprocessing protocol.
+Sensor channels,"P-TPT, T-TPT, P-ANULAR, P-JUS-CKGL, P-MON-CKP"
+Missing values,Nonfinite input values are replaced using frozen development-set sensor medians.
+Machine learning representation,60 statistical attributes: 12 features for each of the five sensor channels.
+Statistical features,"Mean, standard deviation, minimum, maximum, median, 10th percentile, 90th percentile, interquartile range, amplitude, root mean square, slope and mean absolute difference."
+Deep learning representation,"Temporal windows containing 100 observations and five sensor channels, standardized with frozen development parameters."
+Machine learning candidates,"Random Forest, Extra Trees, XGBoost and ensemble configurations. Complete rankings and comparisons are preserved in T05 and T06."
+Deep learning candidates,"CNN1D, GRU, Transformer and ensemble configurations. Complete rankings and architecture records are preserved in T07, T08 and T09."
+Selected machine learning configuration,SoftVoting_sqrt_inverse
+Selected deep learning configuration,CNN1D_uniform
+Primary metric,"Macro F1 calculated over the eight eligible classes, with zero assigned when class F1 is undefined."
+Complementary metrics,"Balanced accuracy, accuracy, weighted F1, class-specific precision, recall and F1."
+Model selection,Development and cross-validation results only. No reserved-test model selection.
+Explainable machine learning,TreeSHAP component attributions with normalized aggregation across ensemble members.
+Explainable deep learning,Integrated Gradients for the true-class logit using a zero baseline in standardized input space.
+Comparative explainability,"Matched class-balanced sample of 800 reserved windows, 100 per eligible class. Normalized sensor profiles are compared descriptively."
+Sensor robustness,"Individual sensor replacement by its frozen development median across all eligible reserved windows, without retraining."
+Temporal case studies,"Four deterministically selected anomalous windows from four distinct wells, representing the four paired classification outcomes."
+Performance diagnostics,"Class support, instance diversity, sensor availability, reference deviations, confidence and calibration."
+Statistical uncertainty,"Paired cluster bootstrap by reserved well, supplemented by complete-class and leave-one-well-out sensitivity analyses."
+Reproducibility,"Frozen protocol, preprocessing parameters, trained models, reserved predictions, artifact manifests and SHA-256 checksums."

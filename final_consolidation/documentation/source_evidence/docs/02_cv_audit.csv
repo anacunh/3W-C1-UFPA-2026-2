@@ -1,0 +1,64 @@
+fold,check,status
+1,No training-validation well overlap,PASS
+1,No training-validation instance overlap,PASS
+1,No training-validation window overlap,PASS
+1,All eligible wells represented,PASS
+1,Complete window accounting,PASS
+1,All classes in training,PASS
+1,All classes in validation,PASS
+1,No test wells in training,PASS
+1,No test wells in validation,PASS
+1,No test instances in training,PASS
+1,No test instances in validation,PASS
+1,Expected validation size,PASS
+1,Minimum one validation well per class,PASS
+1,Minimum two training wells per class,PASS
+1,Class-level window accounting,PASS
+2,No training-validation well overlap,PASS
+2,No training-validation instance overlap,PASS
+2,No training-validation window overlap,PASS
+2,All eligible wells represented,PASS
+2,Complete window accounting,PASS
+2,All classes in training,PASS
+2,All classes in validation,PASS
+2,No test wells in training,PASS
+2,No test wells in validation,PASS
+2,No test instances in training,PASS
+2,No test instances in validation,PASS
+2,Expected validation size,PASS
+2,Minimum one validation well per class,PASS
+2,Minimum two training wells per class,PASS
+2,Class-level window accounting,PASS
+3,No training-validation well overlap,PASS
+3,No training-validation instance overlap,PASS
+3,No training-validation window overlap,PASS
+3,All eligible wells represented,PASS
+3,Complete window accounting,PASS
+3,All classes in training,PASS
+3,All classes in validation,PASS
+3,No test wells in training,PASS
+3,No test wells in validation,PASS
+3,No test instances in training,PASS
+3,No test instances in validation,PASS
+3,Expected validation size,PASS
+3,Minimum one validation well per class,PASS
+3,Minimum two training wells per class,PASS
+3,Class-level window accounting,PASS
+global,Three validation folds,PASS
+global,All eligible wells assigned,PASS
+global,One validation fold per well,PASS
+global,One validation fold per instance,PASS
+global,One validation fold per window,PASS
+global,Every window validated exactly once,PASS
+global,Every window trained exactly twice,PASS
+global,All validation windows accounted for,PASS
+global,All training windows accounted for,PASS
+global,Validation well balance,PASS
+global,Class-level well balance,PASS
+global,All eight classes in every validation fold,PASS
+global,All eight classes in every training fold,PASS
+global,Original class totals preserved,PASS
+global,Original well coverage preserved,PASS
+global,Reserved test partition preserved,PASS
+global,Excluded well remains outside modeling,PASS
+global,No missing fold assignments,PASS

@@ -1,0 +1,21 @@
+check,status
+Expected number of predictions,PASS
+Unique window identifiers,PASS
+Window identity,PASS
+Well identity,PASS
+File identity,PASS
+True label identity,PASS
+Valid ML probabilities,PASS
+Valid DL probabilities,PASS
+ML decision rule,PASS
+DL decision rule,PASS
+ML confusion matrix accounting,PASS
+DL confusion matrix accounting,PASS
+Class-level reporting,PASS
+Common Macro F1 denominator,PASS
+Observed class support,PASS
+Complete prediction accounting,PASS
+Finite global metrics,PASS
+Global metric bounds,PASS
+Frozen prediction checksum,PASS
+Frozen protocol preserved,PASS

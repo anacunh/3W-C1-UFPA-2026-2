@@ -1,0 +1,40 @@
+{
+    "method": "TreeSHAP",
+    "sample_size": 800,
+    "samples_per_class": 100,
+    "seed": 42,
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "models": [
+        "RandomForest",
+        "ExtraTrees",
+        "XGBoost"
+    ],
+    "features": 60,
+    "sensors": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "statistics_per_sensor": 12,
+    "target": "true_class",
+    "sampling": "class_balanced",
+    "aggregation": "ensemble_weighted_normalized_component_importance",
+    "exact_ensemble_shap": false,
+    "feature_names_verified": true,
+    "sensor_aggregation_completed": true,
+    "maximum_probability_error": 0.0,
+    "training_performed": false,
+    "audit_passed": true,
+    "elapsed_seconds": 359.7945090359999
+}

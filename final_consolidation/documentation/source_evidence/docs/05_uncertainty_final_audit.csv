@@ -1,0 +1,28 @@
+check,status
+Previous evaluation stages completed,PASS
+Complete reserved evaluation,PASS
+Eight independent well clusters,PASS
+Eight eligible classes,PASS
+Original window identity,PASS
+Original true labels,PASS
+Complete ML confusion accounting,PASS
+Complete DL confusion accounting,PASS
+Frozen Macro F1 reproduced,PASS
+Expected bootstrap replicates,PASS
+Paired well resampling,PASS
+Finite bootstrap metrics,PASS
+Complete-class coverage documented,PASS
+Complete-class sensitivity available,PASS
+Complete uncertainty intervals,PASS
+Valid interval ordering,PASS
+Complete leave-one-well-out analysis,PASS
+Development evidence inventoried,PASS
+Training history status documented,PASS
+Reserved file coverage documented,PASS
+Frozen ML models preserved,PASS
+Frozen CNN1D preserved,PASS
+Frozen predictions preserved,PASS
+Frozen protocol preserved,PASS
+Frozen preprocessing preserved,PASS
+Frozen reserved artifacts preserved,PASS
+Complete uncertainty figure exports,PASS

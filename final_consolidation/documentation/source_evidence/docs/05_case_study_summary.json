@@ -1,0 +1,15 @@
+{
+    "method": "deterministic_paired_outcome_case_selection",
+    "case_studies": 4,
+    "distinct_wells": 4,
+    "distinct_files": 4,
+    "anomalous_cases": 4,
+    "selection": "anomaly_and_distinct_file_well_priority_then_median_gap",
+    "temporal_context": "up_to_10_neighboring_windows_each_side_same_file",
+    "statistically_representative": false,
+    "sensor_replacement_scenarios": 5,
+    "training_performed": false,
+    "device": "cpu",
+    "audit_passed": true,
+    "elapsed_seconds": 34.578813142999934
+}

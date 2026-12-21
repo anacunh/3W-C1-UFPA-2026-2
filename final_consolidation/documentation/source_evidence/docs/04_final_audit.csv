@@ -1,0 +1,66 @@
+check,status
+Eight previous audit sections,PASS
+All previous checks approved,PASS
+All previous audits nonempty,PASS
+Expected checks — 04_temporal_input_audit.csv,PASS
+Expected checks — 04_architecture_audit.csv,PASS
+Expected checks — 04_benchmark_audit.csv,PASS
+Expected checks — 04_dl_training_audit.csv,PASS
+Expected checks — 04_error_analysis_audit.csv,PASS
+Expected checks — 04_generalization_audit.csv,PASS
+All required artifacts available,PASS
+Eighteen training fits,PASS
+Three neural architectures,PASS
+Two weighting strategies,PASS
+Six individual configurations,PASS
+Three folds per configuration,PASS
+Unique candidate-fold combinations,PASS
+Expected validation folds,PASS
+All 270 training epochs recorded,PASS
+Eighteen checkpoint records,PASS
+Positive fitting times,PASS
+Positive prediction times,PASS
+Fifteen recorded epochs,PASS
+Eighteen records per epoch,PASS
+Expected development windows,PASS
+Encoded target dimensions,PASS
+Original target dimensions,PASS
+Original class identifiers preserved,PASS
+Continuous encoded targets,PASS
+Original and encoded target agreement,PASS
+Thirty-one development wells,PASS
+Unique window identifiers,PASS
+Window order preserved,PASS
+One validation fold per well,PASS
+No reserved test wells,PASS
+Expected validation window counts,PASS
+Paired development prediction count,PASS
+Valid OOF probabilities — CNN1D_uniform,PASS
+Valid OOF probabilities — CNN1D_sqrt_inverse,PASS
+Valid OOF probabilities — GRU_uniform,PASS
+Valid OOF probabilities — GRU_sqrt_inverse,PASS
+Valid OOF probabilities — Transformer_uniform,PASS
+Valid OOF probabilities — Transformer_sqrt_inverse,PASS
+Valid reconstructed ensemble — SoftVoting_uniform,PASS
+Valid reconstructed ensemble — SoftVoting_sqrt_inverse,PASS
+Eight reconstructed configurations,PASS
+Unique reconstructed configurations,PASS
+Selected configuration agreement,PASS
+Recomputed macro_f1_mean,PASS
+Recomputed macro_f1_std,PASS
+Recomputed macro_f1_pooled,PASS
+Recomputed balanced_accuracy_mean,PASS
+Recomputed accuracy_mean,PASS
+Recomputed accuracy_pooled,PASS
+Expected selected fold scores,PASS
+Complete class-level accounting,PASS
+Correct prediction count,PASS
+Misclassified window count,PASS
+Zero-recall classes verified,PASS
+All development wells assessed,PASS
+Well-level error accounting,PASS
+Top three well error concentration,PASS
+Supplementary detection recall,PASS
+Supplementary false alarm rate,PASS
+Class 107 prediction count,PASS
+Class 107 well concentration,PASS

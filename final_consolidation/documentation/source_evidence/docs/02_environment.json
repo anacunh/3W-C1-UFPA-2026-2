@@ -1,0 +1,48 @@
+{
+    "project": "3W_C1_2026_2",
+    "notebook": "3W_C1_02_Preprocessing",
+    "python": "3.13.18",
+    "environment": "Google Colab",
+    "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "pyarrow": "23.0.1",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "umap-learn": "0.5.12",
+        "tsfresh": "0.21.2",
+        "joblib": "1.6.0",
+        "tqdm": "4.67.3"
+    },
+    "seed": 42,
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "candidate_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "expected_windows": 386302,
+    "candidate_wells": 31,
+    "candidate_instances": 593,
+    "window_size": 100,
+    "stride": 50,
+    "minimum_sensors": 2,
+    "sensors": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "cv_folds": 3,
+    "primary_metric": "macro_f1",
+    "raw_test_data_accessed": false
+}

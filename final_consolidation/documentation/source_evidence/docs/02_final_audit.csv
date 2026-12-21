@@ -1,0 +1,42 @@
+check,status
+All eight previous sections verified,PASS
+All previous audit records approved,PASS
+Expected previous audit count,PASS
+All modeling artifacts available,PASS
+Recorded artifact hashes verified,PASS
+Original partition preserved,PASS
+Original development well count,PASS
+Original reserved test well count,PASS
+Original development-test separation,PASS
+Eligible development wells,PASS
+Eligible development instances,PASS
+Development windows,PASS
+Eight eligible classes,PASS
+Original temporal representation,PASS
+Temporal array dtype,PASS
+Statistical representations,PASS
+Statistical array dtype,PASS
+Missingness representation,PASS
+Valid missingness fractions,PASS
+Original target agreement,PASS
+Encoded target agreement,PASS
+Continuous encoded targets,PASS
+Unique window identifiers,PASS
+Window order preserved,PASS
+Window and CV metadata agreement,PASS
+All fold-specific conditions satisfied,PASS
+Every window validated once,PASS
+Every window used twice for training,PASS
+One validation fold per well,PASS
+One validation fold per instance,PASS
+No reserved test wells,PASS
+No reserved test instances,PASS
+Feature dictionary complete,PASS
+Unique feature names,PASS
+Feature ordering preserved,PASS
+Sensor quality combinations,PASS
+Original P-TPT instances verified,PASS
+Three preprocessing parameter sets,PASS
+No resampling during preprocessing,PASS
+No reserved test data used,PASS
+Common ML and DL folds,PASS

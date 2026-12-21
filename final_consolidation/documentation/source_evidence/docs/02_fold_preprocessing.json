@@ -1,0 +1,290 @@
+{
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "sensors": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "window_size": 100,
+    "stride": 50,
+    "imputation": "Training-only channel median",
+    "normalization": "Training-only channel z-score",
+    "standard_deviation_ddof": 0,
+    "parameter_weighting": "All sample positions within training windows",
+    "constant_channel_scale": 1.0,
+    "original_missing_mask_preserved": true,
+    "test_data_used": false,
+    "balancing_applied": false,
+    "fold_parameters": {
+        "1": {
+            "sensors": [
+                "P-TPT",
+                "T-TPT",
+                "P-ANULAR",
+                "P-JUS-CKGL",
+                "P-MON-CKP"
+            ],
+            "median": [
+                11195470.0,
+                69.9380874633789,
+                12274310.0,
+                13744310.0,
+                2336806.0
+            ],
+            "mean": [
+                16569061.593514137,
+                69.15075166607161,
+                14803035.896723153,
+                13419103.57192529,
+                2359845.033871762
+            ],
+            "scale": [
+                86148503.52143034,
+                45.16881200154766,
+                6700476.773160406,
+                4523335.11984293,
+                1133574.8250259953
+            ],
+            "observed_values": [
+                20614587,
+                21916950,
+                20820859,
+                17429380,
+                17429375
+            ],
+            "missing_values": [
+                5953813,
+                4651450,
+                5747541,
+                9139020,
+                9139025
+            ],
+            "constant_channels": [
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "fold": 1,
+            "training_wells": [
+                "WELL-00002",
+                "WELL-00007",
+                "WELL-00009",
+                "WELL-00011",
+                "WELL-00014",
+                "WELL-00015",
+                "WELL-00020",
+                "WELL-00021",
+                "WELL-00023",
+                "WELL-00024",
+                "WELL-00026",
+                "WELL-00027",
+                "WELL-00028",
+                "WELL-00029",
+                "WELL-00032",
+                "WELL-00033",
+                "WELL-00036",
+                "WELL-00038",
+                "WELL-00041",
+                "WELL-00042"
+            ],
+            "validation_wells": [
+                "WELL-00005",
+                "WELL-00012",
+                "WELL-00013",
+                "WELL-00022",
+                "WELL-00025",
+                "WELL-00031",
+                "WELL-00034",
+                "WELL-00035",
+                "WELL-00037",
+                "WELL-00039",
+                "WELL-00040"
+            ],
+            "training_windows": 265684,
+            "validation_windows": 120618
+        },
+        "2": {
+            "sensors": [
+                "P-TPT",
+                "T-TPT",
+                "P-ANULAR",
+                "P-JUS-CKGL",
+                "P-MON-CKP"
+            ],
+            "median": [
+                11396550.0,
+                70.03330993652344,
+                19772420.0,
+                15191760.0,
+                3185764.0
+            ],
+            "mean": [
+                14769849.181873417,
+                72.27296783215284,
+                16743511.207918735,
+                14428848.64398398,
+                3932853.0573719675
+            ],
+            "scale": [
+                12011027.320115466,
+                31.698166120432045,
+                7169356.205526934,
+                5452352.987383217,
+                3294191.835193476
+            ],
+            "observed_values": [
+                21134252,
+                19525843,
+                20960324,
+                22295508,
+                23759140
+            ],
+            "missing_values": [
+                2862448,
+                4470857,
+                3036376,
+                1701192,
+                237560
+            ],
+            "constant_channels": [
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "fold": 2,
+            "training_wells": [
+                "WELL-00005",
+                "WELL-00007",
+                "WELL-00011",
+                "WELL-00012",
+                "WELL-00013",
+                "WELL-00014",
+                "WELL-00022",
+                "WELL-00024",
+                "WELL-00025",
+                "WELL-00026",
+                "WELL-00029",
+                "WELL-00031",
+                "WELL-00032",
+                "WELL-00033",
+                "WELL-00034",
+                "WELL-00035",
+                "WELL-00037",
+                "WELL-00038",
+                "WELL-00039",
+                "WELL-00040",
+                "WELL-00041"
+            ],
+            "validation_wells": [
+                "WELL-00002",
+                "WELL-00009",
+                "WELL-00015",
+                "WELL-00020",
+                "WELL-00021",
+                "WELL-00023",
+                "WELL-00027",
+                "WELL-00028",
+                "WELL-00036",
+                "WELL-00042"
+            ],
+            "training_windows": 239967,
+            "validation_windows": 146335
+        },
+        "3": {
+            "sensors": [
+                "P-TPT",
+                "T-TPT",
+                "P-ANULAR",
+                "P-JUS-CKGL",
+                "P-MON-CKP"
+            ],
+            "median": [
+                8979256.0,
+                105.8770980834961,
+                11237040.0,
+                16907980.0,
+                4024005.0
+            ],
+            "mean": [
+                12672217.794125963,
+                87.24414652586766,
+                11930725.13485827,
+                14460290.976332702,
+                4542291.877029302
+            ],
+            "scale": [
+                85685645.24888779,
+                48.225095771648405,
+                5117192.040531394,
+                6338758.685927112,
+                2875287.1686429456
+            ],
+            "observed_values": [
+                23603865,
+                23297837,
+                20447265,
+                16289884,
+                17753565
+            ],
+            "missing_values": [
+                3091435,
+                3397463,
+                6248035,
+                10405416,
+                8941735
+            ],
+            "constant_channels": [
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "fold": 3,
+            "training_wells": [
+                "WELL-00002",
+                "WELL-00005",
+                "WELL-00009",
+                "WELL-00012",
+                "WELL-00013",
+                "WELL-00015",
+                "WELL-00020",
+                "WELL-00021",
+                "WELL-00022",
+                "WELL-00023",
+                "WELL-00025",
+                "WELL-00027",
+                "WELL-00028",
+                "WELL-00031",
+                "WELL-00034",
+                "WELL-00035",
+                "WELL-00036",
+                "WELL-00037",
+                "WELL-00039",
+                "WELL-00040",
+                "WELL-00042"
+            ],
+            "validation_wells": [
+                "WELL-00007",
+                "WELL-00011",
+                "WELL-00014",
+                "WELL-00024",
+                "WELL-00026",
+                "WELL-00029",
+                "WELL-00032",
+                "WELL-00033",
+                "WELL-00038",
+                "WELL-00041"
+            ],
+            "training_windows": 266953,
+            "validation_windows": 119349
+        }
+    }
+}

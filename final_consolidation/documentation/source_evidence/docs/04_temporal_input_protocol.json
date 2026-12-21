@@ -1,0 +1,40 @@
+{
+    "representation": "Temporal",
+    "input_shape": [
+        100,
+        5
+    ],
+    "channels": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "window_size": 100,
+    "stride": 50,
+    "development_windows": 386302,
+    "grouped_folds": 3,
+    "eligible_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "imputation": "Training-fold sensor median",
+    "normalization": "Training-fold standardization",
+    "input_dtype": "float32",
+    "target_dtype": "int64",
+    "weighting_strategies": [
+        "uniform",
+        "sqrt_inverse"
+    ],
+    "ml_dl_weight_agreement": true,
+    "missingness_channels_in_input": false,
+    "source_array_sha256": "bf41cec941487397f3298c72a6df4cb49757112a3680bd797890bcc5ad82a2d4",
+    "reserved_test_accessed": false
+}

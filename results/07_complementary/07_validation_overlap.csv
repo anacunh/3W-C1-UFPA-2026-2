@@ -1,0 +1,7 @@
+strategy,fold,training_windows,validation_windows,training_wells,validation_wells,shared_wells,validation_windows_seen_wells_pct,shared_window_rows,shared_files,validation_seen_files_pct
+grouped,1,13289,6035,20,11,0,0.0,0,0,0.0
+grouped,2,12003,7321,21,10,0,0.0,0,0,0.0
+grouped,3,13356,5968,21,10,0,0.0,0,0,0.0
+random,1,13289,6035,31,30,30,100.0,0,537,99.96685998342998
+random,2,12003,7321,31,31,31,100.0,0,577,99.45362655374949
+random,3,13356,5968,31,31,31,100.0,0,521,99.98324396782841

@@ -1,0 +1,21 @@
+check,status
+Reserved file count,PASS
+Reserved well count,PASS
+Reserved well agreement,PASS
+Unique input files,PASS
+Development wells excluded,PASS
+Development files excluded,PASS
+Unique test window identifiers,PASS
+Window ordering,PASS
+Temporal dimensions,PASS
+Window length,PASS
+Continuous sensor coverage,PASS
+Eligible class restriction,PASS
+Encoded target alignment,PASS
+Complete observation accounting,PASS
+Complete window accounting,PASS
+File-level window count,PASS
+Segment-level window count,PASS
+Well-level window count,PASS
+Class-level window count,PASS
+Complete eligible class reporting,PASS

@@ -1,0 +1,31 @@
+section,check,status
+06.04,Previous consolidation completed,PASS
+06.04,Original protocol preserved,PASS
+06.04,Original predictions preserved,PASS
+06.04,Original inference costs preserved,PASS
+06.04,All original Notebook 05 artifacts verified,PASS
+06.04,All consolidated artifacts verified,PASS
+06.04,Complete scientific table collection,PASS
+06.04,Complete figure catalogue,PASS
+06.04,Complete Notebook 05 figure coverage,PASS
+06.04,Complete Notebook 05 figure formats,PASS
+06.04,Complete methodological evidence collection,PASS
+06.04,All eight scientific analyses documented,PASS
+06.04,Complete experimental methodology,PASS
+06.04,Experimental configuration bundle exported,PASS
+06.04,Integrated scientific discussion completed,PASS
+06.04,Discussion evidence and qualifications documented,PASS
+06.04,Research questions answered,PASS
+06.04,Original limitations preserved,PASS
+06.04,Additional reporting limitations documented,PASS
+06.04,Technical report exported,PASS
+06.04,Bibliographic requirements documented,PASS
+06.04,Project README exported,PASS
+06.04,Original ML Macro F1 reproduced,PASS
+06.04,Original DL Macro F1 reproduced,PASS
+06.04,Original reserved partition preserved,PASS
+06.04,Original eligible classes preserved,PASS
+06.04,No reserved-test model selection,PASS
+06.04,No causal explanation falsely established,PASS
+06.04,Academic manuscript status reported transparently,PASS
+06.04,Previous Notebook 06 checks approved,PASS

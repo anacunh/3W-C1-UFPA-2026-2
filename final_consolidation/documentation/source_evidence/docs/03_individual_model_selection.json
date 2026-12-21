@@ -1,0 +1,40 @@
+{
+    "experiment_id": "fadacd4095a93152b111f56337f59f4700135e34662c26f9cfbf7ccb182d44f9",
+    "selection_scope": "Development grouped cross-validation",
+    "selection_metric": "Mean fold Macro F1",
+    "tie_breaking": [
+        "Lower fold standard deviation",
+        "Alphabetical candidate identifier"
+    ],
+    "candidate": "XGBoost_sqrt_inverse",
+    "model": "XGBoost",
+    "weighting": "sqrt_inverse",
+    "parameters": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 1,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "objective": "multi:softprob",
+        "num_class": 8,
+        "eval_metric": "mlogloss",
+        "tree_method": "hist",
+        "device": "cpu",
+        "random_state": 42,
+        "n_jobs": 2,
+        "verbosity": 0
+    },
+    "macro_f1_mean": 0.2687190434217045,
+    "macro_f1_std": 0.037296844496826874,
+    "macro_f1_pooled": 0.2578915312462411,
+    "balanced_accuracy_mean": 0.32972480778302743,
+    "accuracy_mean": 0.47357716809173445,
+    "baseline_macro_f1": 0.057053572322996016,
+    "gain_over_baseline_pp": 21.166547109870848,
+    "exceeds_baseline": true,
+    "reserved_test_accessed": false,
+    "selection_status": "Individual reference pending ensemble comparison"
+}

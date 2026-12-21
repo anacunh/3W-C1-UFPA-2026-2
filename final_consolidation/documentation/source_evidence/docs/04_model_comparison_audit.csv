@@ -1,0 +1,21 @@
+check,status
+Six individual configurations,PASS
+Two soft-voting ensembles,PASS
+Eight candidate configurations,PASS
+Three folds per candidate,PASS
+Complete candidate-fold evaluation,PASS
+Complete class-level evaluation,PASS
+Valid OOF probabilities,PASS
+Valid candidate ranking,PASS
+Unique candidate identifiers,PASS
+Selected candidate available,PASS
+Selected primary metric agreement,PASS
+Selected pooled Macro F1 agreement,PASS
+Selected component weights,PASS
+Complete selected predictions,PASS
+Unique window identifiers,PASS
+Original target agreement,PASS
+Complete weighting comparison,PASS
+Complete class F1 matrix,PASS
+No reserved test wells,PASS
+Publication figures available,PASS

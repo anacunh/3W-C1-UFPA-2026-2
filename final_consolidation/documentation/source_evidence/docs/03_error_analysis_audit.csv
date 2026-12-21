@@ -1,0 +1,25 @@
+check,status
+All development windows represented,PASS
+All eligible wells represented,PASS
+All eligible classes represented,PASS
+No reserved test wells,PASS
+One validation fold per well,PASS
+Confusion matrix dimensions,PASS
+Confusion matrix accounting,PASS
+Normalized confusion matrix,PASS
+Class support accounting,PASS
+Prediction accounting,PASS
+Correct prediction accounting,PASS
+False negative accounting,PASS
+False positive accounting,PASS
+Misclassification pair accounting,PASS
+Well-level window accounting,PASS
+Well-level error accounting,PASS
+Well-class window accounting,PASS
+Pooled Macro F1 agreement,PASS
+Pooled accuracy agreement,PASS
+Recall and confusion matrix agreement,PASS
+Valid class-level metric ranges,PASS
+Valid error concentration,PASS
+Binary observation accounting,PASS
+All publication figures available,PASS

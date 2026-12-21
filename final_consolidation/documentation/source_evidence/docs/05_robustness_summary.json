@@ -1,0 +1,26 @@
+{
+    "method": "individual_sensor_median_replacement",
+    "reference": "frozen_development_set_median",
+    "reserved_windows": 147490,
+    "reserved_wells": 8,
+    "sensor_scenarios": 5,
+    "approaches": [
+        "ML",
+        "DL"
+    ],
+    "total_perturbed_predictions": 1474900,
+    "baseline_ml_macro_f1": 0.2522020453331476,
+    "baseline_dl_macro_f1": 0.1468008684260198,
+    "mean_ml_macro_f1_drop_pp": 3.540122321244423,
+    "mean_dl_macro_f1_drop_pp": 0.6973827191239208,
+    "mean_ml_relative_drop_pct": 14.03685016340006,
+    "mean_dl_relative_drop_pct": 4.750535378987667,
+    "ml_most_sensitive_sensor": "T-TPT",
+    "dl_most_sensitive_sensor": "P-MON-CKP",
+    "maximum_ml_probability_error": 5.960464477539063e-08,
+    "maximum_dl_probability_error": 4.172325134277344e-07,
+    "training_performed": false,
+    "device": "cpu",
+    "audit_passed": true,
+    "elapsed_seconds": 251.735482185999
+}

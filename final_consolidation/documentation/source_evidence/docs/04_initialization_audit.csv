@@ -1,0 +1,32 @@
+check,status
+Required artifacts available,PASS
+No checksum mismatches,PASS
+Critical reference hashes verified,PASS
+Notebook 02 audit approved,PASS
+Notebook 03 audit approved,PASS
+Dataset version preserved,PASS
+V5 partition preserved,PASS
+Original well count,PASS
+Original instance count,PASS
+Development well count,PASS
+Reserved test well count,PASS
+Eligible development wells,PASS
+Eligible development instances,PASS
+No development-test overlap,PASS
+Eligible wells within development,PASS
+No reserved test wells,PASS
+Expected temporal dimensions,PASS
+Original float32 representation,PASS
+Expected encoded targets,PASS
+Expected original targets,PASS
+Eight original classes,PASS
+Continuous encoded classes,PASS
+Original and encoded target agreement,PASS
+Missingness dimensions,PASS
+Expected temporal metadata,PASS
+Unique window identifiers,PASS
+Original window order,PASS
+Three grouped folds,PASS
+Common ML and DL primary metric,PASS
+Reserved test evaluation pending,PASS
+ML selection protocol agreement,PASS

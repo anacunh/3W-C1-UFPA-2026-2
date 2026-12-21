@@ -1,0 +1,47 @@
+check,status
+Required files available,PASS
+Original well count,PASS
+Original instance count,PASS
+Complete raw inventory,PASS
+Unique well identifiers,PASS
+Unique instance filenames,PASS
+Development well count,PASS
+Reserved test well count,PASS
+Exact 80/20 well partition,PASS
+Development instance count,PASS
+Reserved test instance count,PASS
+No well overlap,PASS
+No filename overlap,PASS
+Development quality inventory complete,PASS
+No test files in temporal analysis,PASS
+No test files in window diagnostics,PASS
+Window identifiers match development manifest,PASS
+Development observation accounting,PASS
+Original label accounting,PASS
+Temporal observation accounting,PASS
+Original temporal labels preserved,PASS
+Selected sensor count,PASS
+Temporal segment count,PASS
+Potential window accounting,PASS
+Temporal window consistency,PASS
+Sensor-valid window accounting,PASS
+Per-class window consistency,PASS
+Per-class well coverage consistency,PASS
+Instance window accounting,PASS
+Well window accounting,PASS
+Sensor-valid instance count,PASS
+Sensor-valid well count,PASS
+Excluded instance accounting,PASS
+Excluded well accounting,PASS
+Candidate and restricted classes disjoint,PASS
+All original classes assessed,PASS
+Expected preliminary candidate classes,PASS
+Candidate window accounting,PASS
+Candidate and restricted window accounting,PASS
+Candidate wells within development,PASS
+Candidate files within development,PASS
+Minimum preliminary well coverage,PASS
+Window size matches configuration,PASS
+Stride matches configuration,PASS
+Minimum sensor configuration,PASS
+Grouped CV configuration,PASS

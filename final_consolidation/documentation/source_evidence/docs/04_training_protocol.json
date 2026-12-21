@@ -1,0 +1,82 @@
+{
+    "dataset": "3W",
+    "dataset_version": "2.0.0",
+    "partition": "V5",
+    "seed": 42,
+    "architectures": {
+        "CNN1D": {
+            "channels": [
+                32,
+                64,
+                96
+            ],
+            "kernel_sizes": [
+                7,
+                5,
+                3
+            ],
+            "dropout": 0.2
+        },
+        "GRU": {
+            "hidden_size": 64,
+            "num_layers": 2,
+            "dropout": 0.2
+        },
+        "Transformer": {
+            "d_model": 48,
+            "nhead": 4,
+            "num_layers": 2,
+            "dim_feedforward": 128,
+            "dropout": 0.2
+        }
+    },
+    "epochs": 15,
+    "batch_size": 512,
+    "learning_rate": 0.001,
+    "minimum_learning_rate": 1e-05,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "loss": "CrossEntropyLoss",
+    "precision": "float32",
+    "weighting_strategies": [
+        "uniform",
+        "sqrt_inverse"
+    ],
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "sensor_channels": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "window_size": 100,
+    "stride": 50,
+    "grouped_folds": 3,
+    "primary_metric": "macro_f1",
+    "expected_fits": 18,
+    "validation_epoch": 15,
+    "early_stopping": false,
+    "source_array_sha256": "bf41cec941487397f3298c72a6df4cb49757112a3680bd797890bcc5ad82a2d4",
+    "fold_assignment_sha256": "aac953e487087fda83e7cc0c66cd1e568871acb3a30c08e4c0587257f1a0645c",
+    "preprocessing_sha256": "bf8094aaf2b5eafd22c388a2fd736b83c2e2d73777937c52be8ffb109cca5ab9",
+    "encoded_targets_sha256": "c83df6d5fd87d7326c8433b2cc48e1eb3794a542ca93c9a461937509050848d8",
+    "pytorch_version": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "gpu": "Tesla T4",
+    "deterministic_warn_only": true,
+    "architecture_implementation": "04.03_v1",
+    "reserved_test_accessed": false,
+    "experiment_id": "7109270333ddd0dcf1494cd1b95ff6bb90e34c852ce7154e5d20eca88178cda3"
+}

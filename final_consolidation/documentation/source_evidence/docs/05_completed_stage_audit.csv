@@ -1,0 +1,12 @@
+stage,status
+05.07 Frozen reserved evaluation,PASS
+05.08 Paired error analysis,PASS
+05.09 Well-level evaluation,PASS
+05.10 Predictive figures,PASS
+05.11 Internal feature importance,PASS
+05.12 Predictive consolidation,PASS
+05.13 TreeSHAP,PASS
+05.14 Integrated Gradients,PASS
+05.15 Sensor robustness,PASS
+05.16 Temporal case studies,PASS
+05.17 Performance diagnostic,PASS

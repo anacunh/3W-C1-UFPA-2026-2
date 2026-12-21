@@ -1,0 +1,50 @@
+{
+    "model": "RandomForest",
+    "candidate": "RandomForest_sqrt_inverse",
+    "signature": "e87883d3006f1eab628cd4ac78ff76fd6556e1afcab2dc256b4bed1c828ac991",
+    "parameters": {
+        "bootstrap": true,
+        "max_depth": 18,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3,
+        "min_samples_split": 2,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "random_state": 42
+    },
+    "weighting": "sqrt_inverse",
+    "ensemble_weight": 0.3333333333333333,
+    "training_windows": 386302,
+    "training_features": 60,
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "encoded_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "fit_seconds": 264.0012955280001,
+    "model_sha256": "74f27fd2b206b60cce64395e701d938218bd6b0a85a194dd6d2b58d10290ccda",
+    "protocol_sha256": "497240d1830ddb39f5feea667049c4cc021edd550db649ffd85ee61435028725",
+    "versions": {
+        "python": "3.13.18",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.6.1",
+        "xgboost": "3.4.1",
+        "joblib": "1.6.0"
+    },
+    "reserved_test_accessed": false
+}

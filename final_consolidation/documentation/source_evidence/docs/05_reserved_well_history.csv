@@ -1,0 +1,9 @@
+well_id,v5_files,v3_role,v4_role,v5_role,prior_signal_review,prior_fit_or_validation_use,evidence
+WELL-00001,132,unverified,reserved,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00003,29,unverified,validation,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00004,58,unverified,reserved,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00006,117,unverified,reserved,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00010,89,unverified,reserved,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00016,7,unverified,reserved,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00019,5,unverified,reserved,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."
+WELL-00030,1,training,validation,reserved,unverified,unverified,"Continuity record, section 8.2. Historical execution logs pending."

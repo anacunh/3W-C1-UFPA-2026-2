@@ -1,0 +1,53 @@
+{
+    "dataset": "3W",
+    "dataset_version": "2.0.0",
+    "partition": "V5",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "software_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "pyarrow": "23.0.1",
+        "matplotlib": "3.10.0",
+        "torch": "2.14.1+cu130",
+        "tqdm": "4.67.3",
+        "joblib": "1.6.0"
+    },
+    "cpu_cores": 2,
+    "cuda_available": true,
+    "cuda_runtime": "13.0",
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gb": 14.56317138671875,
+    "gpu_capability": [
+        7,
+        5
+    ],
+    "gpu_operation_verified": true,
+    "seed": 42,
+    "window_size": 100,
+    "stride": 50,
+    "sensor_channels": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "eligible_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "development_windows": 386302,
+    "grouped_folds": 3,
+    "primary_metric": "macro_f1",
+    "deterministic_algorithms_warn_only": true,
+    "reserved_test_accessed": false
+}

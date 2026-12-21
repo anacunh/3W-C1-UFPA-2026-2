@@ -1,0 +1,51 @@
+section,check,status
+03.09,All eight previous sections,PASS
+03.09,Expected previous audit counts,PASS
+03.09,All previous checks approved,PASS
+03.09,Expected previous checks,PASS
+03.09,All required artifacts available,PASS
+03.09,All individual OOF hashes verified,PASS
+03.09,Three individual classifiers,PASS
+03.09,Two weighting strategies,PASS
+03.09,Eighteen training fits,PASS
+03.09,Six individual configurations,PASS
+03.09,Two ensemble configurations,PASS
+03.09,Eight ranked configurations,PASS
+03.09,Unique ranked configurations,PASS
+03.09,Selection protocol agreement,PASS
+03.09,Selection ranking agreement,PASS
+03.09,Experiment identifier preserved,PASS
+03.09,V5 partition preserved,PASS
+03.09,Development window count,PASS
+03.09,Eligible development wells,PASS
+03.09,Eligible development instances,PASS
+03.09,Eight eligible classes,PASS
+03.09,Three grouped validation folds,PASS
+03.09,One validation fold per well,PASS
+03.09,One validation fold per instance,PASS
+03.09,Unique window identifiers,PASS
+03.09,Original window order preserved,PASS
+03.09,Original well assignment preserved,PASS
+03.09,Original fold assignment preserved,PASS
+03.09,Encoded target agreement,PASS
+03.09,Original target agreement,PASS
+03.09,Encoded predictions verified,PASS
+03.09,Original predictions verified,PASS
+03.09,Valid stored probabilities,PASS
+03.09,Stored and in-memory probabilities agree,PASS
+03.09,Component reconstruction agreement,PASS
+03.09,Recomputed mean Macro F1,PASS
+03.09,Recomputed Macro F1 standard deviation,PASS
+03.09,Recomputed pooled Macro F1,PASS
+03.09,Recomputed pooled accuracy,PASS
+03.09,Recomputed balanced accuracy,PASS
+03.09,Complete class-level analysis,PASS
+03.09,Complete well-level analysis,PASS
+03.09,Complete probability diagnostics,PASS
+03.09,Complete sensor diagnostics,PASS
+03.09,Positive fitting times,PASS
+03.09,Positive prediction times,PASS
+03.09,Eight reserved test wells,PASS
+03.09,No reserved test well overlap,PASS
+03.09,Reserved test excluded from selection protocol,PASS
+03.09,Final refit remains pending,PASS

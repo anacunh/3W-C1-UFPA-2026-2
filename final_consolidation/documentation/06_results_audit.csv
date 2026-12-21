@@ -1,0 +1,30 @@
+check,status
+Previous setup completed,PASS
+Eight development artifacts recovered,PASS
+Two final approaches,PASS
+Four principal metrics,PASS
+No predictive metric mismatch,PASS
+Original ML Macro F1 reproduced,PASS
+Original DL Macro F1 reproduced,PASS
+Complete ML prediction accounting,PASS
+Complete DL prediction accounting,PASS
+Complete class metrics,PASS
+Complete confusion matrices,PASS
+Complete confusion accounting,PASS
+Complete paired outcomes,PASS
+Generalization evidence recovered,PASS
+Well-level evidence recovered,PASS
+Inference costs recovered,PASS
+Five comparative sensor attributions,PASS
+Ten global robustness scenarios,PASS
+Eighty class-specific robustness records,PASS
+Four temporal case studies,PASS
+Two calibration summaries,PASS
+Complete uncertainty intervals,PASS
+Eight leave-one-well-out scenarios,PASS
+Scientific evidence matrix completed,PASS
+Expected consolidated tables,PASS
+Unique consolidated table paths,PASS
+All consolidated tables exported,PASS
+Frozen protocol preserved,PASS
+Frozen predictions preserved,PASS

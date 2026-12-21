@@ -1,0 +1,26 @@
+check,status
+Project directory available,PASS
+Required artifacts available,PASS
+Frozen protocol verified,PASS
+Inference protocol preserved,PASS
+Reserved predictions preserved,PASS
+Inference costs preserved,PASS
+Notebook 05 manifest complete,PASS
+Notebook 05 artifact checksums verified,PASS
+Development evidence recovered,PASS
+Notebook 05 final audit approved,PASS
+Previous evaluation stages approved,PASS
+Uncertainty audit approved,PASS
+All scientific analyses completed,PASS
+Original reserved window count,PASS
+Original reserved well count,PASS
+Original represented file count,PASS
+Original eligible classes,PASS
+Unique window identities,PASS
+Valid original labels,PASS
+Valid ML predictions,PASS
+Valid DL predictions,PASS
+Original Macro F1 preserved,PASS
+Methodological limitations documented,PASS
+No reserved-test model selection,PASS
+Frozen evaluation preserved,PASS

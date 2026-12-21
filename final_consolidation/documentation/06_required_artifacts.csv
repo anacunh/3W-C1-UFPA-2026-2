@@ -1,0 +1,17 @@
+artifact,relative_path,exists,size_bytes
+Frozen evaluation protocol,docs/05_evaluation_protocol.json,True,14455
+Protocol checksum,docs/05_evaluation_protocol.sha256,True,94
+Frozen preprocessing,docs/05_preprocessing_parameters.json,True,909
+Final inference manifest,docs/05_final_inference_manifest.json,True,586
+Reserved predictions,results/05_final_test_predictions.parquet,True,13707681
+Inference costs,results/05_final_inference_cost.csv,True,446
+Predictive evaluation summary,docs/05_final_evaluation_summary.json,True,901
+SHAP summary,docs/05_shap_summary.json,True,871
+Integrated Gradients summary,docs/05_ig_summary.json,True,909
+Notebook 05 final summary,docs/05_notebook_final_summary.json,True,1887
+Notebook 05 final manifest,docs/05_notebook_final_artifact_manifest.csv,True,20410
+Final uncertainty audit,docs/05_uncertainty_final_audit.csv,True,960
+Completed stage audit,docs/05_completed_stage_audit.csv,True,370
+Bootstrap intervals,results/uncertainty/05_bootstrap_intervals.csv,True,3951
+Leave-one-well-out sensitivity,results/uncertainty/05_leave_one_well_out.csv,True,761
+Final CNN1D,models/05_final_CNN1D.pt,True,183645

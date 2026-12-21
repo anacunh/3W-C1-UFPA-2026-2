@@ -1,0 +1,125 @@
+{
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "development_windows": 386302,
+    "sensors": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "eligible_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "statistical_features": [
+        "P-TPT__mean",
+        "P-TPT__std",
+        "P-TPT__min",
+        "P-TPT__max",
+        "P-TPT__median",
+        "P-TPT__p10",
+        "P-TPT__p90",
+        "P-TPT__iqr",
+        "P-TPT__range",
+        "P-TPT__rms",
+        "P-TPT__slope",
+        "P-TPT__mean_abs_diff",
+        "T-TPT__mean",
+        "T-TPT__std",
+        "T-TPT__min",
+        "T-TPT__max",
+        "T-TPT__median",
+        "T-TPT__p10",
+        "T-TPT__p90",
+        "T-TPT__iqr",
+        "T-TPT__range",
+        "T-TPT__rms",
+        "T-TPT__slope",
+        "T-TPT__mean_abs_diff",
+        "P-ANULAR__mean",
+        "P-ANULAR__std",
+        "P-ANULAR__min",
+        "P-ANULAR__max",
+        "P-ANULAR__median",
+        "P-ANULAR__p10",
+        "P-ANULAR__p90",
+        "P-ANULAR__iqr",
+        "P-ANULAR__range",
+        "P-ANULAR__rms",
+        "P-ANULAR__slope",
+        "P-ANULAR__mean_abs_diff",
+        "P-JUS-CKGL__mean",
+        "P-JUS-CKGL__std",
+        "P-JUS-CKGL__min",
+        "P-JUS-CKGL__max",
+        "P-JUS-CKGL__median",
+        "P-JUS-CKGL__p10",
+        "P-JUS-CKGL__p90",
+        "P-JUS-CKGL__iqr",
+        "P-JUS-CKGL__range",
+        "P-JUS-CKGL__rms",
+        "P-JUS-CKGL__slope",
+        "P-JUS-CKGL__mean_abs_diff",
+        "P-MON-CKP__mean",
+        "P-MON-CKP__std",
+        "P-MON-CKP__min",
+        "P-MON-CKP__max",
+        "P-MON-CKP__median",
+        "P-MON-CKP__p10",
+        "P-MON-CKP__p90",
+        "P-MON-CKP__iqr",
+        "P-MON-CKP__range",
+        "P-MON-CKP__rms",
+        "P-MON-CKP__slope",
+        "P-MON-CKP__mean_abs_diff"
+    ],
+    "statistical_feature_count": 60,
+    "statistical_shape": [
+        386302,
+        60
+    ],
+    "temporal_shape": [
+        386302,
+        100,
+        5
+    ],
+    "missingness_indicators": [
+        "P-TPT__missing_fraction",
+        "T-TPT__missing_fraction",
+        "P-ANULAR__missing_fraction",
+        "P-JUS-CKGL__missing_fraction",
+        "P-MON-CKP__missing_fraction"
+    ],
+    "missingness_in_primary_features": false,
+    "statistical_imputation": "Fold-specific training median",
+    "temporal_normalization": "Fold-specific training z-score",
+    "feature_extraction": "NumPy vectorized statistical descriptors",
+    "test_data_used": false,
+    "model_training_performed": false,
+    "artifacts": {
+        "data/02_X_statistical_fold_1.npy": {
+            "sha256": "70f6dfa1308d6eb4caf83287740ef0096030ae850caecd2b81e15ede28daaeb8",
+            "size_bytes": 92712608
+        },
+        "data/02_X_statistical_fold_2.npy": {
+            "sha256": "c540b927272f49e527b3ce812dcf531c633cb2c471c1a6822ffa07ad3398246f",
+            "size_bytes": 92712608
+        },
+        "data/02_X_statistical_fold_3.npy": {
+            "sha256": "eaa285b4791f65d9f07d0ece28430c5cb1a566267323966a64aa6b4af851eba6",
+            "size_bytes": 92712608
+        },
+        "data/02_missing_fraction.npy": {
+            "sha256": "45001d1e72f94f9111eca282af5998c3647f70600327eb11632a69e4b6c38010",
+            "size_bytes": 7726168
+        }
+    }
+}

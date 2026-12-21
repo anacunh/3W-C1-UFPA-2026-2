@@ -1,0 +1,25 @@
+check,status
+Eight DL configurations,PASS
+All configuration-class pairs,PASS
+All configuration-fold-class pairs,PASS
+Valid Top-1 recall,PASS
+Top-2 includes Top-1,PASS
+Top-3 includes Top-2,PASS
+Valid probability rankings,PASS
+Selected recall agreement,PASS
+Complete sensor coverage accounting,PASS
+Sensor coverage error accounting,PASS
+ML prediction checksum verified,PASS
+Identical development windows,PASS
+Unique paired identifiers,PASS
+Complete paired prediction accounting,PASS
+Mutually exclusive prediction outcomes,PASS
+All paired classes represented,PASS
+All paired wells represented,PASS
+Well-level comparison accounting,PASS
+Class 107 well coverage,PASS
+Class 107 window accounting,PASS
+ML pooled Macro F1 agreement,PASS
+DL pooled Macro F1 agreement,PASS
+No reserved test wells,PASS
+Comparison figures available,PASS

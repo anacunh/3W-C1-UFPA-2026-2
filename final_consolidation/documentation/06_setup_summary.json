@@ -1,0 +1,27 @@
+{
+  "dataset": "3W 2.0.0",
+  "partition": "V5",
+  "seed": 42,
+  "protocol_sha256": "497240d1830ddb39f5feea667049c4cc021edd550db649ffd85ee61435028725",
+  "reserved_windows": 147490,
+  "reserved_wells": 8,
+  "represented_reserved_files": 437,
+  "eligible_classes": [
+    0,
+    2,
+    4,
+    8,
+    102,
+    107,
+    108,
+    109
+  ],
+  "verified_notebook05_artifacts": 181,
+  "development_artifacts": 8,
+  "completed_scientific_analyses": 8,
+  "methodological_limitations": 9,
+  "training_performed": false,
+  "audit_passed": true,
+  "generated_at_utc": "2026-12-21T04:43:24.674335+00:00",
+  "elapsed_seconds": 73.26266056399999
+}

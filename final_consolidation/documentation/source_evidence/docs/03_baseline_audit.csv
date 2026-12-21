@@ -1,0 +1,18 @@
+check,status
+Three candidate classifiers,PASS
+Two weighting strategies,PASS
+Expected candidate training fits,PASS
+All training weight records,PASS
+Finite class weights,PASS
+Positive class weights,PASS
+Uniform weights equal one,PASS
+Three baseline folds,PASS
+All windows predicted exactly once,PASS
+Complete OOF probability matrix,PASS
+Finite reference probabilities,PASS
+Valid probability sums,PASS
+Complete confusion matrix,PASS
+All class-level records,PASS
+Valid metric ranges,PASS
+Expected fold-level balanced accuracy,PASS
+No reserved test wells,PASS

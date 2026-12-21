@@ -1,0 +1,71 @@
+{
+    "configuration": "SoftVoting_sqrt_inverse",
+    "development_windows": 386302,
+    "statistical_features": 60,
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "aggregation": "Equal-weight probability averaging",
+    "decision_rule": "Argmax",
+    "members": [
+        {
+            "model": "RandomForest",
+            "candidate": "RandomForest_sqrt_inverse",
+            "weighting": "sqrt_inverse",
+            "ensemble_weight": 0.3333333333333333,
+            "training_windows": 386302,
+            "features": 60,
+            "classes": 8,
+            "fit_seconds": 264.0012955280001,
+            "fit_minutes": 4.400021592133336,
+            "model_size_mb": 10.43681,
+            "relative_path": "models/05_final_RandomForest.joblib",
+            "sha256": "74f27fd2b206b60cce64395e701d938218bd6b0a85a194dd6d2b58d10290ccda",
+            "probability_check": "PASS",
+            "serialization_check": "PASS"
+        },
+        {
+            "model": "ExtraTrees",
+            "candidate": "ExtraTrees_sqrt_inverse",
+            "weighting": "sqrt_inverse",
+            "ensemble_weight": 0.3333333333333333,
+            "training_windows": 386302,
+            "features": 60,
+            "classes": 8,
+            "fit_seconds": 44.2401852779999,
+            "fit_minutes": 0.7373364212999983,
+            "model_size_mb": 10.749064,
+            "relative_path": "models/05_final_ExtraTrees.joblib",
+            "sha256": "a8c9e09de10a9c0b8848136e262a994aa3cc1e1e8463185d9d0851df7f6e4cb0",
+            "probability_check": "PASS",
+            "serialization_check": "PASS"
+        },
+        {
+            "model": "XGBoost",
+            "candidate": "XGBoost_sqrt_inverse",
+            "weighting": "sqrt_inverse",
+            "ensemble_weight": 0.3333333333333333,
+            "training_windows": 386302,
+            "features": 60,
+            "classes": 8,
+            "fit_seconds": 88.54843574200004,
+            "fit_minutes": 1.4758072623666674,
+            "model_size_mb": 0.763179,
+            "relative_path": "models/05_final_XGBoost.joblib",
+            "sha256": "8bd9ae2056766188b70653a59660a5a2b2451a3b33e285165309f12d19f8b7ce",
+            "probability_check": "PASS",
+            "serialization_check": "PASS"
+        }
+    ],
+    "total_fit_seconds": 396.78991654800006,
+    "total_model_size_mb": 21.949053,
+    "protocol_sha256": "497240d1830ddb39f5feea667049c4cc021edd550db649ffd85ee61435028725",
+    "reserved_test_evaluated": false
+}

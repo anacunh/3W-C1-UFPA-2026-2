@@ -1,0 +1,4 @@
+fold,training_windows,validation_windows,training_wells,validation_wells,overlapping_wells
+1,265684,120618,20,11,0
+2,239967,146335,21,10,0
+3,266953,119349,21,10,0

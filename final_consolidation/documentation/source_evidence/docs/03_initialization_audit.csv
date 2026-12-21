@@ -1,0 +1,29 @@
+check,status
+All required artifacts verified,PASS
+Previous final audit approved,PASS
+Expected previous final checks,PASS
+V5 partition preserved,PASS
+Dataset version preserved,PASS
+Development window count,PASS
+Statistical feature count,PASS
+Eight eligible classes,PASS
+Three grouped folds,PASS
+Primary metric preserved,PASS
+Original development wells,PASS
+Reserved test wells,PASS
+No original well overlap,PASS
+Eligible development wells,PASS
+Development instances,PASS
+Unique window identifiers,PASS
+Window order preserved,PASS
+Original target agreement,PASS
+Encoded target agreement,PASS
+Continuous encoded classes,PASS
+Feature dictionary preserved,PASS
+Unique feature names,PASS
+One validation fold per well,PASS
+One validation fold per instance,PASS
+All fold-specific checks approved,PASS
+Every window validated exactly once,PASS
+No reserved test observations,PASS
+Common ML and DL folds,PASS

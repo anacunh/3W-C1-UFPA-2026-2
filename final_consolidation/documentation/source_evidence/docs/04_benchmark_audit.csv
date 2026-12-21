@@ -1,0 +1,28 @@
+architecture,check,status
+CNN1D,Finite benchmark losses,PASS
+CNN1D,Finite gradient norms,PASS
+CNN1D,Positive training throughput,PASS
+CNN1D,Positive inference throughput,PASS
+CNN1D,Valid GPU memory measurement,PASS
+CNN1D,Finite model parameters,PASS
+CNN1D,Finite inference probabilities,PASS
+CNN1D,Valid probability normalization,PASS
+CNN1D,Training partition only,PASS
+GRU,Finite benchmark losses,PASS
+GRU,Finite gradient norms,PASS
+GRU,Positive training throughput,PASS
+GRU,Positive inference throughput,PASS
+GRU,Valid GPU memory measurement,PASS
+GRU,Finite model parameters,PASS
+GRU,Finite inference probabilities,PASS
+GRU,Valid probability normalization,PASS
+GRU,Training partition only,PASS
+Transformer,Finite benchmark losses,PASS
+Transformer,Finite gradient norms,PASS
+Transformer,Positive training throughput,PASS
+Transformer,Positive inference throughput,PASS
+Transformer,Valid GPU memory measurement,PASS
+Transformer,Finite model parameters,PASS
+Transformer,Finite inference probabilities,PASS
+Transformer,Valid probability normalization,PASS
+Transformer,Training partition only,PASS

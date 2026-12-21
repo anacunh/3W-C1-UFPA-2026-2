@@ -1,0 +1,21 @@
+check,status
+Selected CNN1D architecture,PASS
+Expected parameter count,PASS
+Development windows,PASS
+Development wells,PASS
+Development files,PASS
+Reserved wells excluded,PASS
+Temporal dimensions,PASS
+Finite temporal inputs,PASS
+Expected epochs,PASS
+Complete epoch sequence,PASS
+All windows processed per epoch,PASS
+Finite training losses,PASS
+Positive epoch times,PASS
+Expected batch size,PASS
+Uniform class weighting,PASS
+Eight output classes,PASS
+Valid probabilities,PASS
+Model serialization,PASS
+Final model stored,PASS
+Training checkpoint stored,PASS

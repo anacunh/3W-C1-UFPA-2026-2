@@ -1,0 +1,15 @@
+check,status
+All development wells assessed,PASS
+All selected sensors assessed,PASS
+Complete well-sensor matrix,PASS
+Unique well-sensor records,PASS
+Valid availability percentages,PASS
+Valid sensor categories,PASS
+Complete sensor accounting,PASS
+Constant windows within available windows,PASS
+No test wells analyzed,PASS
+Two original target instances verified,PASS
+Original and constructed values agree,PASS
+Target window accounting,PASS
+No missing matrix classifications,PASS
+Original development array preserved,PASS

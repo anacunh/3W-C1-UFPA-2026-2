@@ -1,0 +1,21 @@
+check,passed
+05_paired_error_summary.csv,True
+05_paired_errors_by_class.csv,True
+05_generalization_gap.csv,True
+05_paired_error_audit.csv,True
+05_well_level_metrics.csv,True
+05_well_class_metrics.csv,True
+05_well_paired_comparison.csv,True
+05_well_level_summary.csv,True
+05_well_level_audit.csv,True
+05_figure_manifest.csv,True
+05_feature_importance_status.csv,True
+Reserved window count,True
+Reserved well count,True
+Observed class count,True
+ML prediction accounting,True
+DL prediction accounting,True
+Paired outcome accounting,True
+Well-level audit,True
+Paired error audit,True
+Frozen protocol checksum,True

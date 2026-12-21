@@ -1,0 +1,25 @@
+check,status
+Local cache available,PASS
+Original temporal dimensions,PASS
+Original float32 representation,PASS
+Read-only temporal representation,PASS
+Three preprocessing parameter sets,PASS
+Five sensor parameters per fold,PASS
+Positive normalization scales,PASS
+Three grouped validation folds,PASS
+Every window validated once,PASS
+Every window trained twice,PASS
+Expected validation window counts,PASS
+Expected training window counts,PASS
+All training classes represented,PASS
+All validation classes represented,PASS
+Complete class weighting records,PASS
+Positive class weights,PASS
+Common ML and DL class weights,PASS
+All sampled batches verified,PASS
+Finite transformed batches,PASS
+Expected temporal length,PASS
+Expected sensor channels,PASS
+Float32 neural network inputs,PASS
+Integer classification targets,PASS
+No reserved test wells,PASS

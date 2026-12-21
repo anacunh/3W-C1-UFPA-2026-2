@@ -1,0 +1,262 @@
+check,status,section,fold
+All required artifacts verified,PASS,02.01,
+Notebook 01 audit approved,PASS,02.01,
+Notebook 01 audit complete,PASS,02.01,
+Dataset version preserved,PASS,02.01,
+V5 partition preserved,PASS,02.01,
+Original well count,PASS,02.01,
+Original instance count,PASS,02.01,
+Development wells,PASS,02.01,
+Reserved test wells,PASS,02.01,
+Development instances,PASS,02.01,
+Reserved test instances,PASS,02.01,
+No well overlap,PASS,02.01,
+No filename overlap,PASS,02.01,
+All development files mapped,PASS,02.01,
+No unresolved development files,PASS,02.01,
+Unique mapped paths,PASS,02.01,
+Development-only raw paths,PASS,02.01,
+Original temporal segments preserved,PASS,02.01,
+Window size preserved,PASS,02.01,
+Stride preserved,PASS,02.01,
+Minimum sensor requirement preserved,PASS,02.01,
+Five distinct selected sensors,PASS,02.01,
+Grouped CV configuration,PASS,02.01,
+Primary metric preserved,PASS,02.01,
+Candidate class count,PASS,02.01,
+Restricted class count,PASS,02.01,
+Disjoint class groups,PASS,02.01,
+All original labels accounted for,PASS,02.01,
+Candidate window count,PASS,02.01,
+Candidate well count,PASS,02.01,
+Candidate instance count,PASS,02.01,
+Candidate wells within development,PASS,02.01,
+Candidate files within development,PASS,02.01,
+No test wells in candidate segments,PASS,02.01,
+No test files in candidate segments,PASS,02.01,
+Excluded well documented,PASS,02.01,
+Configuration matches candidate inventory,PASS,02.01,
+Development inventory matches manifest,PASS,02.01,
+Expected window count,PASS,02.02,
+Expected array dimensions,PASS,02.02,
+Expected target dimensions,PASS,02.02,
+Float32 sensor representation,PASS,02.02,
+Integer target representation,PASS,02.02,
+Complete window metadata,PASS,02.02,
+Unique window identifiers,PASS,02.02,
+Continuous window identifiers,PASS,02.02,
+Unique source window positions,PASS,02.02,
+All candidate segments verified,PASS,02.02,
+All candidate files processed,PASS,02.02,
+All candidate wells processed,PASS,02.02,
+Expected development well count,PASS,02.02,
+Expected development instance count,PASS,02.02,
+No reserved test wells,PASS,02.02,
+No reserved test files,PASS,02.02,
+All preliminary candidate classes,PASS,02.02,
+No restricted classes,PASS,02.02,
+Target and metadata agreement,PASS,02.02,
+Correct window lengths,PASS,02.02,
+Window starts within segments,PASS,02.02,
+Window ends within segments,PASS,02.02,
+Correct stride alignment,PASS,02.02,
+Valid temporal duration,PASS,02.02,
+Minimum continuous sensor coverage,PASS,02.02,
+Sensor availability masks verified,PASS,02.02,
+No infinite values,PASS,02.02,
+Class-level count agreement,PASS,02.02,
+File-level count agreement,PASS,02.02,
+Well-level count agreement,PASS,02.02,
+Class percentages sum to 100,PASS,02.02,
+Minimum preliminary well representation,PASS,02.02,
+Expected number of windows,PASS,02.03,
+Expected number of wells,PASS,02.03,
+Expected number of classes,PASS,02.03,
+Expected number of instances,PASS,02.03,
+All candidate classes represented,PASS,02.03,
+No restricted classes included,PASS,02.03,
+No reserved test wells,PASS,02.03,
+No reserved test instances,PASS,02.03,
+Complete matrix accounting,PASS,02.03,
+Class count agreement,PASS,02.03,
+All classes have minimum well coverage,PASS,02.03,
+Every well has valid windows,PASS,02.03,
+Every class has valid windows,PASS,02.03,
+Valid class percentages,PASS,02.03,
+Valid well percentages,PASS,02.03,
+Valid dominant well percentages,PASS,02.03,
+No negative matrix counts,PASS,02.03,
+No missing matrix values,PASS,02.03,
+Complete class share accounting,PASS,02.03,
+No training-validation well overlap,PASS,02.04,1
+No training-validation instance overlap,PASS,02.04,1
+No training-validation window overlap,PASS,02.04,1
+All eligible wells represented,PASS,02.04,1
+Complete window accounting,PASS,02.04,1
+All classes in training,PASS,02.04,1
+All classes in validation,PASS,02.04,1
+No test wells in training,PASS,02.04,1
+No test wells in validation,PASS,02.04,1
+No test instances in training,PASS,02.04,1
+No test instances in validation,PASS,02.04,1
+Expected validation size,PASS,02.04,1
+Minimum one validation well per class,PASS,02.04,1
+Minimum two training wells per class,PASS,02.04,1
+Class-level window accounting,PASS,02.04,1
+No training-validation well overlap,PASS,02.04,2
+No training-validation instance overlap,PASS,02.04,2
+No training-validation window overlap,PASS,02.04,2
+All eligible wells represented,PASS,02.04,2
+Complete window accounting,PASS,02.04,2
+All classes in training,PASS,02.04,2
+All classes in validation,PASS,02.04,2
+No test wells in training,PASS,02.04,2
+No test wells in validation,PASS,02.04,2
+No test instances in training,PASS,02.04,2
+No test instances in validation,PASS,02.04,2
+Expected validation size,PASS,02.04,2
+Minimum one validation well per class,PASS,02.04,2
+Minimum two training wells per class,PASS,02.04,2
+Class-level window accounting,PASS,02.04,2
+No training-validation well overlap,PASS,02.04,3
+No training-validation instance overlap,PASS,02.04,3
+No training-validation window overlap,PASS,02.04,3
+All eligible wells represented,PASS,02.04,3
+Complete window accounting,PASS,02.04,3
+All classes in training,PASS,02.04,3
+All classes in validation,PASS,02.04,3
+No test wells in training,PASS,02.04,3
+No test wells in validation,PASS,02.04,3
+No test instances in training,PASS,02.04,3
+No test instances in validation,PASS,02.04,3
+Expected validation size,PASS,02.04,3
+Minimum one validation well per class,PASS,02.04,3
+Minimum two training wells per class,PASS,02.04,3
+Class-level window accounting,PASS,02.04,3
+Three validation folds,PASS,02.04,global
+All eligible wells assigned,PASS,02.04,global
+One validation fold per well,PASS,02.04,global
+One validation fold per instance,PASS,02.04,global
+One validation fold per window,PASS,02.04,global
+Every window validated exactly once,PASS,02.04,global
+Every window trained exactly twice,PASS,02.04,global
+All validation windows accounted for,PASS,02.04,global
+All training windows accounted for,PASS,02.04,global
+Validation well balance,PASS,02.04,global
+Class-level well balance,PASS,02.04,global
+All eight classes in every validation fold,PASS,02.04,global
+All eight classes in every training fold,PASS,02.04,global
+Original class totals preserved,PASS,02.04,global
+Original well coverage preserved,PASS,02.04,global
+Reserved test partition preserved,PASS,02.04,global
+Excluded well remains outside modeling,PASS,02.04,global
+No missing fold assignments,PASS,02.04,global
+No training-validation well overlap,PASS,02.05,1
+No test wells used,PASS,02.05,1
+No training-validation index overlap,PASS,02.05,1
+Complete window accounting,PASS,02.05,1
+Five channel parameters,PASS,02.05,1
+All sensors observed in training,PASS,02.05,1
+Finite training medians,PASS,02.05,1
+Finite training means,PASS,02.05,1
+Positive finite normalization scales,PASS,02.05,1
+No invalid transformed training values,PASS,02.05,1
+No invalid transformed validation values,PASS,02.05,1
+Training means approximately zero,PASS,02.05,1
+Training standard deviations verified,PASS,02.05,1
+Missing value accounting,PASS,02.05,1
+No training-validation well overlap,PASS,02.05,2
+No test wells used,PASS,02.05,2
+No training-validation index overlap,PASS,02.05,2
+Complete window accounting,PASS,02.05,2
+Five channel parameters,PASS,02.05,2
+All sensors observed in training,PASS,02.05,2
+Finite training medians,PASS,02.05,2
+Finite training means,PASS,02.05,2
+Positive finite normalization scales,PASS,02.05,2
+No invalid transformed training values,PASS,02.05,2
+No invalid transformed validation values,PASS,02.05,2
+Training means approximately zero,PASS,02.05,2
+Training standard deviations verified,PASS,02.05,2
+Missing value accounting,PASS,02.05,2
+No training-validation well overlap,PASS,02.05,3
+No test wells used,PASS,02.05,3
+No training-validation index overlap,PASS,02.05,3
+Complete window accounting,PASS,02.05,3
+Five channel parameters,PASS,02.05,3
+All sensors observed in training,PASS,02.05,3
+Finite training medians,PASS,02.05,3
+Finite training means,PASS,02.05,3
+Positive finite normalization scales,PASS,02.05,3
+No invalid transformed training values,PASS,02.05,3
+No invalid transformed validation values,PASS,02.05,3
+Training means approximately zero,PASS,02.05,3
+Training standard deviations verified,PASS,02.05,3
+Missing value accounting,PASS,02.05,3
+Expected statistical shape,PASS,02.06,1
+Expected statistical dtype,PASS,02.06,1
+All windows processed,PASS,02.06,1
+No invalid statistical features,PASS,02.06,1
+No invalid temporal inputs,PASS,02.06,1
+Training wells match parameters,PASS,02.06,1
+Validation wells match parameters,PASS,02.06,1
+No training-validation well overlap,PASS,02.06,1
+No test well access,PASS,02.06,1
+Complete window accounting,PASS,02.06,1
+All feature names unique,PASS,02.06,1
+Finite training feature ranges,PASS,02.06,1
+Correct parameter ordering,PASS,02.06,1
+Expected statistical shape,PASS,02.06,2
+Expected statistical dtype,PASS,02.06,2
+All windows processed,PASS,02.06,2
+No invalid statistical features,PASS,02.06,2
+No invalid temporal inputs,PASS,02.06,2
+Training wells match parameters,PASS,02.06,2
+Validation wells match parameters,PASS,02.06,2
+No training-validation well overlap,PASS,02.06,2
+No test well access,PASS,02.06,2
+Complete window accounting,PASS,02.06,2
+All feature names unique,PASS,02.06,2
+Finite training feature ranges,PASS,02.06,2
+Correct parameter ordering,PASS,02.06,2
+Expected statistical shape,PASS,02.06,3
+Expected statistical dtype,PASS,02.06,3
+All windows processed,PASS,02.06,3
+No invalid statistical features,PASS,02.06,3
+No invalid temporal inputs,PASS,02.06,3
+Training wells match parameters,PASS,02.06,3
+Validation wells match parameters,PASS,02.06,3
+No training-validation well overlap,PASS,02.06,3
+No test well access,PASS,02.06,3
+Complete window accounting,PASS,02.06,3
+All feature names unique,PASS,02.06,3
+Finite training feature ranges,PASS,02.06,3
+Correct parameter ordering,PASS,02.06,3
+All selected sensors analyzed,PASS,02.07,
+All eligible wells assessed,PASS,02.07,
+All windows accounted for,PASS,02.07,
+No test wells analyzed,PASS,02.07,
+No test instances analyzed,PASS,02.07,
+Valid sensor ranges,PASS,02.07,
+Finite target measurements available,PASS,02.07,
+Maximum measurement verified,PASS,02.07,
+Well-level finite measurement accounting,PASS,02.07,
+Sensitivity scenarios complete,PASS,02.07,
+Sensitivity window accounting,PASS,02.07,
+Original window count preserved,PASS,02.07,
+Original candidate classes preserved,PASS,02.07,
+Original array remains read-only,PASS,02.07,
+All development wells assessed,PASS,02.08,
+All selected sensors assessed,PASS,02.08,
+Complete well-sensor matrix,PASS,02.08,
+Unique well-sensor records,PASS,02.08,
+Valid availability percentages,PASS,02.08,
+Valid sensor categories,PASS,02.08,
+Complete sensor accounting,PASS,02.08,
+Constant windows within available windows,PASS,02.08,
+No test wells analyzed,PASS,02.08,
+Two original target instances verified,PASS,02.08,
+Original and constructed values agree,PASS,02.08,
+Target window accounting,PASS,02.08,
+No missing matrix classifications,PASS,02.08,
+Original development array preserved,PASS,02.08,

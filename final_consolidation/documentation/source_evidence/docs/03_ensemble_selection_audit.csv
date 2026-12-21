@@ -1,0 +1,21 @@
+check,status
+Six individual configurations,PASS
+Two ensemble configurations,PASS
+Eight evaluated configurations,PASS
+Three members per ensemble,PASS
+Valid ensemble weights,PASS
+Complete ensemble fold evaluation,PASS
+Complete ensemble class evaluation,PASS
+Valid ensemble probabilities,PASS
+Unique candidate identifiers,PASS
+Correct primary metric ranking,PASS
+Three folds per configuration,PASS
+Selected candidate available,PASS
+Selected primary metric verified,PASS
+Selected pooled Macro F1 verified,PASS
+Complete selected predictions,PASS
+Unique selected window identifiers,PASS
+Valid predicted class identifiers,PASS
+Original target agreement,PASS
+Selected member weights sum to one,PASS
+No reserved test wells,PASS

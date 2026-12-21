@@ -1,0 +1,50 @@
+{
+    "experiment_id": "7109270333ddd0dcf1494cd1b95ff6bb90e34c852ce7154e5d20eca88178cda3",
+    "dataset_version": "2.0.0",
+    "partition": "V5",
+    "candidate": "CNN1D_uniform",
+    "configuration_type": "Individual",
+    "members": [
+        {
+            "candidate": "CNN1D_uniform",
+            "architecture": "CNN1D",
+            "weighting": "uniform",
+            "ensemble_weight": 1.0,
+            "parameters": {
+                "channels": [
+                    32,
+                    64,
+                    96
+                ],
+                "kernel_sizes": [
+                    7,
+                    5,
+                    3
+                ],
+                "dropout": 0.2
+            }
+        }
+    ],
+    "selection_metric": "Mean fold Macro F1",
+    "tie_breaking": [
+        "Lower fold standard deviation",
+        "Alphabetical candidate identifier"
+    ],
+    "mean_macro_f1": 0.21857666173615733,
+    "std_macro_f1": 0.03816236444596354,
+    "pooled_macro_f1": 0.23504134726452275,
+    "epochs": 15,
+    "batch_size": 512,
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "reserved_test_accessed": false,
+    "final_refit_completed": false
+}

@@ -1,0 +1,60 @@
+{
+    "project": "3W_C1_2026_2",
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "partition_unit": "well_id",
+    "development_wells": 32,
+    "reserved_test_wells": 8,
+    "random_seed": 42,
+    "sensors": [
+        "P-TPT",
+        "T-TPT",
+        "P-ANULAR",
+        "P-JUS-CKGL",
+        "P-MON-CKP"
+    ],
+    "window_size_samples": 100,
+    "stride_samples": 50,
+    "minimum_available_sensors": 2,
+    "sensor_availability_rule": "At least two finite sensor channels throughout the window",
+    "window_label_rule": "Homogeneous temporal label within each continuous segment",
+    "window_alignment": "Start from the beginning of each labeled segment",
+    "candidate_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "restricted_classes": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9,
+        101,
+        105,
+        106
+    ],
+    "minimum_candidate_wells": 3,
+    "candidate_window_count": 386302,
+    "sensor_valid_window_count": 404507,
+    "potential_window_count": 424761,
+    "candidate_well_count": 31,
+    "candidate_instance_count": 593,
+    "wells_without_sensor_valid_windows": [
+        "WELL-00008"
+    ],
+    "cv_folds": 3,
+    "primary_metric": "macro_f1",
+    "class_eligibility_status": "Preliminary - pending grouped CV verification",
+    "imputation_status": "Pending fold-specific preprocessing",
+    "normalization_status": "Pending fold-specific preprocessing",
+    "test_access_history": "Pending historical verification",
+    "test_sensor_analysis_in_notebook_01": false,
+    "test_label_analysis_in_notebook_01": false
+}

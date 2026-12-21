@@ -1,0 +1,49 @@
+{
+    "model": "InceptionTimeCompact",
+    "architecture": {
+        "architecture": "InceptionTime-based",
+        "implementation": "compact_single_network",
+        "input_channels": 5,
+        "inception_modules": 6,
+        "residual_blocks": 2,
+        "filters_per_branch": 16,
+        "bottleneck_channels": 16,
+        "kernel_sizes": [
+            9,
+            19,
+            39
+        ],
+        "pooling_branch": true,
+        "batch_normalization": true,
+        "global_average_pooling": true,
+        "ensemble_members": 1,
+        "output_classes": 8
+    },
+    "epochs": 15,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "minimum_learning_rate": 1e-05,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "seed": 42,
+    "sample_sha256": "68a04a6b081d0002046f706d63c9722ee0d5c6b423d29f74d4b8d8ddff825ade",
+    "fold_sha256": "3836ba796bfdb909cdc3f00a5736a7886705d0cb7396f383d5c829744089afa1",
+    "raw_sha256": "17da147621544d9c5ecadf94b6af09c487c6aeca8bf322f6a84558b6bb8ca360",
+    "labels_sha256": "efaba4d1aadcd303cdb5777b96b1aa9e588d62c0c51fc27097c5fd596f18dede",
+    "classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "weighting": "sqrt_inverse",
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "device": "cpu",
+    "torch_version": "2.14.1+cpu",
+    "configuration_sha256": "7d6f670e1a0a79ef9047bb450f010b4eef4a1bd927c8d5a8b722deba04996887"
+}

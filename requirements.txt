@@ -1,0 +1,22 @@
+# Python 3.13 · Colab supplies google.colab
+captum
+joblib
+jupyter
+matplotlib
+numpy
+pandas
+Pillow
+pillow
+pyarrow
+requests
+scikit-learn
+scipy
+seaborn
+shap
+threadpoolctl
+torch
+tqdm
+tsfresh
+umap-learn
+urllib3
+xgboost

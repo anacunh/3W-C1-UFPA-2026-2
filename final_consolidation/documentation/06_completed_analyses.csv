@@ -1,0 +1,9 @@
+analysis,completed
+Predictive evaluation,True
+TreeSHAP,True
+Integrated Gradients,True
+Comparative XAI,True
+Sensor robustness,True
+Temporal case studies,True
+Performance diagnostic,True
+Statistical uncertainty,True

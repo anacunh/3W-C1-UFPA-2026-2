@@ -1,0 +1,7 @@
+approach,support_measure,spearman_rho
+ML,windows,0.3712641411931102
+ML,distinct_files,0.6181931716960241
+ML,distinct_wells,0.4802186374548952
+DL,windows,0.6587325492402599
+DL,distinct_files,0.7901836773196718
+DL,distinct_wells,0.5590169943749473

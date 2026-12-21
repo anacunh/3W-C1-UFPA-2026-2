@@ -1,0 +1,22 @@
+check,status
+SHAP sample preserved,PASS
+Unique sampled windows,PASS
+Balanced class sampling,PASS
+Original CNN1D dimensions,PASS
+Frozen probabilities reproduced,PASS
+Attribution dimensions,PASS
+Finite attributions,PASS
+Finite completeness residuals,PASS
+Completeness diagnostics documented,PASS
+Global importance normalized,PASS
+Complete class-sensor accounting,PASS
+Complete temporal accounting,PASS
+Complete global XAI comparison,PASS
+Complete class XAI comparison,PASS
+Complete class rank comparison,PASS
+Frozen CNN1D preserved,PASS
+Frozen ML models preserved,PASS
+Frozen predictions preserved,PASS
+Frozen protocol preserved,PASS
+Frozen preprocessing preserved,PASS
+Complete figure exports,PASS

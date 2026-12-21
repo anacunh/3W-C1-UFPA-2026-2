@@ -1,0 +1,112 @@
+{
+    "dataset_version": "2.0.0",
+    "partition_version": "V5",
+    "partition_unit": "well_id",
+    "cross_validation": "Grouped three-fold validation",
+    "n_folds": 3,
+    "development_windows": 386302,
+    "development_wells": 31,
+    "development_instances": 593,
+    "eligible_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "restricted_classes": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9,
+        101,
+        105,
+        106
+    ],
+    "class_to_index": {
+        "0": 0,
+        "2": 1,
+        "4": 2,
+        "8": 3,
+        "102": 4,
+        "107": 5,
+        "108": 6,
+        "109": 7
+    },
+    "index_to_class": {
+        "0": 0,
+        "1": 2,
+        "2": 4,
+        "3": 8,
+        "4": 102,
+        "5": 107,
+        "6": 108,
+        "7": 109
+    },
+    "primary_metric": "macro_f1",
+    "validation_wells": {
+        "1": [
+            "WELL-00005",
+            "WELL-00012",
+            "WELL-00013",
+            "WELL-00022",
+            "WELL-00025",
+            "WELL-00031",
+            "WELL-00034",
+            "WELL-00035",
+            "WELL-00037",
+            "WELL-00039",
+            "WELL-00040"
+        ],
+        "2": [
+            "WELL-00002",
+            "WELL-00009",
+            "WELL-00015",
+            "WELL-00020",
+            "WELL-00021",
+            "WELL-00023",
+            "WELL-00027",
+            "WELL-00028",
+            "WELL-00036",
+            "WELL-00042"
+        ],
+        "3": [
+            "WELL-00007",
+            "WELL-00011",
+            "WELL-00014",
+            "WELL-00024",
+            "WELL-00026",
+            "WELL-00029",
+            "WELL-00032",
+            "WELL-00033",
+            "WELL-00038",
+            "WELL-00041"
+        ]
+    },
+    "allocation_method": "Fixed development-only allocation selected from candidate grouped assignments with class-level well coverage constraints and window balance refinement.",
+    "allocation_seed": 42,
+    "candidate_assignments_evaluated": 1000000,
+    "optimization_criterion": "Sum of mean squared relative deviations from equal per-class and total validation window counts.",
+    "maximum_well_count_difference": 1,
+    "maximum_class_well_count_difference": 1,
+    "same_folds_for_ml_and_dl": true,
+    "model_performance_used_for_allocation": false,
+    "reserved_test_observations_used": false,
+    "fold_specific_preprocessing_required": true,
+    "global_partition_modified": false,
+    "class_eligibility_status": "Confirmed for grouped development validation",
+    "artifacts": {
+        "data/02_cv_wells.csv": "b5a047562d3b658168aeb337a5557c5e0b45e441898d9c43391e89e6a8e3eaa1",
+        "data/02_cv_windows.parquet": "aac953e487087fda83e7cc0c66cd1e568871acb3a30c08e4c0587257f1a0645c",
+        "data/02_class_mapping.csv": "a47fdce1b63e9b25cb8cddb177f204f092998133b2b68b259ac5330144a38773",
+        "data/02_y_encoded.npy": "c83df6d5fd87d7326c8433b2cc48e1eb3794a542ca93c9a461937509050848d8",
+        "results/02_cv_summary.csv": "d292359d9923736753de7d83b82390a876e69cfa32c53ca06ad3bd1886f9c7a9",
+        "results/02_cv_class_distribution.csv": "60f5f4e3eb0cb177b97921cad743a8bf0c0940f29acd86e767e2aeab71aef439",
+        "docs/02_cv_audit.csv": "43958f48d5b3143ed9d3ecb59e8a67800ebbbb322a358395a25a4b503f9881df"
+    }
+}

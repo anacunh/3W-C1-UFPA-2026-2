@@ -1,0 +1,40 @@
+fold,check,status
+1,Expected statistical shape,PASS
+1,Expected statistical dtype,PASS
+1,All windows processed,PASS
+1,No invalid statistical features,PASS
+1,No invalid temporal inputs,PASS
+1,Training wells match parameters,PASS
+1,Validation wells match parameters,PASS
+1,No training-validation well overlap,PASS
+1,No test well access,PASS
+1,Complete window accounting,PASS
+1,All feature names unique,PASS
+1,Finite training feature ranges,PASS
+1,Correct parameter ordering,PASS
+2,Expected statistical shape,PASS
+2,Expected statistical dtype,PASS
+2,All windows processed,PASS
+2,No invalid statistical features,PASS
+2,No invalid temporal inputs,PASS
+2,Training wells match parameters,PASS
+2,Validation wells match parameters,PASS
+2,No training-validation well overlap,PASS
+2,No test well access,PASS
+2,Complete window accounting,PASS
+2,All feature names unique,PASS
+2,Finite training feature ranges,PASS
+2,Correct parameter ordering,PASS
+3,Expected statistical shape,PASS
+3,Expected statistical dtype,PASS
+3,All windows processed,PASS
+3,No invalid statistical features,PASS
+3,No invalid temporal inputs,PASS
+3,Training wells match parameters,PASS
+3,Validation wells match parameters,PASS
+3,No training-validation well overlap,PASS
+3,No test well access,PASS
+3,Complete window accounting,PASS
+3,All feature names unique,PASS
+3,Finite training feature ranges,PASS
+3,Correct parameter ordering,PASS

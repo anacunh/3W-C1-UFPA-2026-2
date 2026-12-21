@@ -1,0 +1,18 @@
+check,status
+All development files analyzed,PASS
+All development wells represented,PASS
+No test wells analyzed,PASS
+Unique instance diagnostics,PASS
+No file reading errors,PASS
+Original file lengths preserved,PASS
+All original labels represented,PASS
+Class observation counts preserved,PASS
+Labeled observations preserved,PASS
+Unlabeled observation accounting,PASS
+Per-instance segment accounting,PASS
+Positive segment lengths,PASS
+Valid temporal boundaries,PASS
+No windows assigned to short segments,PASS
+Potential window accounting,PASS
+Well coverage cannot increase,PASS
+No new candidate classes introduced,PASS

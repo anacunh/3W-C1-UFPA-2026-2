@@ -1,0 +1,7 @@
+check,passed
+Eight reserved wells,True
+Two model families,True
+Sixteen well-model evaluations,True
+Complete ML window accounting,True
+Complete DL window accounting,True
+Finite performance metrics,True

@@ -1,0 +1,55 @@
+{
+    "configuration": "CNN1D_uniform",
+    "architecture": {
+        "channels": [
+            32,
+            64,
+            96
+        ],
+        "dropout": 0.2,
+        "kernel_sizes": [
+            7,
+            5,
+            3
+        ]
+    },
+    "training_settings": {
+        "batch_size": 512,
+        "early_stopping": false,
+        "epochs": 15,
+        "gradient_clip": 1.0,
+        "learning_rate": 0.001,
+        "loss": "CrossEntropyLoss",
+        "minimum_learning_rate": 1e-05,
+        "optimizer": "AdamW",
+        "precision": "float32",
+        "scheduler": "CosineAnnealingLR",
+        "weight_decay": 0.0001
+    },
+    "training_windows": 386302,
+    "trainable_parameters": 43176,
+    "original_classes": [
+        0,
+        2,
+        4,
+        8,
+        102,
+        107,
+        108,
+        109
+    ],
+    "epochs": 15,
+    "seed": 42,
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "cpu_threads": 2,
+    "total_fit_seconds": 3449.310793473001,
+    "mean_epoch_seconds": 229.95405289820008,
+    "model_size_mb": 0.183645,
+    "model_sha256": "c19955f8d0d4edadb2db9e7659bc56557e89537ec7ff91ddcdde75906a5437de",
+    "protocol_sha256": "497240d1830ddb39f5feea667049c4cc021edd550db649ffd85ee61435028725",
+    "preprocessing_sha256": "f120a2c38bb58a580564d32d3601a3346d6ceb9bcd4a2c10653b28da0de99c9c",
+    "python_version": "3.13.18",
+    "pytorch_version": "2.14.1+cpu",
+    "reserved_test_evaluated": false
+}

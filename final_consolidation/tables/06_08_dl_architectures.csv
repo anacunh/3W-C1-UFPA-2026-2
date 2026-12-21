@@ -1,0 +1,4 @@
+architecture,trainable_parameters,parameter_size_mb,input_timesteps,input_channels,output_classes,verification_loss,gradient_norm
+CNN1D,43176,0.172704,100,5,8,2.232097148895264,3.2484406835535866
+GRU,47624,0.190496,100,5,8,2.1122429370880127,1.2177552134308265
+Transformer,51368,0.205472,100,5,8,2.187108039855957,1.662566473313028

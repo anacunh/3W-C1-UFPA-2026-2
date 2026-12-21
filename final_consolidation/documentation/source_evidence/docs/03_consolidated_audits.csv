@@ -1,0 +1,367 @@
+check,status,section,candidate,fold
+All required artifacts verified,PASS,03.01,,
+Previous final audit approved,PASS,03.01,,
+Expected previous final checks,PASS,03.01,,
+V5 partition preserved,PASS,03.01,,
+Dataset version preserved,PASS,03.01,,
+Development window count,PASS,03.01,,
+Statistical feature count,PASS,03.01,,
+Eight eligible classes,PASS,03.01,,
+Three grouped folds,PASS,03.01,,
+Primary metric preserved,PASS,03.01,,
+Original development wells,PASS,03.01,,
+Reserved test wells,PASS,03.01,,
+No original well overlap,PASS,03.01,,
+Eligible development wells,PASS,03.01,,
+Development instances,PASS,03.01,,
+Unique window identifiers,PASS,03.01,,
+Window order preserved,PASS,03.01,,
+Original target agreement,PASS,03.01,,
+Encoded target agreement,PASS,03.01,,
+Continuous encoded classes,PASS,03.01,,
+Feature dictionary preserved,PASS,03.01,,
+Unique feature names,PASS,03.01,,
+One validation fold per well,PASS,03.01,,
+One validation fold per instance,PASS,03.01,,
+All fold-specific checks approved,PASS,03.01,,
+Every window validated exactly once,PASS,03.01,,
+No reserved test observations,PASS,03.01,,
+Common ML and DL folds,PASS,03.01,,
+Three candidate classifiers,PASS,03.02,,
+Two weighting strategies,PASS,03.02,,
+Expected candidate training fits,PASS,03.02,,
+All training weight records,PASS,03.02,,
+Finite class weights,PASS,03.02,,
+Positive class weights,PASS,03.02,,
+Uniform weights equal one,PASS,03.02,,
+Three baseline folds,PASS,03.02,,
+All windows predicted exactly once,PASS,03.02,,
+Complete OOF probability matrix,PASS,03.02,,
+Finite reference probabilities,PASS,03.02,,
+Valid probability sums,PASS,03.02,,
+Complete confusion matrix,PASS,03.02,,
+All class-level records,PASS,03.02,,
+Valid metric ranges,PASS,03.02,,
+Expected fold-level balanced accuracy,PASS,03.02,,
+No reserved test wells,PASS,03.02,,
+Disjoint training and validation wells,PASS,03.03,RandomForest_uniform,1
+No reserved test wells,PASS,03.03,RandomForest_uniform,1
+All training classes represented,PASS,03.03,RandomForest_uniform,1
+All validation classes represented,PASS,03.03,RandomForest_uniform,1
+Valid training weights,PASS,03.03,RandomForest_uniform,1
+Valid probability matrix,PASS,03.03,RandomForest_uniform,1
+Valid metric values,PASS,03.03,RandomForest_uniform,1
+Complete class-level evaluation,PASS,03.03,RandomForest_uniform,1
+Checkpoint available,PASS,03.03,RandomForest_uniform,1
+Disjoint training and validation wells,PASS,03.03,ExtraTrees_uniform,1
+No reserved test wells,PASS,03.03,ExtraTrees_uniform,1
+All training classes represented,PASS,03.03,ExtraTrees_uniform,1
+All validation classes represented,PASS,03.03,ExtraTrees_uniform,1
+Valid training weights,PASS,03.03,ExtraTrees_uniform,1
+Valid probability matrix,PASS,03.03,ExtraTrees_uniform,1
+Valid metric values,PASS,03.03,ExtraTrees_uniform,1
+Complete class-level evaluation,PASS,03.03,ExtraTrees_uniform,1
+Checkpoint available,PASS,03.03,ExtraTrees_uniform,1
+Disjoint training and validation wells,PASS,03.03,XGBoost_uniform,1
+No reserved test wells,PASS,03.03,XGBoost_uniform,1
+All training classes represented,PASS,03.03,XGBoost_uniform,1
+All validation classes represented,PASS,03.03,XGBoost_uniform,1
+Valid training weights,PASS,03.03,XGBoost_uniform,1
+Valid probability matrix,PASS,03.03,XGBoost_uniform,1
+Valid metric values,PASS,03.03,XGBoost_uniform,1
+Complete class-level evaluation,PASS,03.03,XGBoost_uniform,1
+Checkpoint available,PASS,03.03,XGBoost_uniform,1
+Disjoint training and validation wells,PASS,03.03,RandomForest_sqrt_inverse,1
+No reserved test wells,PASS,03.03,RandomForest_sqrt_inverse,1
+All training classes represented,PASS,03.03,RandomForest_sqrt_inverse,1
+All validation classes represented,PASS,03.03,RandomForest_sqrt_inverse,1
+Valid training weights,PASS,03.03,RandomForest_sqrt_inverse,1
+Valid probability matrix,PASS,03.03,RandomForest_sqrt_inverse,1
+Valid metric values,PASS,03.03,RandomForest_sqrt_inverse,1
+Complete class-level evaluation,PASS,03.03,RandomForest_sqrt_inverse,1
+Checkpoint available,PASS,03.03,RandomForest_sqrt_inverse,1
+Disjoint training and validation wells,PASS,03.03,ExtraTrees_sqrt_inverse,1
+No reserved test wells,PASS,03.03,ExtraTrees_sqrt_inverse,1
+All training classes represented,PASS,03.03,ExtraTrees_sqrt_inverse,1
+All validation classes represented,PASS,03.03,ExtraTrees_sqrt_inverse,1
+Valid training weights,PASS,03.03,ExtraTrees_sqrt_inverse,1
+Valid probability matrix,PASS,03.03,ExtraTrees_sqrt_inverse,1
+Valid metric values,PASS,03.03,ExtraTrees_sqrt_inverse,1
+Complete class-level evaluation,PASS,03.03,ExtraTrees_sqrt_inverse,1
+Checkpoint available,PASS,03.03,ExtraTrees_sqrt_inverse,1
+Disjoint training and validation wells,PASS,03.03,XGBoost_sqrt_inverse,1
+No reserved test wells,PASS,03.03,XGBoost_sqrt_inverse,1
+All training classes represented,PASS,03.03,XGBoost_sqrt_inverse,1
+All validation classes represented,PASS,03.03,XGBoost_sqrt_inverse,1
+Valid training weights,PASS,03.03,XGBoost_sqrt_inverse,1
+Valid probability matrix,PASS,03.03,XGBoost_sqrt_inverse,1
+Valid metric values,PASS,03.03,XGBoost_sqrt_inverse,1
+Complete class-level evaluation,PASS,03.03,XGBoost_sqrt_inverse,1
+Checkpoint available,PASS,03.03,XGBoost_sqrt_inverse,1
+Disjoint training and validation wells,PASS,03.03,RandomForest_uniform,2
+No reserved test wells,PASS,03.03,RandomForest_uniform,2
+All training classes represented,PASS,03.03,RandomForest_uniform,2
+All validation classes represented,PASS,03.03,RandomForest_uniform,2
+Valid training weights,PASS,03.03,RandomForest_uniform,2
+Valid probability matrix,PASS,03.03,RandomForest_uniform,2
+Valid metric values,PASS,03.03,RandomForest_uniform,2
+Complete class-level evaluation,PASS,03.03,RandomForest_uniform,2
+Checkpoint available,PASS,03.03,RandomForest_uniform,2
+Disjoint training and validation wells,PASS,03.03,ExtraTrees_uniform,2
+No reserved test wells,PASS,03.03,ExtraTrees_uniform,2
+All training classes represented,PASS,03.03,ExtraTrees_uniform,2
+All validation classes represented,PASS,03.03,ExtraTrees_uniform,2
+Valid training weights,PASS,03.03,ExtraTrees_uniform,2
+Valid probability matrix,PASS,03.03,ExtraTrees_uniform,2
+Valid metric values,PASS,03.03,ExtraTrees_uniform,2
+Complete class-level evaluation,PASS,03.03,ExtraTrees_uniform,2
+Checkpoint available,PASS,03.03,ExtraTrees_uniform,2
+Disjoint training and validation wells,PASS,03.03,XGBoost_uniform,2
+No reserved test wells,PASS,03.03,XGBoost_uniform,2
+All training classes represented,PASS,03.03,XGBoost_uniform,2
+All validation classes represented,PASS,03.03,XGBoost_uniform,2
+Valid training weights,PASS,03.03,XGBoost_uniform,2
+Valid probability matrix,PASS,03.03,XGBoost_uniform,2
+Valid metric values,PASS,03.03,XGBoost_uniform,2
+Complete class-level evaluation,PASS,03.03,XGBoost_uniform,2
+Checkpoint available,PASS,03.03,XGBoost_uniform,2
+Disjoint training and validation wells,PASS,03.03,RandomForest_sqrt_inverse,2
+No reserved test wells,PASS,03.03,RandomForest_sqrt_inverse,2
+All training classes represented,PASS,03.03,RandomForest_sqrt_inverse,2
+All validation classes represented,PASS,03.03,RandomForest_sqrt_inverse,2
+Valid training weights,PASS,03.03,RandomForest_sqrt_inverse,2
+Valid probability matrix,PASS,03.03,RandomForest_sqrt_inverse,2
+Valid metric values,PASS,03.03,RandomForest_sqrt_inverse,2
+Complete class-level evaluation,PASS,03.03,RandomForest_sqrt_inverse,2
+Checkpoint available,PASS,03.03,RandomForest_sqrt_inverse,2
+Disjoint training and validation wells,PASS,03.03,ExtraTrees_sqrt_inverse,2
+No reserved test wells,PASS,03.03,ExtraTrees_sqrt_inverse,2
+All training classes represented,PASS,03.03,ExtraTrees_sqrt_inverse,2
+All validation classes represented,PASS,03.03,ExtraTrees_sqrt_inverse,2
+Valid training weights,PASS,03.03,ExtraTrees_sqrt_inverse,2
+Valid probability matrix,PASS,03.03,ExtraTrees_sqrt_inverse,2
+Valid metric values,PASS,03.03,ExtraTrees_sqrt_inverse,2
+Complete class-level evaluation,PASS,03.03,ExtraTrees_sqrt_inverse,2
+Checkpoint available,PASS,03.03,ExtraTrees_sqrt_inverse,2
+Disjoint training and validation wells,PASS,03.03,XGBoost_sqrt_inverse,2
+No reserved test wells,PASS,03.03,XGBoost_sqrt_inverse,2
+All training classes represented,PASS,03.03,XGBoost_sqrt_inverse,2
+All validation classes represented,PASS,03.03,XGBoost_sqrt_inverse,2
+Valid training weights,PASS,03.03,XGBoost_sqrt_inverse,2
+Valid probability matrix,PASS,03.03,XGBoost_sqrt_inverse,2
+Valid metric values,PASS,03.03,XGBoost_sqrt_inverse,2
+Complete class-level evaluation,PASS,03.03,XGBoost_sqrt_inverse,2
+Checkpoint available,PASS,03.03,XGBoost_sqrt_inverse,2
+Disjoint training and validation wells,PASS,03.03,RandomForest_uniform,3
+No reserved test wells,PASS,03.03,RandomForest_uniform,3
+All training classes represented,PASS,03.03,RandomForest_uniform,3
+All validation classes represented,PASS,03.03,RandomForest_uniform,3
+Valid training weights,PASS,03.03,RandomForest_uniform,3
+Valid probability matrix,PASS,03.03,RandomForest_uniform,3
+Valid metric values,PASS,03.03,RandomForest_uniform,3
+Complete class-level evaluation,PASS,03.03,RandomForest_uniform,3
+Checkpoint available,PASS,03.03,RandomForest_uniform,3
+Disjoint training and validation wells,PASS,03.03,ExtraTrees_uniform,3
+No reserved test wells,PASS,03.03,ExtraTrees_uniform,3
+All training classes represented,PASS,03.03,ExtraTrees_uniform,3
+All validation classes represented,PASS,03.03,ExtraTrees_uniform,3
+Valid training weights,PASS,03.03,ExtraTrees_uniform,3
+Valid probability matrix,PASS,03.03,ExtraTrees_uniform,3
+Valid metric values,PASS,03.03,ExtraTrees_uniform,3
+Complete class-level evaluation,PASS,03.03,ExtraTrees_uniform,3
+Checkpoint available,PASS,03.03,ExtraTrees_uniform,3
+Disjoint training and validation wells,PASS,03.03,XGBoost_uniform,3
+No reserved test wells,PASS,03.03,XGBoost_uniform,3
+All training classes represented,PASS,03.03,XGBoost_uniform,3
+All validation classes represented,PASS,03.03,XGBoost_uniform,3
+Valid training weights,PASS,03.03,XGBoost_uniform,3
+Valid probability matrix,PASS,03.03,XGBoost_uniform,3
+Valid metric values,PASS,03.03,XGBoost_uniform,3
+Complete class-level evaluation,PASS,03.03,XGBoost_uniform,3
+Checkpoint available,PASS,03.03,XGBoost_uniform,3
+Disjoint training and validation wells,PASS,03.03,RandomForest_sqrt_inverse,3
+No reserved test wells,PASS,03.03,RandomForest_sqrt_inverse,3
+All training classes represented,PASS,03.03,RandomForest_sqrt_inverse,3
+All validation classes represented,PASS,03.03,RandomForest_sqrt_inverse,3
+Valid training weights,PASS,03.03,RandomForest_sqrt_inverse,3
+Valid probability matrix,PASS,03.03,RandomForest_sqrt_inverse,3
+Valid metric values,PASS,03.03,RandomForest_sqrt_inverse,3
+Complete class-level evaluation,PASS,03.03,RandomForest_sqrt_inverse,3
+Checkpoint available,PASS,03.03,RandomForest_sqrt_inverse,3
+Disjoint training and validation wells,PASS,03.03,ExtraTrees_sqrt_inverse,3
+No reserved test wells,PASS,03.03,ExtraTrees_sqrt_inverse,3
+All training classes represented,PASS,03.03,ExtraTrees_sqrt_inverse,3
+All validation classes represented,PASS,03.03,ExtraTrees_sqrt_inverse,3
+Valid training weights,PASS,03.03,ExtraTrees_sqrt_inverse,3
+Valid probability matrix,PASS,03.03,ExtraTrees_sqrt_inverse,3
+Valid metric values,PASS,03.03,ExtraTrees_sqrt_inverse,3
+Complete class-level evaluation,PASS,03.03,ExtraTrees_sqrt_inverse,3
+Checkpoint available,PASS,03.03,ExtraTrees_sqrt_inverse,3
+Disjoint training and validation wells,PASS,03.03,XGBoost_sqrt_inverse,3
+No reserved test wells,PASS,03.03,XGBoost_sqrt_inverse,3
+All training classes represented,PASS,03.03,XGBoost_sqrt_inverse,3
+All validation classes represented,PASS,03.03,XGBoost_sqrt_inverse,3
+Valid training weights,PASS,03.03,XGBoost_sqrt_inverse,3
+Valid probability matrix,PASS,03.03,XGBoost_sqrt_inverse,3
+Valid metric values,PASS,03.03,XGBoost_sqrt_inverse,3
+Complete class-level evaluation,PASS,03.03,XGBoost_sqrt_inverse,3
+Checkpoint available,PASS,03.03,XGBoost_sqrt_inverse,3
+Expected training fits,PASS,03.03,global,global
+All candidate configurations,PASS,03.03,global,global
+Three folds per candidate,PASS,03.03,global,global
+Unique candidate-fold combinations,PASS,03.03,global,global
+All OOF predictions complete,PASS,03.03,global,global
+Every window predicted exactly once,PASS,03.03,global,global
+All OOF probabilities valid,PASS,03.03,global,global
+Complete class-level records,PASS,03.03,global,global
+All metrics finite,PASS,03.03,global,global
+No reserved test wells,PASS,03.03,global,global
+Training execution accounting,PASS,03.03,global,global
+All candidate configurations represented,PASS,03.04,,
+Unique candidate identifiers,PASS,03.04,,
+All three classifiers represented,PASS,03.04,,
+Both weighting strategies represented,PASS,03.04,,
+Three folds per candidate,PASS,03.04,,
+Complete candidate ranking,PASS,03.04,,
+Descending primary metric,PASS,03.04,,
+Valid mean Macro F1,PASS,03.04,,
+Valid pooled Macro F1,PASS,03.04,,
+Valid fold standard deviations,PASS,03.04,,
+Complete pooled class results,PASS,03.04,,
+All original classes represented,PASS,03.04,,
+Class-level matrix complete,PASS,03.04,,
+Weighting comparisons complete,PASS,03.04,,
+One reference configuration per classifier,PASS,03.04,,
+Selected candidate available,PASS,03.04,,
+Selected OOF probabilities valid,PASS,03.04,,
+All publication figure formats available,PASS,03.04,,
+No reserved test wells,PASS,03.04,,
+Six individual configurations,PASS,03.05,,
+Two ensemble configurations,PASS,03.05,,
+Eight evaluated configurations,PASS,03.05,,
+Three members per ensemble,PASS,03.05,,
+Valid ensemble weights,PASS,03.05,,
+Complete ensemble fold evaluation,PASS,03.05,,
+Complete ensemble class evaluation,PASS,03.05,,
+Valid ensemble probabilities,PASS,03.05,,
+Unique candidate identifiers,PASS,03.05,,
+Correct primary metric ranking,PASS,03.05,,
+Three folds per configuration,PASS,03.05,,
+Selected candidate available,PASS,03.05,,
+Selected primary metric verified,PASS,03.05,,
+Selected pooled Macro F1 verified,PASS,03.05,,
+Complete selected predictions,PASS,03.05,,
+Unique selected window identifiers,PASS,03.05,,
+Valid predicted class identifiers,PASS,03.05,,
+Original target agreement,PASS,03.05,,
+Selected member weights sum to one,PASS,03.05,,
+No reserved test wells,PASS,03.05,,
+All development windows represented,PASS,03.06,,
+All eligible wells represented,PASS,03.06,,
+All eligible classes represented,PASS,03.06,,
+No reserved test wells,PASS,03.06,,
+One validation fold per well,PASS,03.06,,
+Confusion matrix dimensions,PASS,03.06,,
+Confusion matrix accounting,PASS,03.06,,
+Normalized confusion matrix,PASS,03.06,,
+Class support accounting,PASS,03.06,,
+Prediction accounting,PASS,03.06,,
+Correct prediction accounting,PASS,03.06,,
+False negative accounting,PASS,03.06,,
+False positive accounting,PASS,03.06,,
+Misclassification pair accounting,PASS,03.06,,
+Well-level window accounting,PASS,03.06,,
+Well-level error accounting,PASS,03.06,,
+Well-class window accounting,PASS,03.06,,
+Pooled Macro F1 agreement,PASS,03.06,,
+Pooled accuracy agreement,PASS,03.06,,
+Recall and confusion matrix agreement,PASS,03.06,,
+Valid class-level metric ranges,PASS,03.06,,
+Valid error concentration,PASS,03.06,,
+Binary observation accounting,PASS,03.06,,
+All publication figures available,PASS,03.06,,
+All configurations analyzed,PASS,03.07,,
+All configuration-class pairs,PASS,03.07,,
+All configuration-fold-class pairs,PASS,03.07,,
+All original classes preserved,PASS,03.07,,
+Complete window accounting,PASS,03.07,,
+Valid top-1 recall,PASS,03.07,,
+Valid top-3 recall,PASS,03.07,,
+Top-2 recall includes top-1,PASS,03.07,,
+Top-3 recall includes top-2,PASS,03.07,,
+Valid mean true-class probability,PASS,03.07,,
+Valid mean class ranking,PASS,03.07,,
+Selected recall agreement,PASS,03.07,,
+Selected prediction agreement,PASS,03.07,,
+Complete class 107 diagnostics,PASS,03.07,,
+No reserved test wells,PASS,03.07,,
+All development windows represented,PASS,03.08,,
+All development wells represented,PASS,03.08,,
+Five selected sensors,PASS,03.08,,
+Valid missing fractions,PASS,03.08,,
+Minimum continuous sensor coverage,PASS,03.08,,
+Sensor status accounting,PASS,03.08,,
+Coverage window accounting,PASS,03.08,,
+Coverage error accounting,PASS,03.08,,
+All original classes represented,PASS,03.08,,
+Complete class-sensor matrix,PASS,03.08,,
+Complete training-validation diagnostics,PASS,03.08,,
+Valid availability differences,PASS,03.08,,
+Complete class-fold summary,PASS,03.08,,
+All eligible wells analyzed,PASS,03.08,,
+Well-level window accounting,PASS,03.08,,
+Well-level error accounting,PASS,03.08,,
+Class 107 well coverage,PASS,03.08,,
+Class 107 window accounting,PASS,03.08,,
+No reserved test wells,PASS,03.08,,
+Publication figures available,PASS,03.08,,
+All eight previous sections,PASS,03.09,,
+Expected previous audit counts,PASS,03.09,,
+All previous checks approved,PASS,03.09,,
+Expected previous checks,PASS,03.09,,
+All required artifacts available,PASS,03.09,,
+All individual OOF hashes verified,PASS,03.09,,
+Three individual classifiers,PASS,03.09,,
+Two weighting strategies,PASS,03.09,,
+Eighteen training fits,PASS,03.09,,
+Six individual configurations,PASS,03.09,,
+Two ensemble configurations,PASS,03.09,,
+Eight ranked configurations,PASS,03.09,,
+Unique ranked configurations,PASS,03.09,,
+Selection protocol agreement,PASS,03.09,,
+Selection ranking agreement,PASS,03.09,,
+Experiment identifier preserved,PASS,03.09,,
+V5 partition preserved,PASS,03.09,,
+Development window count,PASS,03.09,,
+Eligible development wells,PASS,03.09,,
+Eligible development instances,PASS,03.09,,
+Eight eligible classes,PASS,03.09,,
+Three grouped validation folds,PASS,03.09,,
+One validation fold per well,PASS,03.09,,
+One validation fold per instance,PASS,03.09,,
+Unique window identifiers,PASS,03.09,,
+Original window order preserved,PASS,03.09,,
+Original well assignment preserved,PASS,03.09,,
+Original fold assignment preserved,PASS,03.09,,
+Encoded target agreement,PASS,03.09,,
+Original target agreement,PASS,03.09,,
+Encoded predictions verified,PASS,03.09,,
+Original predictions verified,PASS,03.09,,
+Valid stored probabilities,PASS,03.09,,
+Stored and in-memory probabilities agree,PASS,03.09,,
+Component reconstruction agreement,PASS,03.09,,
+Recomputed mean Macro F1,PASS,03.09,,
+Recomputed Macro F1 standard deviation,PASS,03.09,,
+Recomputed pooled Macro F1,PASS,03.09,,
+Recomputed pooled accuracy,PASS,03.09,,
+Recomputed balanced accuracy,PASS,03.09,,
+Complete class-level analysis,PASS,03.09,,
+Complete well-level analysis,PASS,03.09,,
+Complete probability diagnostics,PASS,03.09,,
+Complete sensor diagnostics,PASS,03.09,,
+Positive fitting times,PASS,03.09,,
+Positive prediction times,PASS,03.09,,
+Eight reserved test wells,PASS,03.09,,
+No reserved test well overlap,PASS,03.09,,
+Reserved test excluded from selection protocol,PASS,03.09,,
+Final refit remains pending,PASS,03.09,,

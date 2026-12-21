@@ -1,0 +1,11 @@
+research_question,answer
+Which approach achieved the best predictive performance?,"The selected ML ensemble achieved the highest Macro F1 (25.22%), exceeding CNN1D by 10.54 percentage points."
+Was the initial DL superiority hypothesis supported?,No. The hypothesis was not supported under the evaluated experimental conditions.
+Which approach generalized better?,ML exhibited a smaller descriptive validation-to-test Macro F1 reduction and higher reserved-test performance.
+Which approach exhibited better calibration?,"ML, with ECE of 0.1828, compared with 0.4899 for DL."
+Which sensors were most relevant?,T-TPT received the highest normalized attribution for both selected approaches. Sensor rankings otherwise differed.
+Which approach was less sensitive to sensor replacement?,"DL exhibited smaller mean signed degradation, but ML retained higher absolute Macro F1 in all five investigated perturbation scenarios."
+Did DL provide complementary classification information?,"Yes. DL correctly classified 9,025 reserved windows that were incorrectly classified by ML."
+Was the ML advantage consistent across wells?,ML retained higher Macro F1 in all eight leave-one-well-out sensitivity scenarios.
+Which approach was computationally faster?,"ML required 12.30 s including preprocessing and inference, compared with 21.75 s for DL on CPU."
+Can the causes of the performance difference be established?,"Not conclusively. Imbalance, independent event diversity, distribution differences, calibration, sensor dependence and representation provide evidence-based explanatory hypotheses rather than established causal mechanisms."

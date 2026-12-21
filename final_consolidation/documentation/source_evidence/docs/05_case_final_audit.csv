@@ -1,0 +1,23 @@
+check,status
+Sensor robustness completed,PASS
+Complete reserved partition,PASS
+Original window identity,PASS
+Original true labels,PASS
+Four selected case studies,PASS
+Four paired outcomes,PASS
+Correct outcome assignment,PASS
+Unique selected windows,PASS
+Selection criteria documented,PASS
+Median-based deterministic selection,PASS
+Complete sensor signal accounting,PASS
+Finite imputed sensor values,PASS
+Complete temporal context,PASS
+Original file context preserved,PASS
+Complete context metrics,PASS
+Complete robustness accounting,PASS
+Frozen predictions preserved,PASS
+Frozen protocol preserved,PASS
+Frozen ML models preserved,PASS
+Frozen CNN1D preserved,PASS
+Frozen preprocessing preserved,PASS
+Complete figure exports,PASS
